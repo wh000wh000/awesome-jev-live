@@ -10381,3 +10381,10 @@
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [Covre81/jev-router](https://github.com/Covre81/jev-router) — inferred / agent-tooling — ⭐0
 - `+` [rahul-grover/strands-decider-in-action](https://github.com/rahul-grover/strands-decider-in-action) — observed / evaluation — ⭐0
+
+## 2026-11-29T06:19:11+08:00
+- 收录总数 **790**；本次更新新增 **4**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [schalkneethling/jev-lint](https://github.com/schalkneethling/jev-lint) — inferred / other — ⭐1
