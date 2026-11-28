@@ -10371,3 +10371,13 @@
 - 收录总数 **781**；本次更新新增 **2**
 - `+` [24601/Augustus](https://github.com/24601/Augustus) — inferred / agent-tooling — ⭐12
 - `+` [jkudish/jev-agent-tools](https://github.com/jkudish/jev-agent-tools) — inferred / agent-tooling — ⭐6
+
+## 2026-11-29T04:13:39+08:00
+- 收录总数 **788**；本次更新新增 **7**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [Covre81/jev-router](https://github.com/Covre81/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [rahul-grover/strands-decider-in-action](https://github.com/rahul-grover/strands-decider-in-action) — observed / evaluation — ⭐0
