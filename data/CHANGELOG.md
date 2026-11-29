@@ -10395,3 +10395,12 @@
 - `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [yellowandrew23/jev-command-guard](https://github.com/yellowandrew23/jev-command-guard) — inferred / agent-tooling — ⭐0
+
+## 2026-11-29T10:29:46+08:00
+- 收录总数 **786**；本次更新新增 **6**
+- `+` [guanxuyu-sv/Visual-Jev](https://github.com/guanxuyu-sv/Visual-Jev) — inferred / apps-demos — ⭐61
+- `+` [Nanako0129/stingray](https://github.com/Nanako0129/stingray) — unverified / agent-tooling — ⭐12
+- `+` [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) — inferred / agent-tooling — ⭐4
+- `+` [hendrik77/cap-decisions](https://github.com/hendrik77/cap-decisions) — observed / agent-tooling — ⭐0
+- `+` [nathanjhahn/pi-ask-jev](https://github.com/nathanjhahn/pi-ask-jev) — inferred / other — ⭐0
+- `+` [CristianYepes/yolo_jev](https://github.com/CristianYepes/yolo_jev) — observed / other — ⭐0
