@@ -10486,3 +10486,13 @@
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [somuai/jev-pr-sec-bench](https://github.com/somuai/jev-pr-sec-bench) — inferred / agent-tooling — ⭐0
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+
+## 2026-11-30T06:36:07+08:00
+- 收录总数 **791**；本次更新新增 **7**
+- `+` [pambrose/jev4k](https://github.com/pambrose/jev4k) — inferred / community-sdk — ⭐12
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐9
+- `+` [ms1963/Mercury-Agent-featuring-Jev](https://github.com/ms1963/Mercury-Agent-featuring-Jev) — inferred / community-sdk — ⭐2
+- `+` [mohamedAtoui/jev-evidence-check](https://github.com/mohamedAtoui/jev-evidence-check) — observed / other — ⭐0
+- `+` [mohamedAtoui/Jev-project](https://github.com/mohamedAtoui/Jev-project) — inferred / apps-demos — ⭐0
+- `+` [project-blockwarriors/dreamweaver-jev-raider](https://github.com/project-blockwarriors/dreamweaver-jev-raider) — inferred / agent-tooling — ⭐0
+- `+` [project-blockwarriors/dreamweaver-jev-collector](https://github.com/project-blockwarriors/dreamweaver-jev-collector) — inferred / agent-tooling — ⭐0
