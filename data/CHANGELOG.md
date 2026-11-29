@@ -10463,3 +10463,12 @@
 - `+` [byte5ai/idaria-jev-plugin](https://github.com/byte5ai/idaria-jev-plugin) — inferred / agent-tooling — ⭐0
 - `+` [bobhuff0/ramey-memo-opus55-jev](https://github.com/bobhuff0/ramey-memo-opus55-jev) — inferred / agent-tooling — ⭐0
 - `+` [sujalkanere/jev-creator-decoder](https://github.com/sujalkanere/jev-creator-decoder) — inferred / other — ⭐0
+
+## 2026-11-30T02:24:06+08:00
+- 收录总数 **790**；本次更新新增 **6**
+- `+` [AnkitNayak-dev/QJev-1.5B](https://github.com/AnkitNayak-dev/QJev-1.5B) — inferred / research-models — ⭐3
+- `+` [Magier/Jev-Ran](https://github.com/Magier/Jev-Ran) — inferred / agent-tooling — ⭐0
+- `+` [jerryfane/omp-jev-router](https://github.com/jerryfane/omp-jev-router) — inferred / community-sdk — ⭐0
+- `+` [LEQfight/Jev-Ranker](https://github.com/LEQfight/Jev-Ranker) — inferred / other — ⭐0
+- `+` [hitkumar/system_one_models](https://github.com/hitkumar/system_one_models) — observed / other — ⭐0
+- `+` [syt-nju/jev](https://github.com/syt-nju/jev) — inferred / evaluation — ⭐0
