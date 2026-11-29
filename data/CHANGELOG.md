@@ -10388,3 +10388,10 @@
 - `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
 - `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
 - `+` [schalkneethling/jev-lint](https://github.com/schalkneethling/jev-lint) — inferred / other — ⭐1
+
+## 2026-11-29T08:24:19+08:00
+- 收录总数 **783**；本次更新新增 **4**
+- `+` [pablozr/JevGuard](https://github.com/pablozr/JevGuard) — inferred / agent-tooling — ⭐1
+- `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [yellowandrew23/jev-command-guard](https://github.com/yellowandrew23/jev-command-guard) — inferred / agent-tooling — ⭐0
