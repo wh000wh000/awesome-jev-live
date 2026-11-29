@@ -10454,3 +10454,12 @@
 - `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
 - `+` [ysu7120-lab/Jev-Agent-auto-ocastration](https://github.com/ysu7120-lab/Jev-Agent-auto-ocastration) — inferred / agent-tooling — ⭐0
 - `+` [createrW/jev-routing](https://github.com/createrW/jev-routing) — inferred / community-sdk — ⭐0
+
+## 2026-11-30T00:18:19+08:00
+- 收录总数 **792**；本次更新新增 **6**
+- `+` [CheshiAI/Cheshi](https://github.com/CheshiAI/Cheshi) — inferred / community-sdk — ⭐19
+- `+` [shikaizhong-design/ego-jev-ultrafast](https://github.com/shikaizhong-design/ego-jev-ultrafast) — inferred / agent-tooling — ⭐3
+- `+` [DuvInc/jev-table-import-mapper](https://github.com/DuvInc/jev-table-import-mapper) — inferred / research-models — ⭐1
+- `+` [byte5ai/idaria-jev-plugin](https://github.com/byte5ai/idaria-jev-plugin) — inferred / agent-tooling — ⭐0
+- `+` [bobhuff0/ramey-memo-opus55-jev](https://github.com/bobhuff0/ramey-memo-opus55-jev) — inferred / agent-tooling — ⭐0
+- `+` [sujalkanere/jev-creator-decoder](https://github.com/sujalkanere/jev-creator-decoder) — inferred / other — ⭐0
