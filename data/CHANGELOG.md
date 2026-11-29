@@ -10427,3 +10427,9 @@
 - `+` [chez-shanpu/typesafeai-go](https://github.com/chez-shanpu/typesafeai-go) — observed / community-sdk — ⭐1
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
 - `+` [raycollabs/laiaric](https://github.com/raycollabs/laiaric) — observed / agent-tooling — ⭐0
+
+## 2026-11-29T16:45:52+08:00
+- 收录总数 **793**；本次更新新增 **3**
+- `+` [llmrix/llmrix-router](https://github.com/llmrix/llmrix-router) — inferred / community-sdk — ⭐11
+- `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
+- `+` [happydesk213124/JevArchive2](https://github.com/happydesk213124/JevArchive2) — inferred / other — ⭐0
