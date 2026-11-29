@@ -10433,3 +10433,24 @@
 - `+` [llmrix/llmrix-router](https://github.com/llmrix/llmrix-router) — inferred / community-sdk — ⭐11
 - `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
 - `+` [happydesk213124/JevArchive2](https://github.com/happydesk213124/JevArchive2) — inferred / other — ⭐0
+
+## 2026-11-29T22:11:46+08:00
+- 收录总数 **803**；本次更新新增 **18**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [JunMa11/MedJev](https://github.com/JunMa11/MedJev) — inferred / other — ⭐129
+- `+` [john-rocky/coreai-kit](https://github.com/john-rocky/coreai-kit) — observed / community-sdk — ⭐125
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) — inferred / agent-tooling — ⭐23
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [hasim2006/JEVDrive](https://github.com/hasim2006/JEVDrive) — inferred / apps-demos — ⭐1
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [Anil567849/jev-dino-automation](https://github.com/Anil567849/jev-dino-automation) — inferred / agent-tooling — ⭐0
+- `+` [ease-my-work/jev-step-by-step](https://github.com/ease-my-work/jev-step-by-step) — inferred / agent-tooling — ⭐0
+- `+` [Gowthamprakashm/system-one-ai-jev-java](https://github.com/Gowthamprakashm/system-one-ai-jev-java) — inferred / routing-guardrails — ⭐0
+- `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
+- `+` [ysu7120-lab/Jev-Agent-auto-ocastration](https://github.com/ysu7120-lab/Jev-Agent-auto-ocastration) — inferred / agent-tooling — ⭐0
+- `+` [createrW/jev-routing](https://github.com/createrW/jev-routing) — inferred / community-sdk — ⭐0
