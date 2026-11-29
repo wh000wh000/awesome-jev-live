@@ -10420,3 +10420,10 @@
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [lens365/jev-sentiment](https://github.com/lens365/jev-sentiment) — inferred / evaluation — ⭐0
 - `+` [j1s4nn/JevSky](https://github.com/j1s4nn/JevSky) — inferred / other — ⭐0
+
+## 2026-11-29T14:40:29+08:00
+- 收录总数 **795**；本次更新新增 **4**
+- `+` [ZSN2024/AgenticJevNav](https://github.com/ZSN2024/AgenticJevNav) — inferred / agent-tooling — ⭐1
+- `+` [chez-shanpu/typesafeai-go](https://github.com/chez-shanpu/typesafeai-go) — observed / community-sdk — ⭐1
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [raycollabs/laiaric](https://github.com/raycollabs/laiaric) — observed / agent-tooling — ⭐0
