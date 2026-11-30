@@ -10559,3 +10559,26 @@
 - `+` [mariobgsp/trading-jev](https://github.com/mariobgsp/trading-jev) — inferred / apps-demos — ⭐0
 - `+` [AlenKabdislam/eventum-jev-benchmark](https://github.com/AlenKabdislam/eventum-jev-benchmark) — observed / evaluation — ⭐0
 - `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
+
+## 2026-11-30T23:29:11+08:00
+- 收录总数 **757**；本次更新新增 **20**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [andrewncheng/jevidence](https://github.com/andrewncheng/jevidence) — observed / other — ⭐1
+- `+` [cocodedk/jev-bench](https://github.com/cocodedk/jev-bench) — inferred / evaluation — ⭐1
+- `+` [knowlet/JevGuard-NSFA](https://github.com/knowlet/JevGuard-NSFA) — inferred / agent-tooling — ⭐0
+- `+` [j2launay/jev-decision-models-xai](https://github.com/j2launay/jev-decision-models-xai) — inferred / evaluation — ⭐0
+- `+` [YaoWangyinjie/Judge_jev](https://github.com/YaoWangyinjie/Judge_jev) — inferred / agent-tooling — ⭐0
+- `+` [XiWenRen/JevTodo](https://github.com/XiWenRen/JevTodo) — inferred / other — ⭐0
+- `+` [OpenSWE/jev-browser-use-mcp](https://github.com/OpenSWE/jev-browser-use-mcp) — inferred / agent-tooling — ⭐0
+- `+` [arterialist/jev-robot](https://github.com/arterialist/jev-robot) — inferred / routing-guardrails — ⭐0
+- `+` [surajmhaske02/jev-as-judge](https://github.com/surajmhaske02/jev-as-judge) — inferred / agent-tooling — ⭐0
+- `+` [dexmac221/system-switch](https://github.com/dexmac221/system-switch) — observed / research-models — ⭐0
+- `+` [knowlet/agentworld-web-simulator](https://github.com/knowlet/agentworld-web-simulator) — observed / agent-tooling — ⭐0
+- `+` [hollosigergely/system1-paper-testbed](https://github.com/hollosigergely/system1-paper-testbed) — observed / research-models — ⭐0
