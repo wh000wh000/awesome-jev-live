@@ -10590,3 +10590,15 @@
 - `+` [dylanfesta/RSS-Sci-Jev-Reader](https://github.com/dylanfesta/RSS-Sci-Jev-Reader) — inferred / agent-tooling — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
 - `+` [Kjev0/JevVPN](https://github.com/Kjev0/JevVPN) — inferred / apps-demos — ⭐0
+
+## 2026-12-01T03:43:32+08:00
+- 收录总数 **751**；本次更新新增 **9**
+- `+` [Decido is #2 on the leaderboard for catching AI hallucinations, ahead of GPT,Jev](https://news.ycombinator.com/item?id=50703592) — observed / media-discussions — ⭐3
+- `+` [devanshupathak9/jev-reranker](https://github.com/devanshupathak9/jev-reranker) — inferred / agent-tooling — ⭐0
+- `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
+- `+` [Hemanth9835/NLP-to-Jev](https://github.com/Hemanth9835/NLP-to-Jev) — inferred / other — ⭐0
+- `+` [jumakuyevferhat-source/jev-router](https://github.com/jumakuyevferhat-source/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
+- `+` [ArsalanKaleem/sindhi-JEV](https://github.com/ArsalanKaleem/sindhi-JEV) — inferred / evaluation — ⭐0
+- `+` [opellius-ai/som-vs-llm-article](https://github.com/opellius-ai/som-vs-llm-article) — observed / media-discussions — ⭐0
+- `+` [Ecancan/jev-auto-routing](https://github.com/Ecancan/jev-auto-routing) — inferred / routing-guardrails — ⭐0
