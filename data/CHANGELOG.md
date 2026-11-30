@@ -10550,3 +10550,12 @@
 - `+` [eightman999/open-jev-coreml](https://github.com/eightman999/open-jev-coreml) — inferred / evaluation — ⭐0
 - `+` [hamdanraja/SystemOne](https://github.com/hamdanraja/SystemOne) — observed / agent-tooling — ⭐0
 - `+` [bhhoang/soma](https://github.com/bhhoang/soma) — observed / other — ⭐0
+
+## 2026-11-30T21:22:19+08:00
+- 收录总数 **789**；本次更新新增 **6**
+- `+` [The Hitchhiker's Guide to System One Models](https://news.ycombinator.com/item?id=50301027) — observed / media-discussions — ⭐2
+- `+` [sunilmehta-si/jev-inference-router](https://github.com/sunilmehta-si/jev-inference-router) — inferred / routing-guardrails — ⭐0
+- `+` [taifoon-io/jev](https://github.com/taifoon-io/jev) — inferred / agent-tooling — ⭐0
+- `+` [mariobgsp/trading-jev](https://github.com/mariobgsp/trading-jev) — inferred / apps-demos — ⭐0
+- `+` [AlenKabdislam/eventum-jev-benchmark](https://github.com/AlenKabdislam/eventum-jev-benchmark) — observed / evaluation — ⭐0
+- `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0

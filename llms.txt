@@ -6,8 +6,8 @@
 > grade saying how much was actually verified. Rebuilt every two hours in
 > twenty languages.
 
-Last generated: 2026-11-30T19:17:12+08:00
-Entries: 788
+Last generated: 2026-11-30T21:23:43+08:00
+Entries: 789
 
 ## What Jev is
 
@@ -28,13 +28,13 @@ The grade describes how much was verified, not how good a project is.
 
 ## Sections
 
-- agent-tooling: 259 entries
-- community-sdk: 147 entries
-- other: 84 entries
-- evaluation: 80 entries
-- media-discussions: 71 entries
+- agent-tooling: 257 entries
+- community-sdk: 146 entries
+- other: 85 entries
+- evaluation: 81 entries
+- media-discussions: 72 entries
 - research-models: 53 entries
-- routing-guardrails: 46 entries
+- routing-guardrails: 47 entries
 - apps-demos: 42 entries
 - official-sdk: 6 entries
 
