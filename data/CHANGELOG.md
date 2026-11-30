@@ -10496,3 +10496,8 @@
 - `+` [mohamedAtoui/Jev-project](https://github.com/mohamedAtoui/Jev-project) — inferred / apps-demos — ⭐0
 - `+` [project-blockwarriors/dreamweaver-jev-raider](https://github.com/project-blockwarriors/dreamweaver-jev-raider) — inferred / agent-tooling — ⭐0
 - `+` [project-blockwarriors/dreamweaver-jev-collector](https://github.com/project-blockwarriors/dreamweaver-jev-collector) — inferred / agent-tooling — ⭐0
+
+## 2026-11-30T08:41:51+08:00
+- 收录总数 **787**；本次更新新增 **2**
+- `+` [sqwishai/ippon](https://github.com/sqwishai/ippon) — inferred / agent-tooling — ⭐63
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
