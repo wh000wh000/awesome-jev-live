@@ -10602,3 +10602,11 @@
 - `+` [ArsalanKaleem/sindhi-JEV](https://github.com/ArsalanKaleem/sindhi-JEV) — inferred / evaluation — ⭐0
 - `+` [opellius-ai/som-vs-llm-article](https://github.com/opellius-ai/som-vs-llm-article) — observed / media-discussions — ⭐0
 - `+` [Ecancan/jev-auto-routing](https://github.com/Ecancan/jev-auto-routing) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-01T05:50:15+08:00
+- 收录总数 **753**；本次更新新增 **5**
+- `+` [backant-io/jevelry](https://github.com/backant-io/jevelry) — inferred / agent-tooling — ⭐13
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [kylebrodeur/jev-toolkit](https://github.com/kylebrodeur/jev-toolkit) — inferred / community-sdk — ⭐0
+- `+` [nik1tsyganov/jev-mcp](https://github.com/nik1tsyganov/jev-mcp) — inferred / agent-tooling — ⭐0
+- `+` [pepperveneer21/train-jev](https://github.com/pepperveneer21/train-jev) — inferred / evaluation — ⭐0
