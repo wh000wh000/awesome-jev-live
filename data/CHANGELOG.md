@@ -10501,3 +10501,11 @@
 - 收录总数 **787**；本次更新新增 **2**
 - `+` [sqwishai/ippon](https://github.com/sqwishai/ippon) — inferred / agent-tooling — ⭐63
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-11-30T10:47:28+08:00
+- 收录总数 **788**；本次更新新增 **5**
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐23
+- `+` [CompleteTech-LLC-AI-Research/jev-311-heatmap](https://github.com/CompleteTech-LLC-AI-Research/jev-311-heatmap) — inferred / community-sdk — ⭐3
+- `+` [Jev-Engineering/jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) — inferred / agent-tooling — ⭐1
+- `+` [sukritisehgal-28/jev-dashboards](https://github.com/sukritisehgal-28/jev-dashboards) — inferred / evaluation — ⭐0
+- `+` [gmrfx2026/jev-agent2](https://github.com/gmrfx2026/jev-agent2) — inferred / agent-tooling — ⭐0
