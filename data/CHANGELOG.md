@@ -10509,3 +10509,7 @@
 - `+` [Jev-Engineering/jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) — inferred / agent-tooling — ⭐1
 - `+` [sukritisehgal-28/jev-dashboards](https://github.com/sukritisehgal-28/jev-dashboards) — inferred / evaluation — ⭐0
 - `+` [gmrfx2026/jev-agent2](https://github.com/gmrfx2026/jev-agent2) — inferred / agent-tooling — ⭐0
+
+## 2026-11-30T12:54:10+08:00
+- 收录总数 **786**；本次更新新增 **1**
+- `+` [yuyang2230/jev-agent-skill](https://github.com/yuyang2230/jev-agent-skill) — inferred / agent-tooling — ⭐1
