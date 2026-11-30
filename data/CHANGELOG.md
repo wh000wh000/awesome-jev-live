@@ -10610,3 +10610,14 @@
 - `+` [kylebrodeur/jev-toolkit](https://github.com/kylebrodeur/jev-toolkit) — inferred / community-sdk — ⭐0
 - `+` [nik1tsyganov/jev-mcp](https://github.com/nik1tsyganov/jev-mcp) — inferred / agent-tooling — ⭐0
 - `+` [pepperveneer21/train-jev](https://github.com/pepperveneer21/train-jev) — inferred / evaluation — ⭐0
+
+## 2026-12-01T07:56:49+08:00
+- 收录总数 **760**；本次更新新增 **8**
+- `+` [sunyasheng/JevGPT](https://github.com/sunyasheng/JevGPT) — inferred / agent-tooling — ⭐59
+- `+` [pinecone-io/cultivar](https://github.com/pinecone-io/cultivar) — inferred / community-sdk — ⭐42
+- `+` [Endgame-Labs/understudy](https://github.com/Endgame-Labs/understudy) — observed / research-models — ⭐8
+- `+` [PyModel/verdict](https://github.com/PyModel/verdict) — unverified / evaluation — ⭐5
+- `+` [CompleteTech-LLC-AI-Research/jev-context-fabric](https://github.com/CompleteTech-LLC-AI-Research/jev-context-fabric) — inferred / agent-tooling — ⭐1
+- `+` [CompleteTech-LLC-AI-Research/jev-prune-kit](https://github.com/CompleteTech-LLC-AI-Research/jev-prune-kit) — inferred / agent-tooling — ⭐1
+- `+` [amandaarruda/criacomp-jev-nvidia](https://github.com/amandaarruda/criacomp-jev-nvidia) — inferred / other — ⭐0
+- `+` [frederico-kluser/som-webcore](https://github.com/frederico-kluser/som-webcore) — observed / apps-demos — ⭐0
