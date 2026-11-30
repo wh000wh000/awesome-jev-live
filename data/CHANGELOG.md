@@ -10582,3 +10582,11 @@
 - `+` [dexmac221/system-switch](https://github.com/dexmac221/system-switch) — observed / research-models — ⭐0
 - `+` [knowlet/agentworld-web-simulator](https://github.com/knowlet/agentworld-web-simulator) — observed / agent-tooling — ⭐0
 - `+` [hollosigergely/system1-paper-testbed](https://github.com/hollosigergely/system1-paper-testbed) — observed / research-models — ⭐0
+
+## 2026-12-01T01:36:42+08:00
+- 收录总数 **749**；本次更新新增 **5**
+- `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐158
+- `+` [Rvn0xsy/kev-gate](https://github.com/Rvn0xsy/kev-gate) — unverified / agent-tooling — ⭐3
+- `+` [dylanfesta/RSS-Sci-Jev-Reader](https://github.com/dylanfesta/RSS-Sci-Jev-Reader) — inferred / agent-tooling — ⭐0
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+- `+` [Kjev0/JevVPN](https://github.com/Kjev0/JevVPN) — inferred / apps-demos — ⭐0
