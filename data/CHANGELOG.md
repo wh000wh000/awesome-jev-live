@@ -10541,3 +10541,12 @@
 - `+` [cheoljoo/open-jev](https://github.com/cheoljoo/open-jev) — inferred / other — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [CompleteTech-LLC-AI-Research/jev-codex-approval](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) — inferred / agent-tooling — ⭐0
+
+## 2026-11-30T19:15:59+08:00
+- 收录总数 **788**；本次更新新增 **6**
+- `+` [QwenAudio/Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev) — inferred / other — ⭐27
+- `+` [XD111ds/GUI-JEV-REPO](https://github.com/XD111ds/GUI-JEV-REPO) — inferred / other — ⭐19
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [eightman999/open-jev-coreml](https://github.com/eightman999/open-jev-coreml) — inferred / evaluation — ⭐0
+- `+` [hamdanraja/SystemOne](https://github.com/hamdanraja/SystemOne) — observed / agent-tooling — ⭐0
+- `+` [bhhoang/soma](https://github.com/bhhoang/soma) — observed / other — ⭐0
