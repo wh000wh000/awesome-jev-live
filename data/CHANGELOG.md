@@ -10529,3 +10529,15 @@
 - `+` [fal3/grokbot-jev-skills](https://github.com/fal3/grokbot-jev-skills) — inferred / agent-tooling — ⭐1
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
 - `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
+
+## 2026-11-30T17:09:42+08:00
+- 收录总数 **787**；本次更新新增 **9**
+- `+` [ejhshen/OpenJev](https://github.com/ejhshen/OpenJev) — inferred / research-models — ⭐27
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐14
+- `+` [n23eos/jev-skills](https://github.com/n23eos/jev-skills) — inferred / agent-tooling — ⭐6
+- `+` [samadpls/onepass-decision-model](https://github.com/samadpls/onepass-decision-model) — inferred / evaluation — ⭐3
+- `+` [Hyper-AI-Lab/openclaw-jev](https://github.com/Hyper-AI-Lab/openclaw-jev) — inferred / community-sdk — ⭐1
+- `+` [rhiza-fr/jev2structured](https://github.com/rhiza-fr/jev2structured) — inferred / community-sdk — ⭐0
+- `+` [cheoljoo/open-jev](https://github.com/cheoljoo/open-jev) — inferred / other — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [CompleteTech-LLC-AI-Research/jev-codex-approval](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) — inferred / agent-tooling — ⭐0
