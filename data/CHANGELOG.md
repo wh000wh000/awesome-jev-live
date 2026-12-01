@@ -10646,3 +10646,9 @@
 - `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
 - `+` [Manishekhar001/mini-clm](https://github.com/Manishekhar001/mini-clm) — observed / research-models — ⭐0
 - `+` [Zoellent/xjyh-jev-1.4](https://huggingface.co/Zoellent/xjyh-jev-1.4) — observed / research-models — ⭐0
+
+## 2026-12-01T14:22:16+08:00
+- 收录总数 **761**；本次更新新增 **3**
+- `+` [jhq1234/MemJev](https://github.com/jhq1234/MemJev) — inferred / routing-guardrails — ⭐3
+- `+` [JienWeng/jev-trader](https://github.com/JienWeng/jev-trader) — inferred / routing-guardrails — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
