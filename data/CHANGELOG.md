@@ -10652,3 +10652,13 @@
 - `+` [jhq1234/MemJev](https://github.com/jhq1234/MemJev) — inferred / routing-guardrails — ⭐3
 - `+` [JienWeng/jev-trader](https://github.com/JienWeng/jev-trader) — inferred / routing-guardrails — ⭐0
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+
+## 2026-12-01T16:29:20+08:00
+- 收录总数 **763**；本次更新新增 **7**
+- `+` [tinyhumansai/tinycomputer](https://github.com/tinyhumansai/tinycomputer) — unverified / agent-tooling — ⭐13
+- `+` [BramVR/jev-batch](https://github.com/BramVR/jev-batch) — inferred / community-sdk — ⭐0
+- `+` [shabbirdwd53/jev-router](https://github.com/shabbirdwd53/jev-router) — inferred / routing-guardrails — ⭐0
+- `+` [jevplay-games/jev-sudoku-analytics](https://github.com/jevplay-games/jev-sudoku-analytics) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-arcade-hub](https://github.com/jevplay-games/jev-arcade-hub) — inferred / apps-demos — ⭐0
+- `+` [etha09/jev-ai](https://github.com/etha09/jev-ai) — inferred / apps-demos — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
