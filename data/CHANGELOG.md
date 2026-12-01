@@ -10662,3 +10662,15 @@
 - `+` [jevplay-games/jev-arcade-hub](https://github.com/jevplay-games/jev-arcade-hub) — inferred / apps-demos — ⭐0
 - `+` [etha09/jev-ai](https://github.com/etha09/jev-ai) — inferred / apps-demos — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+
+## 2026-12-01T18:36:39+08:00
+- 收录总数 **763**；本次更新新增 **9**
+- `+` [shaharia-lab/jev-cli](https://github.com/shaharia-lab/jev-cli) — inferred / community-sdk — ⭐47
+- `+` [tontoko/jev-browser](https://github.com/tontoko/jev-browser) — inferred / community-sdk — ⭐13
+- `+` [dubianche123/the-regular-qq-bot](https://github.com/dubianche123/the-regular-qq-bot) — unverified / agent-tooling — ⭐3
+- `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-connect-four](https://github.com/jevplay-games/jev-connect-four) — inferred / apps-demos — ⭐0
+- `+` [wobudaoa/JevSched-release](https://github.com/wobudaoa/JevSched-release) — observed / research-models — ⭐0
+- `+` [Verbasik/Jev-like](https://github.com/Verbasik/Jev-like) — inferred / research-models — ⭐0
+- `+` [kasperihallinen/football-ai](https://github.com/kasperihallinen/football-ai) — observed / other — ⭐0
+- `+` [fzantalis/autovidclip](https://github.com/fzantalis/autovidclip) — observed / apps-demos — ⭐0
