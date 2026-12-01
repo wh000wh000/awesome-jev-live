@@ -10674,3 +10674,14 @@
 - `+` [Verbasik/Jev-like](https://github.com/Verbasik/Jev-like) — inferred / research-models — ⭐0
 - `+` [kasperihallinen/football-ai](https://github.com/kasperihallinen/football-ai) — observed / other — ⭐0
 - `+` [fzantalis/autovidclip](https://github.com/fzantalis/autovidclip) — observed / apps-demos — ⭐0
+
+## 2026-12-01T20:43:37+08:00
+- 收录总数 **765**；本次更新新增 **8**
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐9
+- `+` [peculiar-ragdoll/callosum](https://github.com/peculiar-ragdoll/callosum) — unverified / agent-tooling — ⭐6
+- `+` [jevplay-games/jev-factorio-agent](https://github.com/jevplay-games/jev-factorio-agent) — inferred / agent-tooling — ⭐4
+- `+` [jevplay-games/jev-mastermind](https://github.com/jevplay-games/jev-mastermind) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-guess-who](https://github.com/jevplay-games/jev-guess-who) — inferred / apps-demos — ⭐0
+- `+` [Hemanth9835/NLP-to-Jev](https://github.com/Hemanth9835/NLP-to-Jev) — inferred / other — ⭐0
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+- `+` [stefanoCassola/jev-governor](https://github.com/stefanoCassola/jev-governor) — inferred / evaluation — ⭐0
