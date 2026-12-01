@@ -10685,3 +10685,11 @@
 - `+` [Hemanth9835/NLP-to-Jev](https://github.com/Hemanth9835/NLP-to-Jev) — inferred / other — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
 - `+` [stefanoCassola/jev-governor](https://github.com/stefanoCassola/jev-governor) — inferred / evaluation — ⭐0
+
+## 2026-12-01T22:50:55+08:00
+- 收录总数 **764**；本次更新新增 **5**
+- `+` [VianneyMI/clairic](https://github.com/VianneyMI/clairic) — inferred / community-sdk — ⭐3
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [mikecann/magic-jev-ball](https://github.com/mikecann/magic-jev-ball) — inferred / routing-guardrails — ⭐2
+- `+` [Show HN: Whisper.horse, a Daily Puzzle with Jev](https://news.ycombinator.com/item?id=50715268) — observed / media-discussions — ⭐2
+- `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
