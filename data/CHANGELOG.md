@@ -10738,3 +10738,10 @@
 - `+` [gadri-07/jev-feed](https://github.com/gadri-07/jev-feed) — inferred / routing-guardrails — ⭐0
 - `+` [noeazar/system-one-model-demo](https://github.com/noeazar/system-one-model-demo) — observed / apps-demos — ⭐0
 - `+` [prith27/jev-routing](https://github.com/prith27/jev-routing) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-02T12:25:05+08:00
+- 收录总数 **763**；本次更新新增 **4**
+- `+` [bigdra50/a-tour-of-jev](https://github.com/bigdra50/a-tour-of-jev) — inferred / apps-demos — ⭐0
+- `+` [heiwa4126/jev-bun1](https://github.com/heiwa4126/jev-bun1) — inferred / community-sdk — ⭐0
+- `+` [heiwa4126/jev-node1](https://github.com/heiwa4126/jev-node1) — inferred / community-sdk — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
