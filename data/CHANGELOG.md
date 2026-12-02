@@ -10710,3 +10710,31 @@
 - `+` [WesleySmits/spark-jev-email-triage](https://github.com/WesleySmits/spark-jev-email-triage) — inferred / community-sdk — ⭐0
 - `+` [Yomiamy/jev-mobile-mcp](https://github.com/Yomiamy/jev-mobile-mcp) — inferred / agent-tooling — ⭐0
 - `+` [pedrovcb/jevHardwareEval](https://github.com/pedrovcb/jevHardwareEval) — inferred / evaluation — ⭐0
+
+## 2026-12-02T10:15:42+08:00
+- 收录总数 **766**；本次更新新增 **25**
+- `+` [daseinlabs/open-jev](https://github.com/daseinlabs/open-jev) — inferred / other — ⭐138
+- `+` [mizchi/jev-playground](https://github.com/mizchi/jev-playground) — inferred / apps-demos — ⭐74
+- `+` [Nasrallah-AL/jev-cli](https://github.com/Nasrallah-AL/jev-cli) — inferred / community-sdk — ⭐23
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [Kevthetech143/super-jev](https://github.com/Kevthetech143/super-jev) — inferred / other — ⭐14
+- `+` [romeromarcelo/jev-retrieval](https://github.com/romeromarcelo/jev-retrieval) — inferred / community-sdk — ⭐10
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [TraxSharp/Trax](https://github.com/TraxSharp/Trax) — inferred / community-sdk — ⭐8
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) — inferred / agent-tooling — ⭐4
+- `+` [2skr1996-cloud/kira-ai-plugin-multi-decision](https://github.com/2skr1996-cloud/kira-ai-plugin-multi-decision) — unverified / agent-tooling — ⭐3
+- `+` [alexei-led/codex-router](https://github.com/alexei-led/codex-router) — inferred / community-sdk — ⭐3
+- `+` [Momen-devv/multitenant-ecommerce](https://github.com/Momen-devv/multitenant-ecommerce) — inferred / community-sdk — ⭐3
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / other — ⭐2
+- `+` [twilso24/jev_router](https://github.com/twilso24/jev_router) — inferred / agent-tooling — ⭐1
+- `+` [chenxianfu1378817/jev-shortcuts-config](https://github.com/chenxianfu1378817/jev-shortcuts-config) — inferred / other — ⭐1
+- `+` [YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin) — inferred / agent-tooling — ⭐0
+- `+` [dougwithseismic/hookvault](https://github.com/dougwithseismic/hookvault) — observed / community-sdk — ⭐0
+- `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [jeppevammenkristensen/jev-runner](https://github.com/jeppevammenkristensen/jev-runner) — inferred / community-sdk — ⭐0
+- `+` [alancoppin1/jev-bot-clock](https://github.com/alancoppin1/jev-bot-clock) — inferred / research-models — ⭐0
+- `+` [gadri-07/jev-feed](https://github.com/gadri-07/jev-feed) — inferred / routing-guardrails — ⭐0
+- `+` [noeazar/system-one-model-demo](https://github.com/noeazar/system-one-model-demo) — observed / apps-demos — ⭐0
+- `+` [prith27/jev-routing](https://github.com/prith27/jev-routing) — inferred / routing-guardrails — ⭐0
