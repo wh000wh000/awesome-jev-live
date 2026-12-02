@@ -10805,3 +10805,11 @@
 - `+` [vibefilter/filament](https://github.com/vibefilter/filament) — inferred / community-sdk — ⭐4
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [basi/typesafe-ai-php-client](https://github.com/basi/typesafe-ai-php-client) — observed / community-sdk — ⭐0
+
+## 2026-12-03T01:05:52+08:00
+- 收录总数 **764**；本次更新新增 **5**
+- `+` [JunMa11/MedJev](https://github.com/JunMa11/MedJev) — inferred / other — ⭐129
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [vij-sameerb5/JevX](https://github.com/vij-sameerb5/JevX) — inferred / agent-tooling — ⭐6
+- `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
+- `+` [vanch007/mlx-qwen-audio-jev](https://github.com/vanch007/mlx-qwen-audio-jev) — inferred / research-models — ⭐0
