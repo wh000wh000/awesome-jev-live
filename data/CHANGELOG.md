@@ -10798,3 +10798,10 @@
 - `+` [p-hoep/jevma-4-E2B-it-MLX-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-MLX-4bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-4bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-8bit) — observed / research-models — ⭐0
+
+## 2026-12-02T22:58:41+08:00
+- 收录总数 **767**；本次更新新增 **4**
+- `+` [0xCavaliers/Jev_Workflow](https://github.com/0xCavaliers/Jev_Workflow) — inferred / agent-tooling — ⭐7
+- `+` [vibefilter/filament](https://github.com/vibefilter/filament) — inferred / community-sdk — ⭐4
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [basi/typesafe-ai-php-client](https://github.com/basi/typesafe-ai-php-client) — observed / community-sdk — ⭐0
