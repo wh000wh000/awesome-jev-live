@@ -10838,3 +10838,12 @@
 - `+` [StoneHub/jev-mcp](https://github.com/StoneHub/jev-mcp) — inferred / community-sdk — ⭐0
 - `+` [ParsaBordbar/jev_calorie_checker](https://github.com/ParsaBordbar/jev_calorie_checker) — observed / evaluation — ⭐0
 - `+` [joshua-schuessler/Databricks-Jev-Showcase](https://github.com/joshua-schuessler/Databricks-Jev-Showcase) — inferred / media-discussions — ⭐0
+
+## 2026-12-03T07:26:38+08:00
+- 收录总数 **762**；本次更新新增 **6**
+- `+` [pinecone-io/cultivar](https://github.com/pinecone-io/cultivar) — inferred / community-sdk — ⭐42
+- `+` [BrendanH18/OpenStreetDrive](https://github.com/BrendanH18/OpenStreetDrive) — inferred / agent-tooling — ⭐15
+- `+` [bgrablin/hermes-switchyard](https://github.com/bgrablin/hermes-switchyard) — inferred / agent-tooling — ⭐13
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [pepperveneer21/train-jev](https://github.com/pepperveneer21/train-jev) — inferred / evaluation — ⭐0
+- `+` [ljt019/tusk](https://github.com/ljt019/tusk) — observed / other — ⭐0
