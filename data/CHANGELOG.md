@@ -10784,3 +10784,17 @@
 - `+` [lnnew/JEVNeuron](https://github.com/lnnew/JEVNeuron) — inferred / routing-guardrails — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it](https://huggingface.co/p-hoep/jevma-4-E2B-it) — observed / research-models — ⭐0
+
+## 2026-12-02T20:51:26+08:00
+- 收录总数 **766**；本次更新新增 **11**
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [The Hitchhiker's Guide to System One Models](https://news.ycombinator.com/item?id=50301027) — observed / media-discussions — ⭐2
+- `+` [vitas/dsh-jev-subagent-dispatch](https://github.com/vitas/dsh-jev-subagent-dispatch) — inferred / agent-tooling — ⭐1
+- `+` [Wuzheng02/Jev-Agent-Workflows](https://github.com/Wuzheng02/Jev-Agent-Workflows) — inferred / agent-tooling — ⭐0
+- `+` [raniellimontagna/jev-guard-mcp](https://github.com/raniellimontagna/jev-guard-mcp) — inferred / agent-tooling — ⭐0
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+- `+` [KhoiNguyenDinh523/AIGW-JEV-Guardrail-Testing](https://github.com/KhoiNguyenDinh523/AIGW-JEV-Guardrail-Testing) — inferred / routing-guardrails — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-MLX-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-MLX-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-MLX-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-MLX-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-8bit) — observed / research-models — ⭐0
