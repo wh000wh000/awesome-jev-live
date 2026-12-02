@@ -10826,3 +10826,15 @@
 - `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
 - `+` [onlydole/jev-oss-demo](https://github.com/onlydole/jev-oss-demo) — inferred / routing-guardrails — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25) — observed / research-models — ⭐0
+
+## 2026-12-03T05:20:00+08:00
+- 收录总数 **761**；本次更新新增 **9**
+- `+` [avalonreset/legends-jev](https://github.com/avalonreset/legends-jev) — inferred / community-sdk — ⭐5
+- `+` [inboxpraveen/Cleanframe](https://github.com/inboxpraveen/Cleanframe) — inferred / agent-tooling — ⭐5
+- `+` [tearoom1/uniform-spam-words](https://github.com/tearoom1/uniform-spam-words) — unverified / agent-tooling — ⭐4
+- `+` [ab2webco/orca-jev-advisor](https://github.com/ab2webco/orca-jev-advisor) — inferred / agent-tooling — ⭐1
+- `+` [socialiserapp-design/BGZFLOW](https://github.com/socialiserapp-design/BGZFLOW) — observed / agent-tooling — ⭐1
+- `+` [danfry1/jev-triage](https://github.com/danfry1/jev-triage) — inferred / routing-guardrails — ⭐1
+- `+` [StoneHub/jev-mcp](https://github.com/StoneHub/jev-mcp) — inferred / community-sdk — ⭐0
+- `+` [ParsaBordbar/jev_calorie_checker](https://github.com/ParsaBordbar/jev_calorie_checker) — observed / evaluation — ⭐0
+- `+` [joshua-schuessler/Databricks-Jev-Showcase](https://github.com/joshua-schuessler/Databricks-Jev-Showcase) — inferred / media-discussions — ⭐0
