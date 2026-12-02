@@ -10813,3 +10813,16 @@
 - `+` [vij-sameerb5/JevX](https://github.com/vij-sameerb5/JevX) — inferred / agent-tooling — ⭐6
 - `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
 - `+` [vanch007/mlx-qwen-audio-jev](https://github.com/vanch007/mlx-qwen-audio-jev) — inferred / research-models — ⭐0
+
+## 2026-12-03T03:12:50+08:00
+- 收录总数 **761**；本次更新新增 **10**
+- `+` [myc0576/SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) — inferred / community-sdk — ⭐26
+- `+` [jesset/pi-verdict](https://github.com/jesset/pi-verdict) — inferred / agent-tooling — ⭐14
+- `+` [onlydole/jev-oss](https://github.com/onlydole/jev-oss) — inferred / research-models — ⭐0
+- `+` [olegedly/dsh-plugin-jev-mcp](https://github.com/olegedly/dsh-plugin-jev-mcp) — inferred / agent-tooling — ⭐0
+- `+` [ayakase/jevTest](https://github.com/ayakase/jevTest) — inferred / routing-guardrails — ⭐0
+- `+` [7hemas7er/jev-hooks](https://github.com/7hemas7er/jev-hooks) — inferred / agent-tooling — ⭐0
+- `+` [romain-cll/reflex-rag](https://github.com/romain-cll/reflex-rag) — observed / community-sdk — ⭐0
+- `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
+- `+` [onlydole/jev-oss-demo](https://github.com/onlydole/jev-oss-demo) — inferred / routing-guardrails — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25) — observed / research-models — ⭐0
