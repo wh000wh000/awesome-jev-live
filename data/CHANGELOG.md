@@ -10754,3 +10754,16 @@
 - `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
 - `+` [lian-wsy/jev-results-20261202](https://github.com/lian-wsy/jev-results-20261202) — inferred / other — ⭐0
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+
+## 2026-12-02T16:38:07+08:00
+- 收录总数 **765**；本次更新新增 **10**
+- `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / media-discussions — ⭐8
+- `+` [hotdata-dev/datafusion-jev](https://github.com/hotdata-dev/datafusion-jev) — inferred / community-sdk — ⭐7
+- `+` [Show HN: Biviu – AI list builder powered by Jev](https://news.ycombinator.com/item?id=50726093) — observed / media-discussions — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [joonmy/copycat-jev-copyright-labels](https://github.com/joonmy/copycat-jev-copyright-labels) — inferred / apps-demos — ⭐0
+- `+` [amapara27/jev-pilot](https://github.com/amapara27/jev-pilot) — inferred / other — ⭐0
+- `+` [SpatialAgentLab/JevDuo](https://github.com/SpatialAgentLab/JevDuo) — inferred / routing-guardrails — ⭐0
+- `+` [Pebintk/jev-triage](https://github.com/Pebintk/jev-triage) — inferred / agent-tooling — ⭐0
+- `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
