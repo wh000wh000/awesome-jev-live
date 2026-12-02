@@ -10745,3 +10745,12 @@
 - `+` [heiwa4126/jev-bun1](https://github.com/heiwa4126/jev-bun1) — inferred / community-sdk — ⭐0
 - `+` [heiwa4126/jev-node1](https://github.com/heiwa4126/jev-node1) — inferred / community-sdk — ⭐0
 - `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
+
+## 2026-12-02T14:31:34+08:00
+- 收录总数 **763**；本次更新新增 **6**
+- `+` [freepik-company/jev-mcp](https://github.com/freepik-company/jev-mcp) — inferred / community-sdk — ⭐4
+- `+` [lens365/jev-sentiment](https://github.com/lens365/jev-sentiment) — inferred / evaluation — ⭐3
+- `+` [FMXExpress/JevBan](https://github.com/FMXExpress/JevBan) — inferred / other — ⭐3
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [lian-wsy/jev-results-20261202](https://github.com/lian-wsy/jev-results-20261202) — inferred / other — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
