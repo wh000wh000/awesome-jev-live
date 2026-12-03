@@ -10928,3 +10928,13 @@
 - `+` [mbergo/kong-plugin-ai-jev-guard](https://github.com/mbergo/kong-plugin-ai-jev-guard) — inferred / agent-tooling — ⭐0
 - `+` [alerios/voice-jev](https://github.com/alerios/voice-jev) — inferred / evaluation — ⭐0
 - `+` [joonmy/copycat-jev-copyright-labels](https://github.com/joonmy/copycat-jev-copyright-labels) — inferred / apps-demos — ⭐0
+
+## 2026-12-04T02:34:17+08:00
+- 收录总数 **777**；本次更新新增 **7**
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐9
+- `+` [TraxSharp/Trax](https://github.com/TraxSharp/Trax) — inferred / community-sdk — ⭐8
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / other — ⭐2
+- `+` [Rhys-Lindmark/dspy-vs-jev](https://github.com/Rhys-Lindmark/dspy-vs-jev) — inferred / other — ⭐0
+- `+` [cntryl/jev-review](https://github.com/cntryl/jev-review) — inferred / community-sdk — ⭐0
+- `+` [itc-steve/pi-herdr-jev](https://github.com/itc-steve/pi-herdr-jev) — inferred / agent-tooling — ⭐0
