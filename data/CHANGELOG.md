@@ -10914,3 +10914,8 @@
 - `+` [anxkhn/JevPlaysPokemon](https://github.com/anxkhn/JevPlaysPokemon) — inferred / other — ⭐11
 - `+` [chris-wozniczek/jev-voice-control](https://github.com/chris-wozniczek/jev-voice-control) — observed / apps-demos — ⭐7
 - `+` [Verbasik/Jev-like](https://github.com/Verbasik/Jev-like) — inferred / research-models — ⭐0
+
+## 2026-12-03T22:19:37+08:00
+- 收录总数 **776**；本次更新新增 **2**
+- `+` [ZUWQ/DynaJev](https://github.com/ZUWQ/DynaJev) — inferred / research-models — ⭐0
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
