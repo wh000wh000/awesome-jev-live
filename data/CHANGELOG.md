@@ -10938,3 +10938,11 @@
 - `+` [Rhys-Lindmark/dspy-vs-jev](https://github.com/Rhys-Lindmark/dspy-vs-jev) — inferred / other — ⭐0
 - `+` [cntryl/jev-review](https://github.com/cntryl/jev-review) — inferred / community-sdk — ⭐0
 - `+` [itc-steve/pi-herdr-jev](https://github.com/itc-steve/pi-herdr-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-04T04:40:47+08:00
+- 收录总数 **774**；本次更新新增 **5**
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐104
+- `+` [flaviomartil/herdr-jev](https://github.com/flaviomartil/herdr-jev) — inferred / agent-tooling — ⭐5
+- `+` [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) — observed / other — ⭐1
+- `+` [j2launay/jev-decision-models-xai](https://github.com/j2launay/jev-decision-models-xai) — inferred / evaluation — ⭐0
+- `+` [wang-erica/system-one-sft](https://github.com/wang-erica/system-one-sft) — observed / other — ⭐0
