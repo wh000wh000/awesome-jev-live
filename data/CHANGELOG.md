@@ -10919,3 +10919,12 @@
 - 收录总数 **776**；本次更新新增 **2**
 - `+` [ZUWQ/DynaJev](https://github.com/ZUWQ/DynaJev) — inferred / research-models — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-04T00:27:15+08:00
+- 收录总数 **773**；本次更新新增 **6**
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐24
+- `+` [xz-dev/pi-llm-as-jev](https://github.com/xz-dev/pi-llm-as-jev) — inferred / other — ⭐1
+- `+` [pyck-ai/jev-cli](https://github.com/pyck-ai/jev-cli) — inferred / community-sdk — ⭐0
+- `+` [mbergo/kong-plugin-ai-jev-guard](https://github.com/mbergo/kong-plugin-ai-jev-guard) — inferred / agent-tooling — ⭐0
+- `+` [alerios/voice-jev](https://github.com/alerios/voice-jev) — inferred / evaluation — ⭐0
+- `+` [joonmy/copycat-jev-copyright-labels](https://github.com/joonmy/copycat-jev-copyright-labels) — inferred / apps-demos — ⭐0
