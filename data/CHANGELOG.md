@@ -10891,3 +10891,10 @@
 - `+` [p-hoep/jevma-4-E2B-it-L25-MLX-mixed_2_6](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-mixed_2_6) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-MLX-3bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-3bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-4bit) — observed / research-models — ⭐0
+
+## 2026-12-03T15:58:44+08:00
+- 收录总数 **777**；本次更新新增 **4**
+- `+` [filedcom/playjev](https://github.com/filedcom/playjev) — inferred / apps-demos — ⭐23
+- `+` [JustinRoderick/jev-test](https://github.com/JustinRoderick/jev-test) — observed / other — ⭐0
+- `+` [jz0204/jev-stac-explorer](https://github.com/jz0204/jev-stac-explorer) — inferred / apps-demos — ⭐0
+- `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
