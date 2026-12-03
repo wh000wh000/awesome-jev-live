@@ -10906,3 +10906,11 @@
 - `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) — observed / other — ⭐0
+
+## 2026-12-03T20:13:01+08:00
+- 收录总数 **776**；本次更新新增 **5**
+- `+` [chuloontop4-code/jev-instance-review](https://github.com/chuloontop4-code/jev-instance-review) — inferred / agent-tooling — ⭐70
+- `+` [genai-craft/openvons](https://github.com/genai-craft/openvons) — unverified / evaluation — ⭐16
+- `+` [anxkhn/JevPlaysPokemon](https://github.com/anxkhn/JevPlaysPokemon) — inferred / other — ⭐11
+- `+` [chris-wozniczek/jev-voice-control](https://github.com/chris-wozniczek/jev-voice-control) — observed / apps-demos — ⭐7
+- `+` [Verbasik/Jev-like](https://github.com/Verbasik/Jev-like) — inferred / research-models — ⭐0
