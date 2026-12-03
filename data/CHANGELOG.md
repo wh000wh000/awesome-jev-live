@@ -10898,3 +10898,11 @@
 - `+` [JustinRoderick/jev-test](https://github.com/JustinRoderick/jev-test) — observed / other — ⭐0
 - `+` [jz0204/jev-stac-explorer](https://github.com/jz0204/jev-stac-explorer) — inferred / apps-demos — ⭐0
 - `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
+
+## 2026-12-03T18:06:37+08:00
+- 收录总数 **778**；本次更新新增 **5**
+- `+` [warsang/jev-web](https://github.com/warsang/jev-web) — inferred / evaluation — ⭐1
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+- `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) — observed / other — ⭐0
