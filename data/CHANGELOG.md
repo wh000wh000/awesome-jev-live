@@ -10879,3 +10879,15 @@
 - `+` [p-hoep/jevma-4-E2B-it-L25-MLX-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-4bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-8bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-ONNX-Q4](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-ONNX-Q4) — observed / research-models — ⭐0
+
+## 2026-12-03T13:52:33+08:00
+- 收录总数 **778**；本次更新新增 **9**
+- `+` [jeffonelson/jev-bigquery-cloudrun](https://github.com/jeffonelson/jev-bigquery-cloudrun) — inferred / other — ⭐11
+- `+` [gilljon/typesafe-ai-rs](https://github.com/gilljon/typesafe-ai-rs) — unverified / community-sdk — ⭐7
+- `+` [DevvGwardo/whatnot-giveaway-jev](https://github.com/DevvGwardo/whatnot-giveaway-jev) — inferred / other — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-2bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-2bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-mixed_2_6](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-mixed_2_6) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-3bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-3bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-4bit) — observed / research-models — ⭐0
