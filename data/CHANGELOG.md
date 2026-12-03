@@ -10856,3 +10856,26 @@
 - `+` [SFitz911/nextwork-build-a-jev-gated-inbox-autopilot](https://github.com/SFitz911/nextwork-build-a-jev-gated-inbox-autopilot) — inferred / agent-tooling — ⭐0
 - `+` [SFitz911/nextwork-build-a-jev-model-router-for-claude-code](https://github.com/SFitz911/nextwork-build-a-jev-model-router-for-claude-code) — inferred / agent-tooling — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-03T11:44:17+08:00
+- 收录总数 **774**；本次更新新增 **20**
+- `+` [AronAxe/GraphPaper](https://github.com/AronAxe/GraphPaper) — inferred / community-sdk — ⭐3
+- `+` [CompleteTech-LLC-AI-Research/jev-311-heatmap](https://github.com/CompleteTech-LLC-AI-Research/jev-311-heatmap) — inferred / community-sdk — ⭐3
+- `+` [mikecann/magic-jev-ball](https://github.com/mikecann/magic-jev-ball) — inferred / routing-guardrails — ⭐2
+- `+` [ZKeepCurious/jev-system-one-survey](https://github.com/ZKeepCurious/jev-system-one-survey) — inferred / evaluation — ⭐1
+- `+` [CompleteTech-LLC-AI-Research/jev-context-fabric](https://github.com/CompleteTech-LLC-AI-Research/jev-context-fabric) — inferred / agent-tooling — ⭐1
+- `+` [CompleteTech-LLC-AI-Research/jev-prune-kit](https://github.com/CompleteTech-LLC-AI-Research/jev-prune-kit) — inferred / agent-tooling — ⭐1
+- `+` [Jev-Engineering/jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) — inferred / agent-tooling — ⭐1
+- `+` [jevplay-games/jev-tic-tac-toe](https://github.com/jevplay-games/jev-tic-tac-toe) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-minesweeper](https://github.com/jevplay-games/jev-minesweeper) — inferred / research-models — ⭐0
+- `+` [jevplay-games/jev-dots-and-boxes](https://github.com/jevplay-games/jev-dots-and-boxes) — inferred / research-models — ⭐0
+- `+` [jevplay-games/jev-2048-arcade](https://github.com/jevplay-games/jev-2048-arcade) — inferred / community-sdk — ⭐0
+- `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
+- `+` [CompleteTech-LLC-AI-Research/jev-codex-approval](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) — inferred / agent-tooling — ⭐0
+- `+` [jevplay-games/jev-factorio-mission-control](https://github.com/jevplay-games/jev-factorio-mission-control) — inferred / apps-demos — ⭐0
+- `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-6bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-6bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-MLX-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-MLX-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-ONNX-Q4](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-ONNX-Q4) — observed / research-models — ⭐0
