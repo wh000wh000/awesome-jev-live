@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:40:48+08:00",
+ "generated_at": "2026-12-04T06:47:34+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -159,7 +159,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-03T12:11:58Z"
+   "pushed_at": "2026-12-03T21:54:35Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -513,7 +513,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-01T06:10:50Z"
+   "pushed_at": "2026-12-03T22:28:37Z"
   },
   "gh:nokia-applied-research/AnyJev": {
    "bundled": true,
@@ -980,7 +980,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T03:26:57Z"
+   "pushed_at": "2026-12-03T22:33:41Z"
   },
   "gh:Muradmustafayev-03/jev-recovery-router": {
    "bundled": false,
@@ -1121,7 +1121,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T20:00:30Z"
+   "pushed_at": "2026-12-03T22:02:51Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1222,7 +1222,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T20:26:24Z"
+   "pushed_at": "2026-12-03T21:36:44Z"
   },
   "gh:jmagly/aiwg": {
    "bundled": true,
@@ -1510,7 +1510,7 @@
     "videos": 1,
     "external": 0
    },
-   "pushed_at": "2026-12-03T18:26:26Z"
+   "pushed_at": "2026-12-03T21:22:41Z"
   },
   "gh:typesafe-ai/system-one-adapter-python": {
    "bundled": false,
@@ -1622,7 +1622,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T20:25:16Z"
+   "pushed_at": "2026-12-03T22:27:01Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -3334,7 +3334,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T19:17:02Z"
+   "pushed_at": "2026-12-03T21:30:27Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -6846,7 +6846,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T20:23:34Z"
+   "pushed_at": "2026-12-03T22:38:08Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -9624,7 +9624,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T11:30:32Z"
+   "pushed_at": "2026-12-03T22:39:00Z"
   },
   "gh:celolopes/jev-dev-harness": {
    "bundled": true,
@@ -11647,7 +11647,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T18:57:35Z"
+   "pushed_at": "2026-12-03T22:43:33Z"
   },
   "gh:junkaleb-hash/jev-omp": {
    "bundled": false,
@@ -13222,26 +13222,6 @@
    },
    "pushed_at": "2026-12-01T17:44:43Z"
   },
-  "gh:Kevthetech143/super-jev": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-02T07:47:11Z"
-  },
   "gh:heiwa4126/jev-node1": {
    "bundled": false,
    "license_ok": false,
@@ -13806,7 +13786,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T02:50:04Z"
+   "pushed_at": "2026-12-03T22:38:32Z"
   },
   "gh:bitranox/btx-skill-jev-judge": {
    "bundled": false,
@@ -14437,7 +14417,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T20:13:48Z"
+   "pushed_at": "2026-12-03T22:38:34Z"
   },
   "gh:cntryl/jev-review": {
    "bundled": false,
@@ -14597,7 +14577,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T19:03:35Z"
+   "pushed_at": "2026-12-03T21:27:33Z"
   },
   "gh:j2launay/jev-decision-models-xai": {
    "bundled": false,
@@ -14658,8 +14638,48 @@
     "external": 0
    },
    "pushed_at": "2026-12-03T19:17:12Z"
+  },
+  "gh:yasumorishima/jev-baseball": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/yasumorishima--jev-baseball/94588f8b0c503b31.png",
+   "image_alt": "yasumorishima/jev-baseball screenshot",
+   "image_source": "https://raw.githubusercontent.com/yasumorishima/jev-baseball/master/docs/images/jev_vs_baselines.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-03T21:08:44Z"
+  },
+  "gh:JonesDevlin/JevPOC": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-03T22:23:47Z"
   }
  },
- "bundled_bytes": 176508794,
- "bundled_files": 272
+ "bundled_bytes": 176795376,
+ "bundled_files": 273
 }
