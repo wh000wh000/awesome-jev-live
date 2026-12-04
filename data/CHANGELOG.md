@@ -10964,3 +10964,13 @@
 ## 2026-12-04T08:53:49+08:00
 - 收录总数 **771**；本次更新新增 **1**
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-04T10:59:48+08:00
+- 收录总数 **773**；本次更新新增 **7**
+- `+` [Kevthetech143/super-jev](https://github.com/Kevthetech143/super-jev) — inferred / other — ⭐14
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [xartifact/x-herald](https://github.com/xartifact/x-herald) — unverified / routing-guardrails — ⭐4
+- `+` [code-larp/larp](https://github.com/code-larp/larp) — observed / other — ⭐2
+- `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
+- `+` [atoyangeor/jev-rubric-judge](https://github.com/atoyangeor/jev-rubric-judge) — inferred / other — ⭐0
