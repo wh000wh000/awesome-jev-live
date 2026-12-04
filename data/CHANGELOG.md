@@ -10991,3 +10991,15 @@
 - `+` [abhydesai/jev-text-classification](https://github.com/abhydesai/jev-text-classification) — inferred / routing-guardrails — ⭐0
 - `+` [Yeinz0296/jev-review](https://github.com/Yeinz0296/jev-review) — inferred / media-discussions — ⭐0
 - `+` [hyfine/decision-prism](https://github.com/hyfine/decision-prism) — observed / routing-guardrails — ⭐0
+
+## 2026-12-04T15:12:07+08:00
+- 收录总数 **776**；本次更新新增 **9**
+- `+` [anpicasso/hermes-jev-approvals](https://github.com/anpicasso/hermes-jev-approvals) — inferred / agent-tooling — ⭐28
+- `+` [avalonreset/legends-jev](https://github.com/avalonreset/legends-jev) — inferred / community-sdk — ⭐5
+- `+` [rlfordon/could-jev](https://github.com/rlfordon/could-jev) — inferred / agent-tooling — ⭐4
+- `+` [DavidObando/Cider](https://github.com/DavidObando/Cider) — unverified / community-sdk — ⭐3
+- `+` [BigCandyBunny/jev-case](https://github.com/BigCandyBunny/jev-case) — inferred / apps-demos — ⭐0
+- `+` [fatgeek/jev-fallback-bench](https://github.com/fatgeek/jev-fallback-bench) — inferred / routing-guardrails — ⭐0
+- `+` [mdimamhosen/jev](https://github.com/mdimamhosen/jev) — inferred / community-sdk — ⭐0
+- `+` [drichar/jev-email-classifier](https://github.com/drichar/jev-email-classifier) — inferred / apps-demos — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
