@@ -10974,3 +10974,20 @@
 - `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
 - `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
 - `+` [atoyangeor/jev-rubric-judge](https://github.com/atoyangeor/jev-rubric-judge) — inferred / other — ⭐0
+
+## 2026-12-04T13:06:01+08:00
+- 收录总数 **780**；本次更新新增 **14**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [caiovicentino/jev-risk-check-provider](https://github.com/caiovicentino/jev-risk-check-provider) — inferred / agent-tooling — ⭐12
+- `+` [jhq1234/MemJev](https://github.com/jhq1234/MemJev) — inferred / routing-guardrails — ⭐10
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [abhydesai/jev-text-classification](https://github.com/abhydesai/jev-text-classification) — inferred / routing-guardrails — ⭐0
+- `+` [Yeinz0296/jev-review](https://github.com/Yeinz0296/jev-review) — inferred / media-discussions — ⭐0
+- `+` [hyfine/decision-prism](https://github.com/hyfine/decision-prism) — observed / routing-guardrails — ⭐0
