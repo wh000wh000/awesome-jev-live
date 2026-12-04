@@ -11064,3 +11064,21 @@
 - `+` [daltonsi-dandelion/abstraction-jev](https://github.com/daltonsi-dandelion/abstraction-jev) — inferred / research-models — ⭐0
 - `+` [ianlintner/auth-audit-jev](https://github.com/ianlintner/auth-audit-jev) — inferred / other — ⭐0
 - `+` [Zoellent/xjyh-jev-1.4](https://huggingface.co/Zoellent/xjyh-jev-1.4) — observed / research-models — ⭐0
+
+## 2026-12-05T03:52:19+08:00
+- 收录总数 **797**；本次更新新增 **15**
+- `+` [AustinAWay/Working-Memory-Jev](https://github.com/AustinAWay/Working-Memory-Jev) — inferred / other — ⭐83
+- `+` [claudfuen/jev-genui](https://github.com/claudfuen/jev-genui) — inferred / apps-demos — ⭐5
+- `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
+- `+` [Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits) — observed / community-sdk — ⭐2
+- `+` [jev-merge-queue-lab/jev-dev-harness](https://github.com/jev-merge-queue-lab/jev-dev-harness) — inferred / agent-tooling — ⭐1
+- `+` [shun31y/jev-eval](https://github.com/shun31y/jev-eval) — inferred / evaluation — ⭐0
+- `+` [gonulnazire/jev-whatsapp-asistani](https://github.com/gonulnazire/jev-whatsapp-asistani) — inferred / other — ⭐0
+- `+` [slavikfish03/comparison-jev](https://github.com/slavikfish03/comparison-jev) — inferred / other — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-MLX-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-MLX-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-MLX-6bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-MLX-6bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-MLX-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-MLX-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-ONNX-Q4](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-ONNX-Q4) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2) — observed / research-models — ⭐0
