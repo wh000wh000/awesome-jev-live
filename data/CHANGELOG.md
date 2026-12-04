@@ -10960,3 +10960,7 @@
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [JonesDevlin/JevPOC](https://github.com/JonesDevlin/JevPOC) — inferred / other — ⭐0
 - `+` [yasumorishima/jev-baseball](https://github.com/yasumorishima/jev-baseball) — inferred / evaluation — ⭐0
+
+## 2026-12-04T08:53:49+08:00
+- 收录总数 **771**；本次更新新增 **1**
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
