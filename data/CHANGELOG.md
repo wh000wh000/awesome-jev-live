@@ -11026,3 +11026,10 @@
 - `+` [7hemas7er/jev-hooks](https://github.com/7hemas7er/jev-hooks) — inferred / agent-tooling — ⭐0
 - `+` [PacktPublishing/System-One-Decision-Models-with-Jev](https://github.com/PacktPublishing/System-One-Decision-Models-with-Jev) — inferred / other — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-04T21:31:33+08:00
+- 收录总数 **773**；本次更新新增 **4**
+- `+` [socai-io/jev-social](https://github.com/socai-io/jev-social) — inferred / community-sdk — ⭐227
+- `+` [filedcom/playjev](https://github.com/filedcom/playjev) — inferred / apps-demos — ⭐23
+- `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / research-models — ⭐16
+- `+` [hybridgroup/jeyzma](https://github.com/hybridgroup/jeyzma) — observed / apps-demos — ⭐16
