@@ -11046,3 +11046,21 @@
 - `+` [josephpconley/jev-demo](https://github.com/josephpconley/jev-demo) — inferred / community-sdk — ⭐0
 - `+` [Alexander-Panov/JEV-X-Finam-Sentiment-Analysis](https://github.com/Alexander-Panov/JEV-X-Finam-Sentiment-Analysis) — inferred / other — ⭐0
 - `+` [Vibha-Ramprakash/jev-marketing-playbook](https://github.com/Vibha-Ramprakash/jev-marketing-playbook) — inferred / other — ⭐0
+
+## 2026-12-05T01:45:31+08:00
+- 收录总数 **788**；本次更新新增 **15**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [MatinSenPai/decision-arena](https://github.com/MatinSenPai/decision-arena) — unverified / evaluation — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [kims6305-bjk/aside-combination-jev](https://github.com/kims6305-bjk/aside-combination-jev) — inferred / agent-tooling — ⭐1
+- `+` [RicardoZ-kisara/cyber-jev](https://github.com/RicardoZ-kisara/cyber-jev) — inferred / routing-guardrails — ⭐1
+- `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
+- `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
+- `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
+- `+` [ys-qu/jev-ad](https://github.com/ys-qu/jev-ad) — inferred / other — ⭐0
+- `+` [daltonsi-dandelion/abstraction-jev](https://github.com/daltonsi-dandelion/abstraction-jev) — inferred / research-models — ⭐0
+- `+` [ianlintner/auth-audit-jev](https://github.com/ianlintner/auth-audit-jev) — inferred / other — ⭐0
+- `+` [Zoellent/xjyh-jev-1.4](https://huggingface.co/Zoellent/xjyh-jev-1.4) — observed / research-models — ⭐0
