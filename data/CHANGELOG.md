@@ -11019,3 +11019,10 @@
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [Hendrik040/jev-security](https://github.com/Hendrik040/jev-security) — inferred / other — ⭐0
 - `+` [jupiutrera/laya-vs-jev](https://github.com/jupiutrera/laya-vs-jev) — inferred / evaluation — ⭐0
+
+## 2026-12-04T19:25:06+08:00
+- 收录总数 **775**；本次更新新增 **4**
+- `+` [EmreKaanSensoy/triz-jev-yenilik-algoritmasi](https://github.com/EmreKaanSensoy/triz-jev-yenilik-algoritmasi) — inferred / community-sdk — ⭐0
+- `+` [7hemas7er/jev-hooks](https://github.com/7hemas7er/jev-hooks) — inferred / agent-tooling — ⭐0
+- `+` [PacktPublishing/System-One-Decision-Models-with-Jev](https://github.com/PacktPublishing/System-One-Decision-Models-with-Jev) — inferred / other — ⭐0
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
