@@ -11033,3 +11033,16 @@
 - `+` [filedcom/playjev](https://github.com/filedcom/playjev) — inferred / apps-demos — ⭐23
 - `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / research-models — ⭐16
 - `+` [hybridgroup/jeyzma](https://github.com/hybridgroup/jeyzma) — observed / apps-demos — ⭐16
+
+## 2026-12-04T23:38:39+08:00
+- 收录总数 **779**；本次更新新增 **10**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [teo-nex/jev-codex-harness](https://github.com/teo-nex/jev-codex-harness) — inferred / agent-tooling — ⭐27
+- `+` [muyouzhi6/astrbot_plugin_jev_active_reply](https://github.com/muyouzhi6/astrbot_plugin_jev_active_reply) — inferred / agent-tooling — ⭐3
+- `+` [call518/DeciFlow-AI-Decision](https://github.com/call518/DeciFlow-AI-Decision) — inferred / other — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [josephpconley/jev-demo](https://github.com/josephpconley/jev-demo) — inferred / community-sdk — ⭐0
+- `+` [Alexander-Panov/JEV-X-Finam-Sentiment-Analysis](https://github.com/Alexander-Panov/JEV-X-Finam-Sentiment-Analysis) — inferred / other — ⭐0
+- `+` [Vibha-Ramprakash/jev-marketing-playbook](https://github.com/Vibha-Ramprakash/jev-marketing-playbook) — inferred / other — ⭐0
