@@ -11082,3 +11082,12 @@
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-4bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-8bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2) — observed / research-models — ⭐0
+
+## 2026-12-05T05:58:58+08:00
+- 收录总数 **786**；本次更新新增 **6**
+- `+` [developmentseed/stac-zap](https://github.com/developmentseed/stac-zap) — unverified / apps-demos — ⭐15
+- `+` [VianneyMI/clairic](https://github.com/VianneyMI/clairic) — inferred / community-sdk — ⭐3
+- `+` [greghavens/jev-no-bullshit](https://github.com/greghavens/jev-no-bullshit) — inferred / agent-tooling — ⭐3
+- `+` [helikirmi2/codex-gemini-jev-bridge](https://github.com/helikirmi2/codex-gemini-jev-bridge) — inferred / community-sdk — ⭐2
+- `+` [Unjuno/jev-dataset-studio](https://github.com/Unjuno/jev-dataset-studio) — inferred / other — ⭐0
+- `+` [Hendrik040/jev-security](https://github.com/Hendrik040/jev-security) — inferred / other — ⭐0
