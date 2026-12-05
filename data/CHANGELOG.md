@@ -11121,3 +11121,32 @@
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [voluppsia/clef-spam-detection](https://github.com/voluppsia/clef-spam-detection) — observed / other — ⭐0
 - `+` [dilamvony/clef-spam-detection](https://github.com/dilamvony/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-05T14:26:41+08:00
+- 收录总数 **837**；本次更新新增 **51**
+- `+` [raycollabs/laiaric](https://github.com/raycollabs/laiaric) — observed / agent-tooling — ⭐1
+- `+` [tinnel123666888/tinnel-jev-27b](https://github.com/tinnel123666888/tinnel-jev-27b) — inferred / other — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [发现迄今最成熟的开源 Jev 实现：`genai-craft/openvons`（原 open-Jev， 7）](https://github.com/genai-craft/openvons) — observed / media-discussions — ⭐0
+- `+` [TypeSafe 新增 Team 页 + 导航新增 `Enterprise` 入口（产品化/商业化信号）](https://typesafe.ai/team) — official / media-discussions — ⭐0
+- `+` [`classifier.dev`：建在 Jev 上的免费零样本分类服务（含 agent skill）](https://classifier.dev) — observed / media-discussions — ⭐0
+- `+` [官方文档索引与限流/上下文/定制政策全部核实](https://docs.typesafe.ai/models) — official / media-discussions — ⭐0
+- `+` [confidence 的官方语义确认](https://docs.typesafe.ai/confidence) — official / media-discussions — ⭐0
+- `+` [9 类已知缺陷（jaggedness）](https://docs.typesafe.ai/model-jaggedness/jev-1.13) — official / media-discussions — ⭐0
+- `+` [发现并抓取 18 篇官方 cookbook 实战配方（此前完全缺失）](https://docs.typesafe.ai/llms.txt) — official / media-discussions — ⭐0
+- `+` [`consistency_choice` cookbook 正式回答了"重复调用结果会变"](https://docs.typesafe.ai/cookbooks/consistency_choice_cookbook) — official / media-discussions — ⭐0
+- `+` [`clownware/bouncer` 提供目前最硬的第三方独立标定数据](https://github.com/clownware/bouncer) — observed / media-discussions — ⭐0
+- `+` [安装官方 agent skill `typesafe-ai` — ，MIT）](https://github.com/typesafe-ai/skills（⭐128) — official / media-discussions — ⭐0
+- `+` [补齐官方缺失页：迁移到 v1 API](https://docs.typesafe.ai/migrating-to-v1) — official / media-discussions — ⭐0
+- `+` [发现社区维护的完整索引 `AbdelStark/awesome-typesafe`（ 103）](https://github.com/AbdelStark/awesome-typesafe) — observed / media-discussions — ⭐0
+- `+` [`calibre`：独立标定实验证明"阈值参数不跨数据集迁移"](https://github.com/FirasSX914/calibre) — observed / media-discussions — ⭐0
+- `+` [发现与本库做同一件事的 agent skill：`decision-first`](https://github.com/harrymunro/decision-first) — observed / media-discussions — ⭐0
+- `+` [生态跨过一条线：出现 Jev-HTTP-API 兼容的开源服务端](https://github.com/ekzhang/openjev-sglang（⭐**123**）) — observed / media-discussions — ⭐0
+- `+` [第三方独立实测：Classmethod / DevelopersIO](https://dev.classmethod.jp/en/articles/jev-for-llm-model-routing/) — observed / media-discussions — ⭐0
+- `+` [第三方深度解读补充大量可操作实测](https://flaviocopes.com/jev) — observed / media-discussions — ⭐0
+- `+` [第三方独立实测：Vercel 生产集成（最重要产业证据）](https://x.com/rauchg/status/2100307962262872105) — observed / media-discussions — ⭐0
+- `+` [X 上一条新描述口径](https://x.com/testingcatalog/status/2099968075861008781) — observed / media-discussions — ⭐0
+- `+` [X 社区：发布日官方账号被钓鱼](https://commondefense.ai/blog/typesafe-x-account-phished) — unverified / media-discussions — ⭐0
+- `+` [主 HN 帖规模](https://news.ycombinator.com/item?id=49717558) — observed / media-discussions — ⭐0
+- `+` [官方文档 diff 再次验证有效 — `](https://docs.typesafe.ai/llms.txt`) — official / media-discussions — ⭐0
+- …另有 26 条新增
