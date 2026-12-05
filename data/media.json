@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:32:19+08:00",
+ "generated_at": "2026-12-05T18:37:56+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -159,7 +159,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-05T08:01:21Z"
+   "pushed_at": "2026-12-05T09:05:57Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -407,7 +407,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T08:25:32Z"
+   "pushed_at": "2026-12-05T08:32:59Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -547,7 +547,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-05T08:25:02Z"
+   "pushed_at": "2026-12-05T09:48:54Z"
   },
   "gh:Jessie-QingYu/jev-in-the-wild": {
    "bundled": false,
@@ -1242,7 +1242,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T08:00:50Z"
+   "pushed_at": "2026-12-05T10:00:30Z"
   },
   "gh:agarwalastitwa027-svg/mini-jev-multimodal": {
    "bundled": false,
@@ -1601,7 +1601,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T08:24:22Z"
+   "pushed_at": "2026-12-05T10:26:27Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -6651,7 +6651,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T08:20:18Z"
+   "pushed_at": "2026-12-05T08:46:46Z"
   },
   "gh:qbeka/jev-job-search": {
    "bundled": false,
@@ -6805,7 +6805,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T08:23:23Z"
+   "pushed_at": "2026-12-05T10:22:59Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -7308,7 +7308,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T22:57:32Z"
+   "pushed_at": "2026-12-05T09:40:08Z"
   },
   "gh:Carol-lyh/Jeveration": {
    "bundled": true,
@@ -8845,7 +8845,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-30T19:25:42Z"
+   "pushed_at": "2026-12-05T10:12:38Z"
   },
   "gh:the-sof/home-assistant-typesafe-conversation-agent": {
    "bundled": true,
@@ -9278,7 +9278,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-12T22:00:36Z"
+   "pushed_at": "2026-12-05T08:56:21Z"
   },
   "gh:BingoWon/apple-rag-mcp": {
    "bundled": true,
@@ -9679,7 +9679,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T07:58:57Z"
+   "pushed_at": "2026-12-05T10:31:06Z"
   },
   "gh:RichardoMrMu/jev-mini": {
    "bundled": false,
@@ -10602,26 +10602,6 @@
    },
    "pushed_at": "2026-12-04T14:21:37Z"
   },
-  "gh:01Joseph-Hwang10/pi-jev-router-pro": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-11-25T14:13:08Z"
-  },
   "gh:gkrtjd99/Jev_Orchestration": {
    "bundled": false,
    "license_ok": true,
@@ -11005,7 +10985,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T03:22:44Z"
+   "pushed_at": "2026-12-05T10:03:21Z"
   },
   "gh:fabric-runtime/jev-fabric": {
    "bundled": false,
@@ -11286,7 +11266,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T06:01:21Z"
+   "pushed_at": "2026-12-05T08:54:08Z"
   },
   "gh:duyet/aidr": {
    "bundled": false,
@@ -11306,7 +11286,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T05:29:17Z"
+   "pushed_at": "2026-12-05T10:09:56Z"
   },
   "gh:junkaleb-hash/jev-omp": {
    "bundled": false,
@@ -11649,7 +11629,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T10:03:20Z"
+   "pushed_at": "2026-12-05T10:04:04Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -13198,7 +13178,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-05T07:04:27Z"
+   "pushed_at": "2026-12-05T09:01:09Z"
   },
   "gh:asafb2k/system_one_models_serving": {
    "bundled": false,
@@ -13239,26 +13219,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-05T07:01:38Z"
-  },
-  "gh:Verbasik/Jev-like": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-03T10:17:38Z"
   },
   "gh:chris-wozniczek/jev-voice-control": {
    "bundled": false,
@@ -13601,7 +13561,7 @@
     "videos": 0,
     "external": 2
    },
-   "pushed_at": "2026-12-04T01:59:52Z"
+   "pushed_at": "2026-12-05T09:01:14Z"
   },
   "gh:xartifact/x-herald": {
    "bundled": false,
@@ -14222,7 +14182,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T03:12:39Z"
+   "pushed_at": "2026-12-05T10:22:55Z"
   },
   "gh:AlperKartkaya/FlightBench": {
    "bundled": true,
@@ -14324,26 +14284,6 @@
    },
    "pushed_at": "2026-12-04T19:49:24Z"
   },
-  "gh:slavikfish03/comparison-jev": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-04T18:33:40Z"
-  },
   "gh:VianneyMI/clairic": {
    "bundled": false,
    "license_ok": true,
@@ -14362,7 +14302,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T22:07:34Z"
+   "pushed_at": "2026-12-05T10:24:16Z"
   },
   "gh:helikirmi2/codex-gemini-jev-bridge": {
    "bundled": false,
@@ -14592,11 +14532,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 0,
+    "images": 1,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T00:37:34Z"
+   "pushed_at": "2026-12-05T10:22:54Z"
   },
   "gh:Momen-devv/multitenant-ecommerce": {
    "bundled": false,
@@ -14799,7 +14739,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T07:01:28Z"
+   "pushed_at": "2026-12-05T08:52:50Z"
   }
  },
  "bundled_bytes": 179301695,

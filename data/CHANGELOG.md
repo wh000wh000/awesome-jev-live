@@ -11166,3 +11166,9 @@
 - `+` [dengzhe-hou/CogJev](https://github.com/dengzhe-hou/CogJev) — inferred / evaluation — ⭐0
 - `+` [AliMoeinian/jev-research-week-2026](https://github.com/AliMoeinian/jev-research-week-2026) — inferred / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard) — observed / research-models — ⭐0
+
+## 2026-12-05T18:37:53+08:00
+- 收录总数 **837**；本次更新新增 **3**
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-4bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-8bit) — observed / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-ONNX-Q4](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-ONNX-Q4) — observed / research-models — ⭐0
