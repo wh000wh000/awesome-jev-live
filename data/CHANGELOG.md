@@ -11098,3 +11098,10 @@
 - `+` [phyous/jev-skill](https://github.com/phyous/jev-skill) — inferred / agent-tooling — ⭐0
 - `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
 - `+` [ermiaazarkhalili/Qwen3.5-2B-JEV](https://huggingface.co/ermiaazarkhalili/Qwen3.5-2B-JEV) — observed / research-models — ⭐0
+
+## 2026-12-05T10:11:05+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [bariskisir/JevSharp](https://github.com/bariskisir/JevSharp) — inferred / community-sdk — ⭐0
+- `+` [StillOSdev/jev-verify](https://github.com/StillOSdev/jev-verify) — inferred / research-models — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [Voziv/voziv-claude-router](https://github.com/Voziv/voziv-claude-router) — observed / agent-tooling — ⭐0
