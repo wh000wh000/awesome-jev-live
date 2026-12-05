@@ -11200,3 +11200,15 @@
 - `+` [reinhard-z/vision-jev](https://github.com/reinhard-z/vision-jev) — inferred / apps-demos — ⭐4
 - `+` [MatinShahin/jev-casebook](https://github.com/MatinShahin/jev-casebook) — inferred / other — ⭐0
 - `+` [Zoellent/xjyh-jev-1.5](https://huggingface.co/Zoellent/xjyh-jev-1.5) — observed / research-models — ⭐0
+
+## 2026-12-06T03:04:58+08:00
+- 收录总数 **838**；本次更新新增 **9**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [jevai-free/jev-ai-free](https://github.com/jevai-free/jev-ai-free) — inferred / routing-guardrails — ⭐1
+- `+` [zhand333/jev-cognitive-mcp](https://github.com/zhand333/jev-cognitive-mcp) — inferred / agent-tooling — ⭐1
+- `+` [HikaruEgashira/jev-algorithms](https://github.com/HikaruEgashira/jev-algorithms) — inferred / evaluation — ⭐0
+- `+` [campossrg/mario-speed-run-jev](https://github.com/campossrg/mario-speed-run-jev) — inferred / apps-demos — ⭐0
+- `+` [tbmsindemnify/jev-laya-edge](https://github.com/tbmsindemnify/jev-laya-edge) — inferred / other — ⭐0
+- `+` [samsonliu11/Jev-BAH](https://github.com/samsonliu11/Jev-BAH) — inferred / agent-tooling — ⭐0
+- `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
+- `+` [frederico-kluser/som-webcore](https://github.com/frederico-kluser/som-webcore) — observed / apps-demos — ⭐0
