@@ -11150,3 +11150,19 @@
 - `+` [主 HN 帖规模](https://news.ycombinator.com/item?id=49717558) — observed / media-discussions — ⭐0
 - `+` [官方文档 diff 再次验证有效 — `](https://docs.typesafe.ai/llms.txt`) — official / media-discussions — ⭐0
 - …另有 26 条新增
+
+## 2026-12-05T16:32:18+08:00
+- 收录总数 **846**；本次更新新增 **13**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [JayanGupta/Laya-System-1-Model](https://github.com/JayanGupta/Laya-System-1-Model) — inferred / routing-guardrails — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [dengzhe-hou/CogJev](https://github.com/dengzhe-hou/CogJev) — inferred / evaluation — ⭐0
+- `+` [AliMoeinian/jev-research-week-2026](https://github.com/AliMoeinian/jev-research-week-2026) — inferred / research-models — ⭐0
+- `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard) — observed / research-models — ⭐0
