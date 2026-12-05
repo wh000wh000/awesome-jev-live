@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:58:59+08:00",
+ "generated_at": "2026-12-05T08:05:16+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -275,7 +275,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-04T15:04:32Z"
+   "pushed_at": "2026-12-04T23:01:36Z"
   },
   "gh:ckaraca/awesome-jev": {
    "bundled": false,
@@ -802,7 +802,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-04T13:56:09Z"
+   "pushed_at": "2026-12-04T23:21:48Z"
   },
   "gh:OmniJev/OneJev": {
    "bundled": false,
@@ -1121,7 +1121,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:29:13Z"
+   "pushed_at": "2026-12-04T23:39:45Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1242,7 +1242,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:18:17Z"
+   "pushed_at": "2026-12-04T23:41:42Z"
   },
   "gh:agarwalastitwa027-svg/mini-jev-multimodal": {
    "bundled": false,
@@ -1345,7 +1345,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T14:17:07Z"
+   "pushed_at": "2026-12-05T00:00:07Z"
   },
   "gh:SergeyBazhmin/krasivo-jev": {
    "bundled": false,
@@ -1601,7 +1601,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:39:20Z"
+   "pushed_at": "2026-12-04T23:58:58Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -6725,7 +6725,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-30T21:23:25Z"
+   "pushed_at": "2026-12-04T23:35:10Z"
   },
   "gh:dharmeshgurnani/codeotter": {
    "bundled": true,
@@ -6805,7 +6805,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:53:12Z"
+   "pushed_at": "2026-12-04T23:53:06Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -7228,7 +7228,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-27T23:54:52Z"
+   "pushed_at": "2026-12-04T23:54:05Z"
   },
   "gh:getcustomaise/customaise-mcp": {
    "bundled": false,
@@ -7308,7 +7308,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-03T12:08:48Z"
+   "pushed_at": "2026-12-04T22:57:32Z"
   },
   "gh:Carol-lyh/Jeveration": {
    "bundled": true,
@@ -11346,7 +11346,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:41:08Z"
+   "pushed_at": "2026-12-04T22:35:32Z"
   },
   "gh:junkaleb-hash/jev-omp": {
    "bundled": false,
@@ -12035,7 +12035,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T20:12:16Z"
+   "pushed_at": "2026-12-04T22:53:37Z"
   },
   "gh:opellius-ai/som-vs-llm-article": {
    "bundled": false,
@@ -13125,7 +13125,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-02T23:10:46Z"
+   "pushed_at": "2026-12-04T23:02:39Z"
   },
   "gh:SFitz911/nextwork-build-a-jev-model-router-for-claude-code": {
    "bundled": false,
@@ -13378,7 +13378,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T16:46:15Z"
+   "pushed_at": "2026-12-04T23:42:38Z"
   },
   "gh:Verbasik/Jev-like": {
    "bundled": false,
@@ -13541,7 +13541,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T19:59:27Z"
+   "pushed_at": "2026-12-04T22:26:16Z"
   },
   "gh:cntryl/jev-review": {
    "bundled": false,
@@ -13921,7 +13921,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T20:24:52Z"
+   "pushed_at": "2026-12-04T23:24:18Z"
   },
   "gh:anpicasso/hermes-jev-approvals": {
    "bundled": false,
@@ -14144,19 +14144,6 @@
    },
    "pushed_at": "2026-12-01T20:38:55Z"
   },
-  "gh:boyuh/Awesome-Jev": {
-   "bundled": false,
-   "license_ok": true,
-   "image": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "link-list (no own media)",
-   "pushed_at": "2026-12-04T12:51:41Z"
-  },
   "gh:hybridgroup/jeyzma": {
    "bundled": false,
    "license_ok": false,
@@ -14317,7 +14304,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T16:59:47Z"
+   "pushed_at": "2026-12-04T23:27:24Z"
   },
   "gh:RicardoZ-kisara/cyber-jev": {
    "bundled": false,
@@ -14517,7 +14504,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:32:00Z"
+   "pushed_at": "2026-12-04T22:03:33Z"
   },
   "gh:AlperKartkaya/FlightBench": {
    "bundled": true,
@@ -14557,7 +14544,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T21:43:05Z"
+   "pushed_at": "2026-12-04T23:05:33Z"
   },
   "gh:claudfuen/jev-genui": {
    "bundled": false,
@@ -14657,7 +14644,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-04T19:26:11Z"
+   "pushed_at": "2026-12-04T22:07:34Z"
   },
   "gh:helikirmi2/codex-gemini-jev-bridge": {
    "bundled": false,
@@ -14760,6 +14747,66 @@
     "external": 0
    },
    "pushed_at": "2026-12-04T20:32:21Z"
+  },
+  "gh:phyous/jev-skill": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-04T22:37:32Z"
+  },
+  "gh:justinhe16/trade-jev": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-04T21:17:15Z"
+  },
+  "gh:gedremsisep-lgtm/jev-empreendimentos": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-04T21:56:37Z"
   }
  },
  "bundled_bytes": 179568509,

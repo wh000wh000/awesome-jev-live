@@ -11091,3 +11091,10 @@
 - `+` [helikirmi2/codex-gemini-jev-bridge](https://github.com/helikirmi2/codex-gemini-jev-bridge) — inferred / community-sdk — ⭐2
 - `+` [Unjuno/jev-dataset-studio](https://github.com/Unjuno/jev-dataset-studio) — inferred / other — ⭐0
 - `+` [Hendrik040/jev-security](https://github.com/Hendrik040/jev-security) — inferred / other — ⭐0
+
+## 2026-12-05T08:05:16+08:00
+- 收录总数 **788**；本次更新新增 **4**
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐14
+- `+` [phyous/jev-skill](https://github.com/phyous/jev-skill) — inferred / agent-tooling — ⭐0
+- `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
+- `+` [ermiaazarkhalili/Qwen3.5-2B-JEV](https://huggingface.co/ermiaazarkhalili/Qwen3.5-2B-JEV) — observed / research-models — ⭐0
