@@ -11194,3 +11194,9 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [yashwanth941v/jev-bridge](https://github.com/yashwanth941v/jev-bridge) — inferred / agent-tooling — ⭐0
+
+## 2026-12-06T00:58:52+08:00
+- 收录总数 **836**；本次更新新增 **3**
+- `+` [reinhard-z/vision-jev](https://github.com/reinhard-z/vision-jev) — inferred / apps-demos — ⭐4
+- `+` [MatinShahin/jev-casebook](https://github.com/MatinShahin/jev-casebook) — inferred / other — ⭐0
+- `+` [Zoellent/xjyh-jev-1.5](https://huggingface.co/Zoellent/xjyh-jev-1.5) — observed / research-models — ⭐0
