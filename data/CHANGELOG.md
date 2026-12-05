@@ -11172,3 +11172,8 @@
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-4bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-4bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-8bit](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-8bit) — observed / research-models — ⭐0
 - `+` [p-hoep/jevma-4-E2B-it-L25-v2-hard-ONNX-Q4](https://huggingface.co/p-hoep/jevma-4-E2B-it-L25-v2-hard-ONNX-Q4) — observed / research-models — ⭐0
+
+## 2026-12-05T20:44:23+08:00
+- 收录总数 **835**；本次更新新增 **2**
+- `+` [Bernardbyy/JevExperiment](https://github.com/Bernardbyy/JevExperiment) — inferred / routing-guardrails — ⭐0
+- `+` [Vultwo/dsh-jev-auto-approve](https://github.com/Vultwo/dsh-jev-auto-approve) — inferred / agent-tooling — ⭐0
