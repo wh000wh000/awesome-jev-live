@@ -11247,3 +11247,12 @@
 - `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐12
 - `+` [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) — unverified / agent-tooling — ⭐6
 - `+` [DreamBlooms/ifReflex.cpp](https://github.com/DreamBlooms/ifReflex.cpp) — observed / other — ⭐1
+
+## 2026-12-06T13:34:37+08:00
+- 收录总数 **841**；本次更新新增 **6**
+- `+` [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) — unverified / agent-tooling — ⭐36
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [Caph-dev/pi-jev-router](https://github.com/Caph-dev/pi-jev-router) — inferred / agent-tooling — ⭐1
+- `+` [rustybladerunner/jev-skills](https://github.com/rustybladerunner/jev-skills) — inferred / community-sdk — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [Raviteja-1851/jev-job-router](https://github.com/Raviteja-1851/jev-job-router) — inferred / routing-guardrails — ⭐0
