@@ -11228,3 +11228,16 @@
 - `+` [PRATHMESHTALHANDE/Tuning-LLM-to-Jev](https://github.com/PRATHMESHTALHANDE/Tuning-LLM-to-Jev) — inferred / evaluation — ⭐0
 - `+` [surgical-jev/surgical-jev.github.io](https://github.com/surgical-jev/surgical-jev.github.io) — inferred / apps-demos — ⭐0
 - `+` [art-santos/jev-codebase-explorer](https://github.com/art-santos/jev-codebase-explorer) — inferred / agent-tooling — ⭐0
+
+## 2026-12-06T09:22:17+08:00
+- 收录总数 **844**；本次更新新增 **10**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [mmornati/system-one-router](https://github.com/mmornati/system-one-router) — unverified / community-sdk — ⭐5
+- `+` [greghavens/jev-no-bullshit](https://github.com/greghavens/jev-no-bullshit) — inferred / agent-tooling — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [flaviomartil/ralph-jev](https://github.com/flaviomartil/ralph-jev) — inferred / community-sdk — ⭐0
+- `+` [alerios/voice-jev](https://github.com/alerios/voice-jev) — inferred / evaluation — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [flaviomartil/ralph-jev-gauntlet](https://github.com/flaviomartil/ralph-jev-gauntlet) — inferred / agent-tooling — ⭐0
