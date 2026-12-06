@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:22:18+08:00",
+ "generated_at": "2026-12-06T11:28:32+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -802,7 +802,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-05T17:19:21Z"
+   "pushed_at": "2026-12-06T01:47:42Z"
   },
   "gh:OmniJev/OneJev": {
    "bundled": false,
@@ -1121,7 +1121,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T22:15:08Z"
+   "pushed_at": "2026-12-06T02:10:48Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1242,7 +1242,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T01:05:09Z"
+   "pushed_at": "2026-12-06T03:07:46Z"
   },
   "gh:agarwalastitwa027-svg/mini-jev-multimodal": {
    "bundled": false,
@@ -1601,7 +1601,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T01:17:54Z"
+   "pushed_at": "2026-12-06T03:26:05Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -3661,7 +3661,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-21T10:46:47Z"
+   "pushed_at": "2026-12-06T03:10:39Z"
   },
   "gh:Nisaka520/JevIntent": {
    "bundled": false,
@@ -6765,7 +6765,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T01:08:24Z"
+   "pushed_at": "2026-12-06T03:23:28Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -11795,26 +11795,6 @@
    },
    "pushed_at": "2026-12-04T22:53:37Z"
   },
-  "gh:opellius-ai/som-vs-llm-article": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "https://raw.githubusercontent.com/opellius-ai/som-vs-llm-article/main/taxonomies/safety/gate-labels.png",
-   "image_alt": "",
-   "image_source": "https://raw.githubusercontent.com/opellius-ai/som-vs-llm-article/main/taxonomies/safety/gate-labels.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme+hotlink(license)",
-   "candidates": {
-    "images": 4,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-02T18:35:43Z"
-  },
   "gh:backant-io/jevelry": {
    "bundled": true,
    "license_ok": true,
@@ -13178,26 +13158,6 @@
    },
    "pushed_at": "2026-12-03T19:17:12Z"
   },
-  "gh:yasumorishima/jev-baseball": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/yasumorishima--jev-baseball/94588f8b0c503b31.png",
-   "image_alt": "yasumorishima/jev-baseball screenshot",
-   "image_source": "https://raw.githubusercontent.com/yasumorishima/jev-baseball/master/docs/images/jev_vs_baselines.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 1,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-03T21:08:44Z"
-  },
   "gh:JonesDevlin/JevPOC": {
    "bundled": false,
    "license_ok": false,
@@ -13777,27 +13737,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T23:46:59Z"
-  },
-  "gh:ianlintner/auth-audit-jev": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-04T14:36:44Z"
+   "pushed_at": "2026-12-06T01:48:28Z"
   },
   "gh:Barneyjm/decision-circuits": {
    "bundled": false,
@@ -13938,28 +13878,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-04T20:39:09Z"
-  },
-  "gh:developmentseed/stac-zap": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "animated",
-    "src": "https://raw.githubusercontent.com/developmentseed/stac-zap/main/docs/demo.gif",
-    "poster": "",
-    "source_url": "https://raw.githubusercontent.com/developmentseed/stac-zap/main/docs/demo.gif",
-    "hotlink": true
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 1,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-04T00:27:09Z"
   },
   "gh:phyous/jev-skill": {
    "bundled": false,
@@ -14260,7 +14178,7 @@
    "bundled": true,
    "license_ok": true,
    "license": "MIT",
-   "image": "media/flaviomartil--herdr-jev/2e2641a70b163235.png",
+   "image": "media/flaviomartil--herdr-jev/6ec525bb9c6b51b3.png",
    "image_alt": "flaviomartil/herdr-jev screenshot",
    "image_source": "https://raw.githubusercontent.com/flaviomartil/herdr-jev/main/docs/screenshots/claude-jev-pane.png",
    "video": {
@@ -14274,7 +14192,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T01:13:32Z"
+   "pushed_at": "2026-12-06T02:52:20Z"
   },
   "gh:patrol-jev/patrol-jev": {
    "bundled": false,
@@ -14414,7 +14332,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T00:52:31Z"
+   "pushed_at": "2026-12-06T03:14:49Z"
   },
   "gh:samsonliu11/Jev-BAH": {
    "bundled": false,
@@ -14751,8 +14669,68 @@
     "external": 0
    },
    "pushed_at": "2026-12-06T00:05:32Z"
+  },
+  "gh:allenporter/home-assistant-laya": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-06T02:10:25Z"
+  },
+  "gh:atostivint/hermes-adaptive-effort": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/atostivint--hermes-adaptive-effort/6b9bf9341af889cf.png",
+   "image_alt": "atostivint/hermes-adaptive-effort screenshot",
+   "image_source": "https://raw.githubusercontent.com/atostivint/hermes-adaptive-effort/master/docs/images/desktop-settings.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 4,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-05T22:22:06Z"
+  },
+  "gh:DreamBlooms/ifReflex.cpp": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-11-14T09:25:33Z"
   }
  },
- "bundled_bytes": 178115121,
+ "bundled_bytes": 178052893,
  "bundled_files": 271
 }

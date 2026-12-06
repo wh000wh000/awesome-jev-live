@@ -11241,3 +11241,9 @@
 - `+` [alerios/voice-jev](https://github.com/alerios/voice-jev) — inferred / evaluation — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [flaviomartil/ralph-jev-gauntlet](https://github.com/flaviomartil/ralph-jev-gauntlet) — inferred / agent-tooling — ⭐0
+
+## 2026-12-06T11:28:29+08:00
+- 收录总数 **843**；本次更新新增 **3**
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐12
+- `+` [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) — unverified / agent-tooling — ⭐6
+- `+` [DreamBlooms/ifReflex.cpp](https://github.com/DreamBlooms/ifReflex.cpp) — observed / other — ⭐1
