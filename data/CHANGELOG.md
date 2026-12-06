@@ -11262,3 +11262,8 @@
 - `+` [OmniAI-Lab-CUHKSZ/Jev_Survey](https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey) — inferred / other — ⭐23
 - `+` [hamakyo/jev-mahjong-bench](https://github.com/hamakyo/jev-mahjong-bench) — inferred / agent-tooling — ⭐1
 - `+` [boxxxie/jev_dsl](https://github.com/boxxxie/jev_dsl) — inferred / other — ⭐0
+
+## 2026-12-06T17:47:12+08:00
+- 收录总数 **843**；本次更新新增 **2**
+- `+` [yamadashy/jev-labeler-action](https://github.com/yamadashy/jev-labeler-action) — inferred / other — ⭐3
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
