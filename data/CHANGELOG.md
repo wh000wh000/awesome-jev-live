@@ -11267,3 +11267,9 @@
 - 收录总数 **843**；本次更新新增 **2**
 - `+` [yamadashy/jev-labeler-action](https://github.com/yamadashy/jev-labeler-action) — inferred / other — ⭐3
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+
+## 2026-12-06T22:02:04+08:00
+- 收录总数 **830**；本次更新新增 **3**
+- `+` [mraad/duckdb-jev-spatial](https://github.com/mraad/duckdb-jev-spatial) — inferred / community-sdk — ⭐3
+- `+` [seherdogan/-yenilik-triz-jev](https://github.com/seherdogan/-yenilik-triz-jev) — inferred / community-sdk — ⭐0
+- `+` [hinawihako/jev-stream](https://github.com/hinawihako/jev-stream) — inferred / other — ⭐0
