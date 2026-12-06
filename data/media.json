@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:24:06+08:00",
+ "generated_at": "2026-12-07T06:31:36+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -159,7 +159,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-06T18:18:44Z"
+   "pushed_at": "2026-12-06T21:24:02Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -513,7 +513,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-03T22:28:37Z"
+   "pushed_at": "2026-12-06T20:58:10Z"
   },
   "gh:nokia-applied-research/AnyJev": {
    "bundled": true,
@@ -934,7 +934,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T07:25:36Z"
+   "pushed_at": "2026-12-06T20:26:38Z"
   },
   "gh:AnotiaWang/awesome-decision-models": {
    "bundled": false,
@@ -1121,7 +1121,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T20:15:00Z"
+   "pushed_at": "2026-12-06T21:04:34Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1601,7 +1601,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T20:20:05Z"
+   "pushed_at": "2026-12-06T22:20:48Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -1769,7 +1769,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-06T07:13:30Z"
+   "pushed_at": "2026-12-06T20:35:49Z"
   },
   "gh:jkudish/jev-mcp": {
    "bundled": false,
@@ -3313,7 +3313,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T17:23:38Z"
+   "pushed_at": "2026-12-06T21:23:38Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -6725,7 +6725,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T20:08:10Z"
+   "pushed_at": "2026-12-06T22:23:05Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -8945,7 +8945,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-30T01:58:12Z"
+   "pushed_at": "2026-12-06T22:26:18Z"
   },
   "gh:turenlabs/lisa": {
    "bundled": false,
@@ -10365,7 +10365,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T19:47:50Z"
+   "pushed_at": "2026-12-06T21:57:37Z"
   },
   "gh:bruno-olivaes/jev-ai-qa-observability-suite": {
    "bundled": false,
@@ -10693,26 +10693,6 @@
    },
    "pushed_at": "2026-10-27T11:49:25Z"
   },
-  "gh:alexei-led/claude-router": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/alexei-led--claude-router/31faf4ab3615ab10.png",
-   "image_alt": "alexei-led/claude-router screenshot",
-   "image_source": "https://raw.githubusercontent.com/alexei-led/claude-router/main/docs/images/desktop-pane-now-light.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 3,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-02T12:41:40Z"
-  },
   "gh:lmbgithub/ai-resume-screening-system-one-kev": {
    "bundled": false,
    "license_ok": true,
@@ -10752,7 +10732,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T20:17:23Z"
+   "pushed_at": "2026-12-06T21:47:13Z"
   },
   "gh:fabric-runtime/jev-fabric": {
    "bundled": false,
@@ -12328,28 +12308,6 @@
    },
    "pushed_at": "2026-12-02T11:02:03Z"
   },
-  "gh:vibefilter/filament": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/vibefilter--filament/e5e4bd9c06887018.gif",
-   "image_alt": "vibefilter/filament screenshot",
-   "image_source": "https://raw.githubusercontent.com/vibefilter/filament/main/art/demo-2.gif",
-   "video": {
-    "state": "animated",
-    "src": "media/vibefilter--filament/970457d59044e6da.gif",
-    "poster": "",
-    "source_url": "https://raw.githubusercontent.com/vibefilter/filament/main/art/demo-2.gif"
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 5,
-    "videos": 0,
-    "external": 0
-   },
-   "image_reencoded": "gif pass 1 (0.4 MB)",
-   "pushed_at": "2026-12-02T13:32:34Z"
-  },
   "gh:vij-sameerb5/JevX": {
    "bundled": true,
    "license_ok": true,
@@ -12570,7 +12528,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T23:53:44Z"
+   "pushed_at": "2026-12-06T22:20:41Z"
   },
   "gh:bitranox/btx-skill-jev-judge": {
    "bundled": false,
@@ -13205,26 +13163,6 @@
    },
    "pushed_at": "2026-11-27T09:43:41Z"
   },
-  "gh:EmreKaanSensoy/triz-jev-yenilik-algoritmasi": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-04T10:39:49Z"
-  },
   "gh:PacktPublishing/System-One-Decision-Models-with-Jev": {
    "bundled": false,
    "license_ok": true,
@@ -13306,26 +13244,6 @@
    },
    "pushed_at": "2026-12-04T16:54:31Z"
   },
-  "gh:muyouzhi6/astrbot_plugin_jev_active_reply": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-04T14:29:39Z"
-  },
   "gh:call518/DeciFlow-AI-Decision": {
    "bundled": true,
    "license_ok": true,
@@ -13404,7 +13322,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T01:48:28Z"
+   "pushed_at": "2026-12-06T21:56:52Z"
   },
   "gh:Barneyjm/decision-circuits": {
    "bundled": false,
@@ -14267,26 +14185,6 @@
    },
    "pushed_at": "2026-12-06T07:06:26Z"
   },
-  "gh:SanHsien/jev-chat-jarvis": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 1,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-06T08:46:05Z"
-  },
   "gh:yamadashy/jev-labeler-action": {
    "bundled": false,
    "license_ok": true,
@@ -14406,7 +14304,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T20:13:16Z"
+   "pushed_at": "2026-12-06T22:05:59Z"
   },
   "gh:atoyangeor/jev-rubric-judge": {
    "bundled": false,
@@ -14627,7 +14525,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T17:49:16Z"
+   "pushed_at": "2026-12-06T22:27:19Z"
   },
   "gh:WSongMath/koopman-jev": {
    "bundled": false,
@@ -14667,9 +14565,29 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-06T18:51:49Z"
+   "pushed_at": "2026-12-06T21:41:44Z"
+  },
+  "gh:ydmw74/jev-skill-router": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-06T20:39:13Z"
   }
  },
- "bundled_bytes": 181679703,
- "bundled_files": 276
+ "bundled_bytes": 179995886,
+ "bundled_files": 273
 }

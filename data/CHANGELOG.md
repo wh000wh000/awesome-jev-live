@@ -11297,3 +11297,7 @@
 - `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
 - `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
 - `+` [WSongMath/koopman-jev](https://github.com/WSongMath/koopman-jev) — inferred / evaluation — ⭐0
+
+## 2026-12-07T06:31:32+08:00
+- 收录总数 **830**；本次更新新增 **1**
+- `+` [ydmw74/jev-skill-router](https://github.com/ydmw74/jev-skill-router) — inferred / agent-tooling — ⭐0
