@@ -11256,3 +11256,9 @@
 - `+` [rustybladerunner/jev-skills](https://github.com/rustybladerunner/jev-skills) — inferred / community-sdk — ⭐0
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
 - `+` [Raviteja-1851/jev-job-router](https://github.com/Raviteja-1851/jev-job-router) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-06T15:40:56+08:00
+- 收录总数 **842**；本次更新新增 **3**
+- `+` [OmniAI-Lab-CUHKSZ/Jev_Survey](https://github.com/OmniAI-Lab-CUHKSZ/Jev_Survey) — inferred / other — ⭐23
+- `+` [hamakyo/jev-mahjong-bench](https://github.com/hamakyo/jev-mahjong-bench) — inferred / agent-tooling — ⭐1
+- `+` [boxxxie/jev_dsl](https://github.com/boxxxie/jev_dsl) — inferred / other — ⭐0
