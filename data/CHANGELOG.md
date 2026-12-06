@@ -11280,3 +11280,14 @@
 - `+` [roma-vibe/jev-governor](https://github.com/roma-vibe/jev-governor) — inferred / agent-tooling — ⭐1
 - `+` [atoyangeor/jev-rubric-judge](https://github.com/atoyangeor/jev-rubric-judge) — inferred / other — ⭐0
 - `+` [francescofusano72-creator/ThorJev](https://github.com/francescofusano72-creator/ThorJev) — inferred / other — ⭐0
+
+## 2026-12-07T02:16:49+08:00
+- 收录总数 **832**；本次更新新增 **8**
+- `+` [shiftynick/jev-axi](https://github.com/shiftynick/jev-axi) — inferred / community-sdk — ⭐49
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐24
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [oluies/jev-vs-spacy](https://github.com/oluies/jev-vs-spacy) — inferred / routing-guardrails — ⭐3
+- `+` [Sauhard74/mem-jev](https://github.com/Sauhard74/mem-jev) — inferred / agent-tooling — ⭐3
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [AsgardMuninn/jev-norma](https://github.com/AsgardMuninn/jev-norma) — inferred / community-sdk — ⭐0
+- `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
