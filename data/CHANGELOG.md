@@ -11291,3 +11291,9 @@
 - `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
 - `+` [AsgardMuninn/jev-norma](https://github.com/AsgardMuninn/jev-norma) — inferred / community-sdk — ⭐0
 - `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
+
+## 2026-12-07T04:24:04+08:00
+- 收录总数 **834**；本次更新新增 **3**
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
+- `+` [WSongMath/koopman-jev](https://github.com/WSongMath/koopman-jev) — inferred / evaluation — ⭐0
