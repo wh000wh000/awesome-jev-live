@@ -11273,3 +11273,10 @@
 - `+` [mraad/duckdb-jev-spatial](https://github.com/mraad/duckdb-jev-spatial) — inferred / community-sdk — ⭐3
 - `+` [seherdogan/-yenilik-triz-jev](https://github.com/seherdogan/-yenilik-triz-jev) — inferred / community-sdk — ⭐0
 - `+` [hinawihako/jev-stream](https://github.com/hinawihako/jev-stream) — inferred / other — ⭐0
+
+## 2026-12-07T00:09:45+08:00
+- 收录总数 **830**；本次更新新增 **4**
+- `+` [QwenAudio/Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev) — inferred / research-models — ⭐254
+- `+` [roma-vibe/jev-governor](https://github.com/roma-vibe/jev-governor) — inferred / agent-tooling — ⭐1
+- `+` [atoyangeor/jev-rubric-judge](https://github.com/atoyangeor/jev-rubric-judge) — inferred / other — ⭐0
+- `+` [francescofusano72-creator/ThorJev](https://github.com/francescofusano72-creator/ThorJev) — inferred / other — ⭐0
