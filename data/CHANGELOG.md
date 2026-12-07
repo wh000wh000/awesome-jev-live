@@ -11398,3 +11398,13 @@
 - `+` [AdamGera/local-jev-cafe](https://github.com/AdamGera/local-jev-cafe) — inferred / other — ⭐0
 - `+` [saber23324/DeJEV-Decision-oriented-JEV](https://github.com/saber23324/DeJEV-Decision-oriented-JEV) — inferred / agent-tooling — ⭐0
 - `+` [FrancescoDesiderato/Devfest_SystemOneModel](https://github.com/FrancescoDesiderato/Devfest_SystemOneModel) — observed / other — ⭐0
+
+## 2026-12-08T03:51:16+08:00
+- 收录总数 **810**；本次更新新增 **7**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [Temikus/lgtm](https://github.com/Temikus/lgtm) — unverified / other — ⭐6
+- `+` [Zyw052/astrbot_plugin_jev_radar](https://github.com/Zyw052/astrbot_plugin_jev_radar) — inferred / agent-tooling — ⭐0
+- `+` [ai-freer/jev-feishu](https://github.com/ai-freer/jev-feishu) — inferred / other — ⭐0
+- `+` [Vkakarott/MakoJEV](https://github.com/Vkakarott/MakoJEV) — inferred / other — ⭐0
+- `+` [suenot/jev-bots-bench](https://github.com/suenot/jev-bots-bench) — inferred / evaluation — ⭐0
+- `+` [gupolicarpo/jev-graphify](https://github.com/gupolicarpo/jev-graphify) — inferred / community-sdk — ⭐0
