@@ -11314,3 +11314,16 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-07T10:46:54+08:00
+- 收录总数 **835**；本次更新新增 **10**
+- `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / research-models — ⭐18
+- `+` [NodarDavituri/fast-compact](https://github.com/NodarDavituri/fast-compact) — inferred / agent-tooling — ⭐10
+- `+` [avalonreset/legends-jev](https://github.com/avalonreset/legends-jev) — inferred / community-sdk — ⭐5
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [redactedCHAD/internal-link-jev](https://github.com/redactedCHAD/internal-link-jev) — inferred / agent-tooling — ⭐1
+- `+` [lowattnspan/mildly-sure-jev](https://github.com/lowattnspan/mildly-sure-jev) — inferred / evaluation — ⭐0
+- `+` [KhoiNguyenDinh523/AIGW-JEV-Guardrail-Testing](https://github.com/KhoiNguyenDinh523/AIGW-JEV-Guardrail-Testing) — inferred / routing-guardrails — ⭐0
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+- `+` [Janarthanan-Gnanamurthy/visual-jev-4b-raw](https://github.com/Janarthanan-Gnanamurthy/visual-jev-4b-raw) — inferred / community-sdk — ⭐0
+- `+` [SajjadPSavoji/awesome-system-one-models](https://github.com/SajjadPSavoji/awesome-system-one-models) — observed / media-discussions — ⭐0
