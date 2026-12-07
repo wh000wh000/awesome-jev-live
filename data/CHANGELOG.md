@@ -11354,3 +11354,16 @@
 - `+` [lanzer-tree/PGuard-Jev](https://github.com/lanzer-tree/PGuard-Jev) — inferred / other — ⭐0
 - `+` [ValueMoonLab/jev-router](https://github.com/ValueMoonLab/jev-router) — inferred / agent-tooling — ⭐0
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+
+## 2026-12-07T17:12:05+08:00
+- 收录总数 **833**；本次更新新增 **10**
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐104
+- `+` [hyspacex/jev-router](https://github.com/hyspacex/jev-router) — inferred / routing-guardrails — ⭐13
+- `+` [pambrose/jev4k](https://github.com/pambrose/jev4k) — inferred / community-sdk — ⭐12
+- `+` [legostin/jev-mcp](https://github.com/legostin/jev-mcp) — inferred / agent-tooling — ⭐9
+- `+` [Dino-Kupinic/blackrose](https://github.com/Dino-Kupinic/blackrose) — inferred / routing-guardrails — ⭐6
+- `+` [Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev](https://news.ycombinator.com/item?id=50792846) — observed / media-discussions — ⭐2
+- `+` [ACs-del/awesome-system-one-models](https://github.com/ACs-del/awesome-system-one-models) — observed / agent-tooling — ⭐0
+- `+` [ACs-del/jev-mcp-starter](https://github.com/ACs-del/jev-mcp-starter) — inferred / community-sdk — ⭐0
+- `+` [yongzhouwangbowen/jev-face](https://github.com/yongzhouwangbowen/jev-face) — inferred / other — ⭐0
+- `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
