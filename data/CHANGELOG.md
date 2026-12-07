@@ -11346,3 +11346,11 @@
 - `+` [Wuzheng02/Jev-Agent-Workflows](https://github.com/Wuzheng02/Jev-Agent-Workflows) — inferred / agent-tooling — ⭐0
 - `+` [urawazakun/skeb-jev-cascade](https://github.com/urawazakun/skeb-jev-cascade) — inferred / routing-guardrails — ⭐0
 - `+` [harryslimes/open-jev-diffusion](https://github.com/harryslimes/open-jev-diffusion) — inferred / agent-tooling — ⭐0
+
+## 2026-12-07T15:03:21+08:00
+- 收录总数 **843**；本次更新新增 **5**
+- `+` [aidreamy/aiface](https://github.com/aidreamy/aiface) — unverified / community-sdk — ⭐3
+- `+` [173787247/dsh-wsl-jev](https://github.com/173787247/dsh-wsl-jev) — inferred / agent-tooling — ⭐1
+- `+` [lanzer-tree/PGuard-Jev](https://github.com/lanzer-tree/PGuard-Jev) — inferred / other — ⭐0
+- `+` [ValueMoonLab/jev-router](https://github.com/ValueMoonLab/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
