@@ -11389,3 +11389,12 @@
 - `+` [g33ky00/jev-decisions-app](https://github.com/g33ky00/jev-decisions-app) — inferred / apps-demos — ⭐0
 - `+` [JienWeng/jev-trader](https://github.com/JienWeng/jev-trader) — inferred / routing-guardrails — ⭐0
 - `+` [konippi/qwen-audio-jev-playground](https://github.com/konippi/qwen-audio-jev-playground) — inferred / apps-demos — ⭐0
+
+## 2026-12-08T01:41:53+08:00
+- 收录总数 **811**；本次更新新增 **6**
+- `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐163
+- `+` [tshmieldev/sharp](https://github.com/tshmieldev/sharp) — inferred / routing-guardrails — ⭐35
+- `+` [samanx10/jevrail](https://github.com/samanx10/jevrail) — inferred / community-sdk — ⭐4
+- `+` [AdamGera/local-jev-cafe](https://github.com/AdamGera/local-jev-cafe) — inferred / other — ⭐0
+- `+` [saber23324/DeJEV-Decision-oriented-JEV](https://github.com/saber23324/DeJEV-Decision-oriented-JEV) — inferred / agent-tooling — ⭐0
+- `+` [FrancescoDesiderato/Devfest_SystemOneModel](https://github.com/FrancescoDesiderato/Devfest_SystemOneModel) — observed / other — ⭐0
