@@ -11367,3 +11367,10 @@
 - `+` [ACs-del/jev-mcp-starter](https://github.com/ACs-del/jev-mcp-starter) — inferred / community-sdk — ⭐0
 - `+` [yongzhouwangbowen/jev-face](https://github.com/yongzhouwangbowen/jev-face) — inferred / other — ⭐0
 - `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
+
+## 2026-12-07T19:19:42+08:00
+- 收录总数 **831**；本次更新新增 **4**
+- `+` [OmniAI-Lab-CUHKSZ/REAL_JEV](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV) — inferred / evaluation — ⭐23
+- `+` [tinyhumansai/tinycomputer](https://github.com/tinyhumansai/tinycomputer) — unverified / agent-tooling — ⭐14
+- `+` [WSongMath/proof-screen-jev](https://github.com/WSongMath/proof-screen-jev) — inferred / agent-tooling — ⭐0
+- `+` [avocadopio/jev-screen](https://github.com/avocadopio/jev-screen) — inferred / apps-demos — ⭐0
