@@ -11408,3 +11408,9 @@
 - `+` [Vkakarott/MakoJEV](https://github.com/Vkakarott/MakoJEV) — inferred / other — ⭐0
 - `+` [suenot/jev-bots-bench](https://github.com/suenot/jev-bots-bench) — inferred / evaluation — ⭐0
 - `+` [gupolicarpo/jev-graphify](https://github.com/gupolicarpo/jev-graphify) — inferred / community-sdk — ⭐0
+
+## 2026-12-08T05:59:20+08:00
+- 收录总数 **808**；本次更新新增 **3**
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
