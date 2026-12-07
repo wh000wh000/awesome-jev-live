@@ -11382,3 +11382,10 @@
 - `+` [lymagics/jev-gate](https://github.com/lymagics/jev-gate) — inferred / routing-guardrails — ⭐0
 - `+` [iriepixel/jev-codes-astro](https://github.com/iriepixel/jev-codes-astro) — inferred / other — ⭐0
 - `+` [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) — observed / other — ⭐0
+
+## 2026-12-07T23:34:51+08:00
+- 收录总数 **820**；本次更新新增 **4**
+- `+` [ShaneLiu04/edge-jev](https://github.com/ShaneLiu04/edge-jev) — inferred / routing-guardrails — ⭐5
+- `+` [g33ky00/jev-decisions-app](https://github.com/g33ky00/jev-decisions-app) — inferred / apps-demos — ⭐0
+- `+` [JienWeng/jev-trader](https://github.com/JienWeng/jev-trader) — inferred / routing-guardrails — ⭐0
+- `+` [konippi/qwen-audio-jev-playground](https://github.com/konippi/qwen-audio-jev-playground) — inferred / apps-demos — ⭐0
