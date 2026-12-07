@@ -11374,3 +11374,11 @@
 - `+` [tinyhumansai/tinycomputer](https://github.com/tinyhumansai/tinycomputer) — unverified / agent-tooling — ⭐14
 - `+` [WSongMath/proof-screen-jev](https://github.com/WSongMath/proof-screen-jev) — inferred / agent-tooling — ⭐0
 - `+` [avocadopio/jev-screen](https://github.com/avocadopio/jev-screen) — inferred / apps-demos — ⭐0
+
+## 2026-12-07T21:27:06+08:00
+- 收录总数 **826**；本次更新新增 **5**
+- `+` [erkamyaman/jev-enforce](https://github.com/erkamyaman/jev-enforce) — inferred / agent-tooling — ⭐20
+- `+` [netcode001/jev](https://github.com/netcode001/jev) — inferred / apps-demos — ⭐0
+- `+` [lymagics/jev-gate](https://github.com/lymagics/jev-gate) — inferred / routing-guardrails — ⭐0
+- `+` [iriepixel/jev-codes-astro](https://github.com/iriepixel/jev-codes-astro) — inferred / other — ⭐0
+- `+` [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) — observed / other — ⭐0
