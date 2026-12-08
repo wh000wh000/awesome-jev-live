@@ -11465,3 +11465,11 @@
 - `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
 - `+` [arukas/jev-reply-assist-mac](https://github.com/arukas/jev-reply-assist-mac) — inferred / other — ⭐0
 - `+` [shvinn/jev-support-triage](https://github.com/shvinn/jev-support-triage) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-08T20:45:15+08:00
+- 收录总数 **816**；本次更新新增 **5**
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [muyouzhi6/astrbot_plugin_jev_active_reply](https://github.com/muyouzhi6/astrbot_plugin_jev_active_reply) — inferred / agent-tooling — ⭐3
+- `+` [binbandit/jev-demo](https://github.com/binbandit/jev-demo) — inferred / apps-demos — ⭐0
+- `+` [ZywOo112/JEV-Reproduction](https://github.com/ZywOo112/JEV-Reproduction) — inferred / research-models — ⭐0
