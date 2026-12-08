@@ -11426,3 +11426,11 @@
 ## 2026-12-08T10:14:36+08:00
 - 收录总数 **809**；本次更新新增 **1**
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-08T12:21:53+08:00
+- 收录总数 **808**；本次更新新增 **5**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
+- `+` [aimanismailwork/jev-anthropic-router](https://github.com/aimanismailwork/jev-anthropic-router) — inferred / agent-tooling — ⭐0
