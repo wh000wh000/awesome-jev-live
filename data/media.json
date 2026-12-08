@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:07:31+08:00",
+ "generated_at": "2026-12-08T10:14:40+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -65,7 +65,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-07T01:02:47Z"
+   "pushed_at": "2026-12-08T01:03:04Z"
   },
   "gh:himomohi/aside-jev": {
    "bundled": true,
@@ -547,7 +547,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-07T10:36:04Z"
+   "pushed_at": "2026-12-08T00:53:52Z"
   },
   "gh:Jessie-QingYu/jev-in-the-wild": {
    "bundled": false,
@@ -934,7 +934,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T07:59:52Z"
+   "pushed_at": "2026-12-08T01:56:05Z"
   },
   "gh:AnotiaWang/awesome-decision-models": {
    "bundled": false,
@@ -1061,7 +1061,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T03:53:18Z"
+   "pushed_at": "2026-12-08T00:40:21Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1101,7 +1101,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-05T06:39:47Z"
+   "pushed_at": "2026-12-08T02:03:12Z"
   },
   "gh:ttlequals0/MinusPod": {
    "bundled": true,
@@ -1121,7 +1121,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T23:14:53Z"
+   "pushed_at": "2026-12-08T01:25:17Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1569,7 +1569,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-11-14T04:12:07Z"
+   "pushed_at": "2026-12-08T00:39:45Z"
   },
   "gh:typesafe-ai/typesafe-ai.github.io": {
    "bundled": false,
@@ -1601,7 +1601,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-08T00:03:56Z"
+   "pushed_at": "2026-12-08T02:10:24Z"
   },
   "gh:y0usaf/typesafe-cli": {
    "bundled": false,
@@ -1769,7 +1769,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-07T07:44:06Z"
+   "pushed_at": "2026-12-08T02:05:58Z"
   },
   "gh:jkudish/jev-mcp": {
    "bundled": false,
@@ -3836,7 +3836,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T22:47:31Z"
+   "pushed_at": "2026-12-08T02:04:26Z"
   },
   "gh:allebee/jevk5": {
    "bundled": true,
@@ -4535,7 +4535,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T09:18:46Z"
+   "pushed_at": "2026-12-08T01:06:13Z"
   },
   "gh:MrKyaw/CognitiveMirror-Jev-MCP": {
    "bundled": true,
@@ -6645,7 +6645,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T23:53:11Z"
+   "pushed_at": "2026-12-08T02:08:09Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -7067,7 +7067,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T01:29:47Z"
+   "pushed_at": "2026-12-08T01:29:40Z"
   },
   "gh:Carol-lyh/Jeveration": {
    "bundled": true,
@@ -10511,7 +10511,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T23:53:35Z"
+   "pushed_at": "2026-12-08T00:12:17Z"
   },
   "gh:fabric-runtime/jev-fabric": {
    "bundled": false,
@@ -11236,7 +11236,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T17:44:23Z"
+   "pushed_at": "2026-12-08T01:24:08Z"
   },
   "gh:Rvn0xsy/kev-gate": {
    "bundled": true,
@@ -11961,7 +11961,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T23:52:24Z"
+   "pushed_at": "2026-12-08T00:28:51Z"
   },
   "gh:bitranox/btx-skill-jev-judge": {
    "bundled": false,
@@ -13294,7 +13294,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T15:39:18Z"
+   "pushed_at": "2026-12-08T02:10:02Z"
   },
   "gh:NodarDavituri/fast-compact": {
    "bundled": true,
@@ -13700,7 +13700,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T18:03:46Z"
+   "pushed_at": "2026-12-08T02:03:12Z"
   },
   "gh:WSongMath/proof-screen-jev": {
    "bundled": true,
@@ -13780,7 +13780,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T12:43:38Z"
+   "pushed_at": "2026-12-08T02:07:13Z"
   },
   "gh:netcode001/jev": {
    "bundled": false,
@@ -13906,13 +13906,14 @@
    "bundled": true,
    "license_ok": true,
    "license": "MIT",
-   "image": "media/konippi--qwen-audio-jev-playground/3bd90ecc5626a4f8.png",
+   "image": "media/konippi--qwen-audio-jev-playground/010d6eb6d5daf875.png",
    "image_alt": "konippi/qwen-audio-jev-playground screenshot",
-   "image_source": "https://raw.githubusercontent.com/konippi/qwen-audio-jev-playground/main/assets/playground.png",
+   "image_source": "https://raw.githubusercontent.com/konippi/qwen-audio-jev-playground/main/assets/new-question.png",
    "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
+    "state": "animated",
+    "src": "media/konippi--qwen-audio-jev-playground/ff0a51f38d4dabf9.gif",
+    "poster": "",
+    "source_url": "https://raw.githubusercontent.com/konippi/qwen-audio-jev-playground/main/assets/playground.gif"
    },
    "source": "readme",
    "candidates": {
@@ -13920,7 +13921,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-07T22:41:53Z"
+   "pushed_at": "2026-12-08T01:50:51Z"
   },
   "gh:samanx10/jevrail": {
    "bundled": false,
@@ -14310,8 +14311,28 @@
     "external": 0
    },
    "pushed_at": "2026-12-07T22:29:01Z"
+  },
+  "gh:kangshifu1/jev-skills-market": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/kangshifu1--jev-skills-market/b1a15ceda3b10c86.png",
+   "image_alt": "kangshifu1/jev-skills-market screenshot",
+   "image_source": "https://raw.githubusercontent.com/kangshifu1/jev-skills-market/main/docs/screenshots/usage-evidence.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-08T00:06:52Z"
   }
  },
- "bundled_bytes": 177899780,
- "bundled_files": 261
+ "bundled_bytes": 178461212,
+ "bundled_files": 263
 }

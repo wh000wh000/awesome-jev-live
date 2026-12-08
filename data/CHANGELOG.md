@@ -11422,3 +11422,7 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [wobudaoa/JevSched-release](https://github.com/wobudaoa/JevSched-release) — observed / research-models — ⭐0
 - `+` [m13v/fastbrowse-jev-vs-luna](https://github.com/m13v/fastbrowse-jev-vs-luna) — inferred / apps-demos — ⭐0
+
+## 2026-12-08T10:14:36+08:00
+- 收录总数 **809**；本次更新新增 **1**
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
