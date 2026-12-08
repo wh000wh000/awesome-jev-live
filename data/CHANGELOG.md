@@ -11453,3 +11453,15 @@
 - `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
 - `+` [crarlosmantin/clef-spam-detection](https://github.com/crarlosmantin/clef-spam-detection) — observed / other — ⭐0
 - `+` [camoaolitud/clef-spam-detection](https://github.com/camoaolitud/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-08T18:37:46+08:00
+- 收录总数 **815**；本次更新新增 **9**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [artalis-io/jev-bush](https://github.com/artalis-io/jev-bush) — inferred / other — ⭐6
+- `+` [dharun-cohere/jev-carryforward](https://github.com/dharun-cohere/jev-carryforward) — inferred / agent-tooling — ⭐3
+- `+` [Momen-devv/multitenant-ecommerce](https://github.com/Momen-devv/multitenant-ecommerce) — inferred / community-sdk — ⭐3
+- `+` [kitepon/jev-bookmarks](https://github.com/kitepon/jev-bookmarks) — inferred / community-sdk — ⭐1
+- `+` [YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin) — inferred / agent-tooling — ⭐0
+- `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
+- `+` [arukas/jev-reply-assist-mac](https://github.com/arukas/jev-reply-assist-mac) — inferred / other — ⭐0
+- `+` [shvinn/jev-support-triage](https://github.com/shvinn/jev-support-triage) — inferred / routing-guardrails — ⭐0
