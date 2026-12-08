@@ -11487,3 +11487,9 @@
 - `+` [wobudaoa/JevSched-release](https://github.com/wobudaoa/JevSched-release) — observed / research-models — ⭐0
 - `+` [lnnew/JEVNeuron](https://github.com/lnnew/JEVNeuron) — inferred / routing-guardrails — ⭐0
 - `+` [gary3207/Hermes_Plugin_00.Jev_Router](https://github.com/gary3207/Hermes_Plugin_00.Jev_Router) — inferred / agent-tooling — ⭐0
+
+## 2026-12-09T01:02:48+08:00
+- 收录总数 **811**；本次更新新增 **3**
+- `+` [Pirozshki/jev-bookmark-triage](https://github.com/Pirozshki/jev-bookmark-triage) — inferred / routing-guardrails — ⭐1
+- `+` [lucasvdev/opencode-jev-approvals](https://github.com/lucasvdev/opencode-jev-approvals) — inferred / routing-guardrails — ⭐0
+- `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
