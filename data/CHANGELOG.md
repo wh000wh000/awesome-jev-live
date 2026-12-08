@@ -11505,3 +11505,18 @@
 - `+` [rhighs/jev-code](https://github.com/rhighs/jev-code) — inferred / community-sdk — ⭐21
 - `+` [ronisaguey-ux/Laya-jev-mcp](https://github.com/ronisaguey-ux/Laya-jev-mcp) — inferred / agent-tooling — ⭐0
 - `+` [CrowBe/weave](https://github.com/CrowBe/weave) — observed / agent-tooling — ⭐0
+
+## 2026-12-09T07:26:32+08:00
+- 收录总数 **807**；本次更新新增 **12**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / other — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Vonage-Community/demo-video-javascript-jev-starter](https://github.com/Vonage-Community/demo-video-javascript-jev-starter) — inferred / agent-tooling — ⭐1
+- `+` [renanhrt/analise-fraude-jev](https://github.com/renanhrt/analise-fraude-jev) — inferred / other — ⭐0
+- `+` [juanlentino/comment-analysis-for-typesafe-jev](https://github.com/juanlentino/comment-analysis-for-typesafe-jev) — inferred / agent-tooling — ⭐0
+- `+` [bbbirkan/jev-subagent-router](https://github.com/bbbirkan/jev-subagent-router) — inferred / agent-tooling — ⭐0
+- `+` [tempmai24-code/JEV-Harness-Arbitrage-Trading-Bot](https://github.com/tempmai24-code/JEV-Harness-Arbitrage-Trading-Bot) — inferred / apps-demos — ⭐0
+- `+` [muhammetenesaydin/Digital-image-Processing-Course-Project](https://github.com/muhammetenesaydin/Digital-image-Processing-Course-Project) — observed / routing-guardrails — ⭐0
