@@ -11473,3 +11473,17 @@
 - `+` [muyouzhi6/astrbot_plugin_jev_active_reply](https://github.com/muyouzhi6/astrbot_plugin_jev_active_reply) — inferred / agent-tooling — ⭐3
 - `+` [binbandit/jev-demo](https://github.com/binbandit/jev-demo) — inferred / apps-demos — ⭐0
 - `+` [ZywOo112/JEV-Reproduction](https://github.com/ZywOo112/JEV-Reproduction) — inferred / research-models — ⭐0
+
+## 2026-12-08T22:54:01+08:00
+- 收录总数 **821**；本次更新新增 **11**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [ShaneLiu04/edge-jev](https://github.com/ShaneLiu04/edge-jev) — inferred / routing-guardrails — ⭐5
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [warsang/jev-web](https://github.com/warsang/jev-web) — inferred / evaluation — ⭐1
+- `+` [wobudaoa/JevSched-release](https://github.com/wobudaoa/JevSched-release) — observed / research-models — ⭐0
+- `+` [lnnew/JEVNeuron](https://github.com/lnnew/JEVNeuron) — inferred / routing-guardrails — ⭐0
+- `+` [gary3207/Hermes_Plugin_00.Jev_Router](https://github.com/gary3207/Hermes_Plugin_00.Jev_Router) — inferred / agent-tooling — ⭐0
