@@ -11493,3 +11493,9 @@
 - `+` [Pirozshki/jev-bookmark-triage](https://github.com/Pirozshki/jev-bookmark-triage) — inferred / routing-guardrails — ⭐1
 - `+` [lucasvdev/opencode-jev-approvals](https://github.com/lucasvdev/opencode-jev-approvals) — inferred / routing-guardrails — ⭐0
 - `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
+
+## 2026-12-09T03:11:07+08:00
+- 收录总数 **804**；本次更新新增 **3**
+- `+` [dengzhe-hou/EEGJev](https://github.com/dengzhe-hou/EEGJev) — inferred / evaluation — ⭐4
+- `+` [gedremsisep-lgtm/jev-empreendimentos](https://github.com/gedremsisep-lgtm/jev-empreendimentos) — inferred / other — ⭐0
+- `+` [Yaakovyitzchak1231/jev-inbox-about](https://github.com/Yaakovyitzchak1231/jev-inbox-about) — inferred / routing-guardrails — ⭐0
