@@ -11545,3 +11545,12 @@
 - `+` [ValueMoonLab/qora-jev](https://github.com/ValueMoonLab/qora-jev) — inferred / agent-tooling — ⭐0
 - `+` [JDChi/jev-rednote](https://github.com/JDChi/jev-rednote) — inferred / routing-guardrails — ⭐0
 - `+` [leejisabella/system_one_explanability](https://github.com/leejisabella/system_one_explanability) — observed / other — ⭐0
+
+## 2026-12-09T13:48:54+08:00
+- 收录总数 **805**；本次更新新增 **6**
+- `+` [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) — inferred / agent-tooling — ⭐120
+- `+` [dirnbauer/typo3-webcon-jev](https://github.com/dirnbauer/typo3-webcon-jev) — inferred / routing-guardrails — ⭐0
+- `+` [tinnel123666888/autolab-jev-27b](https://github.com/tinnel123666888/autolab-jev-27b) — inferred / other — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [NickM101/jev-email-intelligence](https://github.com/NickM101/jev-email-intelligence) — inferred / other — ⭐0
+- `+` [Wio257/goutoujunshi-jev](https://github.com/Wio257/goutoujunshi-jev) — inferred / agent-tooling — ⭐0
