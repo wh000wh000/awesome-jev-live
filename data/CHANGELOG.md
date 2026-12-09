@@ -11608,3 +11608,8 @@
 - `+` [AnthusAI/Jev-Flywheel](https://github.com/AnthusAI/Jev-Flywheel) — inferred / other — ⭐4
 - `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / other — ⭐2
 - `+` [Gemini Decision 1 vs. Jev on chatbot routing messages](https://news.ycombinator.com/item?id=50824758) — observed / media-discussions — ⭐2
+
+## 2026-12-10T04:41:22+08:00
+- 收录总数 **794**；本次更新新增 **2**
+- `+` [joelhooks/pi-fast-jev-compaction](https://github.com/joelhooks/pi-fast-jev-compaction) — inferred / other — ⭐13
+- `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
