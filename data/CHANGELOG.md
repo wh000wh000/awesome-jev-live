@@ -11584,3 +11584,17 @@
 - `+` [AdamGera/local-jev-cafe](https://github.com/AdamGera/local-jev-cafe) — inferred / apps-demos — ⭐1
 - `+` [vicfei/jev-rag-zh-benchmark](https://github.com/vicfei/jev-rag-zh-benchmark) — inferred / evaluation — ⭐0
 - `+` [arukas/jev-reply-assist-mac](https://github.com/arukas/jev-reply-assist-mac) — inferred / other — ⭐0
+
+## 2026-12-09T22:20:17+08:00
+- 收录总数 **812**；本次更新新增 **11**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [ZeroTang05/Situation-Puzzle](https://github.com/ZeroTang05/Situation-Puzzle) — inferred / apps-demos — ⭐22
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [sanamhub/typesafe-dotnet](https://github.com/sanamhub/typesafe-dotnet) — inferred / community-sdk — ⭐6
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [idiap/optio-audio-jev](https://github.com/idiap/optio-audio-jev) — inferred / evaluation — ⭐1
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [Sudosite/jev](https://github.com/Sudosite/jev) — inferred / agent-tooling — ⭐0
+- `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
+- `+` [img2threejs/plugin-jev](https://github.com/img2threejs/plugin-jev) — inferred / agent-tooling — ⭐0
