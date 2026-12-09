@@ -11573,3 +11573,14 @@
 - `+` [abhinand5/MedDecide](https://github.com/abhinand5/MedDecide) — inferred / other — ⭐3
 - `+` [ColaPrinceCHEN/EMERGE-Jev](https://github.com/ColaPrinceCHEN/EMERGE-Jev) — inferred / apps-demos — ⭐0
 - `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+
+## 2026-12-09T20:11:19+08:00
+- 收录总数 **803**；本次更新新增 **8**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [ShaneLiu04/edge-jev](https://github.com/ShaneLiu04/edge-jev) — inferred / routing-guardrails — ⭐5
+- `+` [albri/nxk](https://github.com/albri/nxk) — inferred / agent-tooling — ⭐4
+- `+` [Momen-devv/multitenant-ecommerce](https://github.com/Momen-devv/multitenant-ecommerce) — inferred / community-sdk — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [AdamGera/local-jev-cafe](https://github.com/AdamGera/local-jev-cafe) — inferred / apps-demos — ⭐1
+- `+` [vicfei/jev-rag-zh-benchmark](https://github.com/vicfei/jev-rag-zh-benchmark) — inferred / evaluation — ⭐0
+- `+` [arukas/jev-reply-assist-mac](https://github.com/arukas/jev-reply-assist-mac) — inferred / other — ⭐0
