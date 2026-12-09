@@ -11554,3 +11554,14 @@
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
 - `+` [NickM101/jev-email-intelligence](https://github.com/NickM101/jev-email-intelligence) — inferred / other — ⭐0
 - `+` [Wio257/goutoujunshi-jev](https://github.com/Wio257/goutoujunshi-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-09T15:55:21+08:00
+- 收录总数 **799**；本次更新新增 **8**
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐25
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
+- `+` [watchmeship/jev-hook-grader](https://github.com/watchmeship/jev-hook-grader) — inferred / agent-tooling — ⭐0
+- `+` [kkwelfare/jev-route-screening-public](https://github.com/kkwelfare/jev-route-screening-public) — inferred / agent-tooling — ⭐0
+- `+` [Pritipaudel/systemonemodel_julia_laya_finetuning](https://github.com/Pritipaudel/systemonemodel_julia_laya_finetuning) — observed / other — ⭐0
