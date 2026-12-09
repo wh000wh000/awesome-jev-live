@@ -11520,3 +11520,10 @@
 - `+` [bbbirkan/jev-subagent-router](https://github.com/bbbirkan/jev-subagent-router) — inferred / agent-tooling — ⭐0
 - `+` [tempmai24-code/JEV-Harness-Arbitrage-Trading-Bot](https://github.com/tempmai24-code/JEV-Harness-Arbitrage-Trading-Bot) — inferred / apps-demos — ⭐0
 - `+` [muhammetenesaydin/Digital-image-Processing-Course-Project](https://github.com/muhammetenesaydin/Digital-image-Processing-Course-Project) — observed / routing-guardrails — ⭐0
+
+## 2026-12-09T09:33:39+08:00
+- 收录总数 **804**；本次更新新增 **4**
+- `+` [jev-sec/jev-ids](https://github.com/jev-sec/jev-ids) — observed / other — ⭐34
+- `+` [bgrablin/hermes-switchyard](https://github.com/bgrablin/hermes-switchyard) — inferred / agent-tooling — ⭐13
+- `+` [galfredevs/jev](https://github.com/galfredevs/jev) — inferred / agent-tooling — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
