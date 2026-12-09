@@ -11613,3 +11613,8 @@
 - 收录总数 **794**；本次更新新增 **2**
 - `+` [joelhooks/pi-fast-jev-compaction](https://github.com/joelhooks/pi-fast-jev-compaction) — inferred / other — ⭐13
 - `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
+
+## 2026-12-10T06:47:54+08:00
+- 收录总数 **790**；本次更新新增 **2**
+- `+` [OpenLAIR/PremiseCheck](https://github.com/OpenLAIR/PremiseCheck) — inferred / evaluation — ⭐7
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
