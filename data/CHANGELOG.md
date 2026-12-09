@@ -11598,3 +11598,7 @@
 - `+` [Sudosite/jev](https://github.com/Sudosite/jev) — inferred / agent-tooling — ⭐0
 - `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
 - `+` [img2threejs/plugin-jev](https://github.com/img2threejs/plugin-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-10T00:27:34+08:00
+- 收录总数 **806**；本次更新新增 **1**
+- `+` [feuersteiner/judgy](https://github.com/feuersteiner/judgy) — inferred / routing-guardrails — ⭐3
