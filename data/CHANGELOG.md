@@ -11565,3 +11565,11 @@
 - `+` [watchmeship/jev-hook-grader](https://github.com/watchmeship/jev-hook-grader) — inferred / agent-tooling — ⭐0
 - `+` [kkwelfare/jev-route-screening-public](https://github.com/kkwelfare/jev-route-screening-public) — inferred / agent-tooling — ⭐0
 - `+` [Pritipaudel/systemonemodel_julia_laya_finetuning](https://github.com/Pritipaudel/systemonemodel_julia_laya_finetuning) — observed / other — ⭐0
+
+## 2026-12-09T18:03:29+08:00
+- 收录总数 **798**；本次更新新增 **5**
+- `+` [RileyCarney/JevTools](https://github.com/RileyCarney/JevTools) — inferred / apps-demos — ⭐5
+- `+` [datajuicer/DataJevBench](https://github.com/datajuicer/DataJevBench) — inferred / other — ⭐5
+- `+` [abhinand5/MedDecide](https://github.com/abhinand5/MedDecide) — inferred / other — ⭐3
+- `+` [ColaPrinceCHEN/EMERGE-Jev](https://github.com/ColaPrinceCHEN/EMERGE-Jev) — inferred / apps-demos — ⭐0
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
