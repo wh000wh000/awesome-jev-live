@@ -11602,3 +11602,9 @@
 ## 2026-12-10T00:27:34+08:00
 - 收录总数 **806**；本次更新新增 **1**
 - `+` [feuersteiner/judgy](https://github.com/feuersteiner/judgy) — inferred / routing-guardrails — ⭐3
+
+## 2026-12-10T02:34:25+08:00
+- 收录总数 **798**；本次更新新增 **3**
+- `+` [AnthusAI/Jev-Flywheel](https://github.com/AnthusAI/Jev-Flywheel) — inferred / other — ⭐4
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / other — ⭐2
+- `+` [Gemini Decision 1 vs. Jev on chatbot routing messages](https://news.ycombinator.com/item?id=50824758) — observed / media-discussions — ⭐2
