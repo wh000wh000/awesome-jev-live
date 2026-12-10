@@ -11669,3 +11669,11 @@
 - `+` [ysu7120-lab/Jev-Agent-auto-Orchestration](https://github.com/ysu7120-lab/Jev-Agent-auto-Orchestration) — inferred / agent-tooling — ⭐11
 - `+` [yoshi47/jev-youtube-guard](https://github.com/yoshi47/jev-youtube-guard) — inferred / other — ⭐1
 - `+` [adityavsb/narrative-audit-jev](https://github.com/adityavsb/narrative-audit-jev) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-10T21:34:28+08:00
+- 收录总数 **794**；本次更新新增 **5**
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
+- `+` [clumsy-goose/jev-holdem](https://github.com/clumsy-goose/jev-holdem) — inferred / other — ⭐0
+- `+` [ichichikin/jev-adaptive-rag](https://github.com/ichichikin/jev-adaptive-rag) — inferred / evaluation — ⭐0
+- `+` [ranpin/jevCabin](https://github.com/ranpin/jevCabin) — inferred / other — ⭐0
+- `+` [wyxder/Jev-computer-use](https://github.com/wyxder/Jev-computer-use) — inferred / agent-tooling — ⭐0
