@@ -11640,3 +11640,9 @@
 - `+` [michaelpersonal/jev-trade-cc](https://github.com/michaelpersonal/jev-trade-cc) — observed / apps-demos — ⭐8
 - `+` [call518/DeciFlow-AI-Decision](https://github.com/call518/DeciFlow-AI-Decision) — inferred / other — ⭐3
 - `+` [tbn5pj/jev-context-compression](https://github.com/tbn5pj/jev-context-compression) — inferred / other — ⭐1
+
+## 2026-12-10T15:12:50+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
+- `+` [gary3207/00.Jev_Router](https://github.com/gary3207/00.Jev_Router) — inferred / agent-tooling — ⭐0
