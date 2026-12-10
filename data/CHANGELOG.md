@@ -11618,3 +11618,12 @@
 - 收录总数 **790**；本次更新新增 **2**
 - `+` [OpenLAIR/PremiseCheck](https://github.com/OpenLAIR/PremiseCheck) — inferred / evaluation — ⭐7
 - `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+
+## 2026-12-10T08:53:57+08:00
+- 收录总数 **789**；本次更新新增 **6**
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐103
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐14
+- `+` [sinhaarya04/jev-mcp](https://github.com/sinhaarya04/jev-mcp) — inferred / agent-tooling — ⭐0
+- `+` [Arbues/tesis1-jev-confidence](https://github.com/Arbues/tesis1-jev-confidence) — inferred / other — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [pylon-labs/demo-jev](https://github.com/pylon-labs/demo-jev) — inferred / agent-tooling — ⭐0
