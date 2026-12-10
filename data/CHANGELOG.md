@@ -11627,3 +11627,10 @@
 - `+` [Arbues/tesis1-jev-confidence](https://github.com/Arbues/tesis1-jev-confidence) — inferred / other — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [pylon-labs/demo-jev](https://github.com/pylon-labs/demo-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-10T11:00:36+08:00
+- 收录总数 **792**；本次更新新增 **4**
+- `+` [romaluev/jev-ego](https://github.com/romaluev/jev-ego) — inferred / community-sdk — ⭐20
+- `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
