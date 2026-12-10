@@ -11662,3 +11662,10 @@
 - `+` [Builder-Akhil/reboot-jev-app](https://github.com/Builder-Akhil/reboot-jev-app) — inferred / apps-demos — ⭐0
 - `+` [thunderduck-io/duckdb-jev](https://github.com/thunderduck-io/duckdb-jev) — inferred / apps-demos — ⭐0
 - `+` [Saviskar/schema-mapping-bench](https://github.com/Saviskar/schema-mapping-bench) — observed / evaluation — ⭐0
+
+## 2026-12-10T19:27:55+08:00
+- 收录总数 **791**；本次更新新增 **4**
+- `+` [benmagnifico/DriveJev](https://github.com/benmagnifico/DriveJev) — inferred / other — ⭐100
+- `+` [ysu7120-lab/Jev-Agent-auto-Orchestration](https://github.com/ysu7120-lab/Jev-Agent-auto-Orchestration) — inferred / agent-tooling — ⭐11
+- `+` [yoshi47/jev-youtube-guard](https://github.com/yoshi47/jev-youtube-guard) — inferred / other — ⭐1
+- `+` [adityavsb/narrative-audit-jev](https://github.com/adityavsb/narrative-audit-jev) — inferred / routing-guardrails — ⭐0
