@@ -11634,3 +11634,9 @@
 - `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
 - `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
 - `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
+
+## 2026-12-10T13:07:20+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [michaelpersonal/jev-trade-cc](https://github.com/michaelpersonal/jev-trade-cc) — observed / apps-demos — ⭐8
+- `+` [call518/DeciFlow-AI-Decision](https://github.com/call518/DeciFlow-AI-Decision) — inferred / other — ⭐3
+- `+` [tbn5pj/jev-context-compression](https://github.com/tbn5pj/jev-context-compression) — inferred / other — ⭐1
