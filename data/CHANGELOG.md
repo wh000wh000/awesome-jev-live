@@ -11714,3 +11714,14 @@
 - `+` [xiaoyaner0201/hermes-jev-thread-status](https://github.com/xiaoyaner0201/hermes-jev-thread-status) — inferred / agent-tooling — ⭐0
 - `+` [tjkimcloud/jev-ads-audit](https://github.com/tjkimcloud/jev-ads-audit) — inferred / other — ⭐0
 - `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
+
+## 2026-12-11T06:02:29+08:00
+- 收录总数 **795**；本次更新新增 **8**
+- `+` [yale-ch/system1-finetune-bench](https://github.com/yale-ch/system1-finetune-bench) — unverified / other — ⭐3
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [Show HN: Using Jev to make Christmas cards](https://news.ycombinator.com/item?id=50844795) — observed / media-discussions — ⭐2
+- `+` [tjkimcloud/jev-site-auditor](https://github.com/tjkimcloud/jev-site-auditor) — inferred / routing-guardrails — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
+- `+` [akorda-software/humanity-vs-jev](https://github.com/akorda-software/humanity-vs-jev) — inferred / community-sdk — ⭐0
+- `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
+- `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
