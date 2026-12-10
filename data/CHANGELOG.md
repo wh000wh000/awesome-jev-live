@@ -11646,3 +11646,19 @@
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
 - `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
 - `+` [gary3207/00.Jev_Router](https://github.com/gary3207/00.Jev_Router) — inferred / agent-tooling — ⭐0
+
+## 2026-12-10T17:18:56+08:00
+- 收录总数 **798**；本次更新新增 **13**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [cipherTing/sael](https://github.com/cipherTing/sael) — unverified / community-sdk — ⭐5
+- `+` [datajuicer/DataJevBench](https://github.com/datajuicer/DataJevBench) — inferred / other — ⭐5
+- `+` [avalonreset/legends-jev](https://github.com/avalonreset/legends-jev) — inferred / community-sdk — ⭐5
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Applied-AI-Research-Lab/JEV-System-One-Model-in-Business-Intent-Classification](https://github.com/Applied-AI-Research-Lab/JEV-System-One-Model-in-Business-Intent-Classification) — observed / evaluation — ⭐0
+- `+` [JDChi/jev-rednote](https://github.com/JDChi/jev-rednote) — inferred / routing-guardrails — ⭐0
+- `+` [Builder-Akhil/reboot-jev-app](https://github.com/Builder-Akhil/reboot-jev-app) — inferred / apps-demos — ⭐0
+- `+` [thunderduck-io/duckdb-jev](https://github.com/thunderduck-io/duckdb-jev) — inferred / apps-demos — ⭐0
+- `+` [Saviskar/schema-mapping-bench](https://github.com/Saviskar/schema-mapping-bench) — observed / evaluation — ⭐0
