@@ -11685,3 +11685,13 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+
+## 2026-12-11T01:48:50+08:00
+- 收录总数 **791**；本次更新新增 **7**
+- `+` [polku-learning/jev-browser](https://github.com/polku-learning/jev-browser) — inferred / community-sdk — ⭐13
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [Whisper.horse – Wordle with Jev](https://news.ycombinator.com/item?id=50840407) — observed / media-discussions — ⭐2
+- `+` [redactedCHAD/internal-link-jev](https://github.com/redactedCHAD/internal-link-jev) — inferred / agent-tooling — ⭐1
+- `+` [alob9/clef-spam-detection](https://github.com/alob9/clef-spam-detection) — observed / other — ⭐0
+- `+` [bluemoon8989/clef-spam-detection](https://github.com/bluemoon8989/clef-spam-detection) — observed / other — ⭐0
