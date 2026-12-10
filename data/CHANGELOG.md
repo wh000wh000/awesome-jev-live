@@ -11677,3 +11677,11 @@
 - `+` [ichichikin/jev-adaptive-rag](https://github.com/ichichikin/jev-adaptive-rag) — inferred / evaluation — ⭐0
 - `+` [ranpin/jevCabin](https://github.com/ranpin/jevCabin) — inferred / other — ⭐0
 - `+` [wyxder/Jev-computer-use](https://github.com/wyxder/Jev-computer-use) — inferred / agent-tooling — ⭐0
+
+## 2026-12-10T23:40:46+08:00
+- 收录总数 **795**；本次更新新增 **5**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
