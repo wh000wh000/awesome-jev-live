@@ -11725,3 +11725,8 @@
 - `+` [akorda-software/humanity-vs-jev](https://github.com/akorda-software/humanity-vs-jev) — inferred / community-sdk — ⭐0
 - `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
 - `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-11T08:08:29+08:00
+- 收录总数 **794**；本次更新新增 **2**
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐25
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
