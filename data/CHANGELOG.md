@@ -11764,3 +11764,11 @@
 - 收录总数 **801**；本次更新新增 **2**
 - `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
 - `+` [will-beyond-data/jev-utilities-pole-health](https://github.com/will-beyond-data/jev-utilities-pole-health) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-11T14:29:06+08:00
+- 收录总数 **792**；本次更新新增 **5**
+- `+` [CodingAbdullah/jev-agent-chess](https://github.com/CodingAbdullah/jev-agent-chess) — observed / agent-tooling — ⭐1
+- `+` [benjaminmodayil/jev-classify-mcp](https://github.com/benjaminmodayil/jev-classify-mcp) — inferred / agent-tooling — ⭐0
+- `+` [kuldeepsinh19/jev-decision-gateway](https://github.com/kuldeepsinh19/jev-decision-gateway) — inferred / agent-tooling — ⭐0
+- `+` [dereknex/fast-jev-compaction](https://github.com/dereknex/fast-jev-compaction) — inferred / agent-tooling — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
