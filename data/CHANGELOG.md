@@ -11796,3 +11796,8 @@
 - `+` [zty2004/jev-xiangqi-lab](https://github.com/zty2004/jev-xiangqi-lab) — inferred / evaluation — ⭐1
 - `+` [Koh-Henry/JevMail](https://github.com/Koh-Henry/JevMail) — inferred / other — ⭐0
 - `+` [lucasvdev/opencode-jev-approvals](https://github.com/lucasvdev/opencode-jev-approvals) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-11T20:49:00+08:00
+- 收录总数 **788**；本次更新新增 **2**
+- `+` [AmadeusITGroup/sift](https://github.com/AmadeusITGroup/sift) — inferred / other — ⭐8
+- `+` [basi/typesafe-ai-php-client](https://github.com/basi/typesafe-ai-php-client) — observed / community-sdk — ⭐0
