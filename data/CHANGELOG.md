@@ -11759,3 +11759,8 @@
 - `+` [Vultwo/dsh-jev-auto-approve](https://github.com/Vultwo/dsh-jev-auto-approve) — inferred / agent-tooling — ⭐0
 - `+` [GabrielMorais99/JevApplicationTeste](https://github.com/GabrielMorais99/JevApplicationTeste) — inferred / community-sdk — ⭐0
 - …另有 1 条新增
+
+## 2026-12-11T12:22:49+08:00
+- 收录总数 **801**；本次更新新增 **2**
+- `+` [CFdefense/jev-classifier](https://github.com/CFdefense/jev-classifier) — inferred / other — ⭐0
+- `+` [will-beyond-data/jev-utilities-pole-health](https://github.com/will-beyond-data/jev-utilities-pole-health) — inferred / routing-guardrails — ⭐0
