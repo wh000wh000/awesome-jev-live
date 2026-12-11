@@ -11788,3 +11788,11 @@
 - `+` [Nicholas-WKK/jev-clp-2b](https://github.com/Nicholas-WKK/jev-clp-2b) — inferred / evaluation — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
+
+## 2026-12-11T18:43:20+08:00
+- 收录总数 **790**；本次更新新增 **5**
+- `+` [DreamBlooms/dohnuts.cpp](https://github.com/DreamBlooms/dohnuts.cpp) — observed / other — ⭐12
+- `+` [DreamBlooms/ifReflex.cpp](https://github.com/DreamBlooms/ifReflex.cpp) — observed / other — ⭐1
+- `+` [zty2004/jev-xiangqi-lab](https://github.com/zty2004/jev-xiangqi-lab) — inferred / evaluation — ⭐1
+- `+` [Koh-Henry/JevMail](https://github.com/Koh-Henry/JevMail) — inferred / other — ⭐0
+- `+` [lucasvdev/opencode-jev-approvals](https://github.com/lucasvdev/opencode-jev-approvals) — inferred / routing-guardrails — ⭐0
