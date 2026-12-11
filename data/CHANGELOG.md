@@ -11824,3 +11824,12 @@
 - `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
 - `+` [JackChoiJournal/project_zomboid_jev](https://github.com/JackChoiJournal/project_zomboid_jev) — inferred / agent-tooling — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-12T03:08:46+08:00
+- 收录总数 **784**；本次更新新增 **6**
+- `+` [vinilana/jev-gateway](https://github.com/vinilana/jev-gateway) — inferred / agent-tooling — ⭐327
+- `+` [coo-quack/vigilant-heron](https://github.com/coo-quack/vigilant-heron) — unverified / other — ⭐3
+- `+` [kjaymiller/jev-box-demo](https://github.com/kjaymiller/jev-box-demo) — observed / routing-guardrails — ⭐0
+- `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
+- `+` [thisisjorge/jev-control-room](https://github.com/thisisjorge/jev-control-room) — inferred / community-sdk — ⭐0
+- `+` [NickBernardini/JEV_shrinkage](https://github.com/NickBernardini/JEV_shrinkage) — inferred / other — ⭐0
