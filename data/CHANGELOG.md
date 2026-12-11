@@ -11833,3 +11833,12 @@
 - `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
 - `+` [thisisjorge/jev-control-room](https://github.com/thisisjorge/jev-control-room) — inferred / community-sdk — ⭐0
 - `+` [NickBernardini/JEV_shrinkage](https://github.com/NickBernardini/JEV_shrinkage) — inferred / other — ⭐0
+
+## 2026-12-12T05:15:12+08:00
+- 收录总数 **787**；本次更新新增 **6**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [smkrv/jev-calibrate](https://github.com/smkrv/jev-calibrate) — inferred / community-sdk — ⭐34
+- `+` [erkamyaman/jev-enforce](https://github.com/erkamyaman/jev-enforce) — inferred / agent-tooling — ⭐22
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
+- `+` [biczomate/system-one-rad-racer-driver](https://github.com/biczomate/system-one-rad-racer-driver) — observed / apps-demos — ⭐0
