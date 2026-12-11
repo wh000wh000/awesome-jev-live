@@ -11842,3 +11842,11 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
 - `+` [biczomate/system-one-rad-racer-driver](https://github.com/biczomate/system-one-rad-racer-driver) — observed / apps-demos — ⭐0
+
+## 2026-12-12T07:20:59+08:00
+- 收录总数 **786**；本次更新新增 **5**
+- `+` [TypeSafeAI/jev-harness](https://github.com/TypeSafeAI/jev-harness) — official / official-sdk — ⭐44
+- `+` [ariel-frischer/jevkit](https://github.com/ariel-frischer/jevkit) — inferred / community-sdk — ⭐5
+- `+` [rdji20/jev-confidence-drives-abstention](https://github.com/rdji20/jev-confidence-drives-abstention) — inferred / other — ⭐0
+- `+` [0saifw11-blip/SelfJev](https://github.com/0saifw11-blip/SelfJev) — inferred / community-sdk — ⭐0
+- `+` [KanuToCL/noiseJev](https://github.com/KanuToCL/noiseJev) — inferred / other — ⭐0
