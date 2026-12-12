@@ -11892,3 +11892,12 @@
 - `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+
+## 2026-12-12T17:51:11+08:00
+- 收录总数 **779**；本次更新新增 **6**
+- `+` [QwenAudio/Qwen-Audio-Jev](https://github.com/QwenAudio/Qwen-Audio-Jev) — inferred / research-models — ⭐328
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐288
+- `+` [joch/jevman](https://github.com/joch/jevman) — inferred / apps-demos — ⭐8
+- `+` [kolawong/jev-chromium](https://github.com/kolawong/jev-chromium) — inferred / apps-demos — ⭐0
+- `+` [AliMoeinian/jev-research-week-2026](https://github.com/AliMoeinian/jev-research-week-2026) — inferred / research-models — ⭐0
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
