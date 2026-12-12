@@ -11953,3 +11953,10 @@
 - `+` [tboydar/jevai-typesafe-info-zh-tw](https://github.com/tboydar/jevai-typesafe-info-zh-tw) — observed / other — ⭐0
 - `+` [ys-qu/jev-ad](https://github.com/ys-qu/jev-ad) — inferred / other — ⭐0
 - `+` [scallion7/jev-inspired-spam-triage](https://github.com/scallion7/jev-inspired-spam-triage) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-13T04:22:17+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [tinyhumansai/tinycomputer](https://github.com/tinyhumansai/tinycomputer) — unverified / agent-tooling — ⭐14
+- `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
+- `+` [fiale-plus/jev-cli](https://github.com/fiale-plus/jev-cli) — inferred / community-sdk — ⭐1
+- `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
