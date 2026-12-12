@@ -11872,3 +11872,8 @@
 - 收录总数 **781**；本次更新新增 **2**
 - `+` [yamadashy/jev-labeler-action](https://github.com/yamadashy/jev-labeler-action) — inferred / other — ⭐3
 - `+` [frederico-kluser/som-webcore](https://github.com/frederico-kluser/som-webcore) — observed / apps-demos — ⭐0
+
+## 2026-12-12T13:40:02+08:00
+- 收录总数 **781**；本次更新新增 **2**
+- `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
+- `+` [demirfahrieren-png/jev-canli-sonuclar](https://github.com/demirfahrieren-png/jev-canli-sonuclar) — inferred / other — ⭐0
