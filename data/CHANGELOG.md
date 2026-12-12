@@ -11867,3 +11867,8 @@
 - `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
 - `+` [skillrepos/oss1](https://github.com/skillrepos/oss1) — observed / other — ⭐0
+
+## 2026-12-12T11:33:44+08:00
+- 收录总数 **781**；本次更新新增 **2**
+- `+` [yamadashy/jev-labeler-action](https://github.com/yamadashy/jev-labeler-action) — inferred / other — ⭐3
+- `+` [frederico-kluser/som-webcore](https://github.com/frederico-kluser/som-webcore) — observed / apps-demos — ⭐0
