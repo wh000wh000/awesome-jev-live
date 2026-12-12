@@ -11960,3 +11960,13 @@
 - `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
 - `+` [fiale-plus/jev-cli](https://github.com/fiale-plus/jev-cli) — inferred / community-sdk — ⭐1
 - `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
+
+## 2026-12-13T06:29:10+08:00
+- 收录总数 **787**；本次更新新增 **7**
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [tphakala/jev-mcp](https://github.com/tphakala/jev-mcp) — inferred / agent-tooling — ⭐1
+- `+` [Lodestar-Inference/lodestar-vs-jev-benchmark](https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark) — inferred / evaluation — ⭐0
+- `+` [EmreKaanSensoy/triz-jev-yenilik-algoritmasi](https://github.com/EmreKaanSensoy/triz-jev-yenilik-algoritmasi) — inferred / community-sdk — ⭐0
+- `+` [sport-viz/jev-guard](https://github.com/sport-viz/jev-guard) — inferred / agent-tooling — ⭐0
+- `+` [onlynextstep/jev-village](https://github.com/onlynextstep/jev-village) — inferred / agent-tooling — ⭐0
+- `+` [oscarhtb/experimento-jev-noticias-2022](https://github.com/oscarhtb/experimento-jev-noticias-2022) — inferred / other — ⭐0
