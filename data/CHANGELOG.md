@@ -11945,3 +11945,11 @@
 - `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
 - `+` [Wrenik/Jev-toolkit-Sources](https://github.com/Wrenik/Jev-toolkit-Sources) — inferred / routing-guardrails — ⭐0
 - `+` [Wrenik/Jev-toolkit-FactCheck](https://github.com/Wrenik/Jev-toolkit-FactCheck) — inferred / other — ⭐0
+
+## 2026-12-13T02:15:11+08:00
+- 收录总数 **788**；本次更新新增 **5**
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
+- `+` [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) — unverified / agent-tooling — ⭐6
+- `+` [tboydar/jevai-typesafe-info-zh-tw](https://github.com/tboydar/jevai-typesafe-info-zh-tw) — observed / other — ⭐0
+- `+` [ys-qu/jev-ad](https://github.com/ys-qu/jev-ad) — inferred / other — ⭐0
+- `+` [scallion7/jev-inspired-spam-triage](https://github.com/scallion7/jev-inspired-spam-triage) — inferred / routing-guardrails — ⭐0
