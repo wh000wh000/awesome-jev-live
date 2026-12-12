@@ -11919,3 +11919,7 @@
 - `+` [HikaruEgashira/jev-algorithms](https://github.com/HikaruEgashira/jev-algorithms) — inferred / evaluation — ⭐0
 - `+` [Axiumine/jev-claude-code](https://github.com/Axiumine/jev-claude-code) — inferred / community-sdk — ⭐0
 - `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-12T22:02:32+08:00
+- 收录总数 **781**；本次更新新增 **1**
+- `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / research-models — ⭐20
