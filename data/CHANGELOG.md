@@ -11923,3 +11923,25 @@
 ## 2026-12-12T22:02:32+08:00
 - 收录总数 **781**；本次更新新增 **1**
 - `+` [boyuh/Awesome-Jev](https://github.com/boyuh/Awesome-Jev) — inferred / research-models — ⭐20
+
+## 2026-12-13T00:08:11+08:00
+- 收录总数 **795**；本次更新新增 **19**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [itsoltech/basal-rs](https://github.com/itsoltech/basal-rs) — unverified / evaluation — ⭐10
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [Wrenik/jev-toolkit](https://github.com/Wrenik/jev-toolkit) — inferred / agent-tooling — ⭐1
+- `+` [Wrenik/Jev-toolkit-Compiler](https://github.com/Wrenik/Jev-toolkit-Compiler) — inferred / community-sdk — ⭐1
+- `+` [Wrenik/Jev-toolkit-usage](https://github.com/Wrenik/Jev-toolkit-usage) — inferred / agent-tooling — ⭐1
+- `+` [Wrenik/Jev-toolkit-Scanner](https://github.com/Wrenik/Jev-toolkit-Scanner) — inferred / agent-tooling — ⭐1
+- `+` [Wrenik/Jev-toolkit-Monitor](https://github.com/Wrenik/Jev-toolkit-Monitor) — inferred / agent-tooling — ⭐1
+- `+` [gowtham980/jev-router](https://github.com/gowtham980/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
+- `+` [Wrenik/Jev-toolkit-Sources](https://github.com/Wrenik/Jev-toolkit-Sources) — inferred / routing-guardrails — ⭐0
+- `+` [Wrenik/Jev-toolkit-FactCheck](https://github.com/Wrenik/Jev-toolkit-FactCheck) — inferred / other — ⭐0
