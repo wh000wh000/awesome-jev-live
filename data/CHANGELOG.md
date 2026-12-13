@@ -12009,3 +12009,9 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Raffy0-1/jev-decision-engine](https://github.com/Raffy0-1/jev-decision-engine) — inferred / community-sdk — ⭐0
+
+## 2026-12-13T19:03:05+08:00
+- 收录总数 **788**；本次更新新增 **3**
+- `+` [manjunathshiva/opendecider](https://github.com/manjunathshiva/opendecider) — inferred / evaluation — ⭐44
+- `+` [suenot/jev-trading-bots-research](https://github.com/suenot/jev-trading-bots-research) — inferred / research-models — ⭐0
+- `+` [Chonyoomin/Email-Checker](https://github.com/Chonyoomin/Email-Checker) — observed / other — ⭐0
