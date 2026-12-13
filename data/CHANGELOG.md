@@ -12028,3 +12028,11 @@
 - `+` [kitepon/jev-bookmarks](https://github.com/kitepon/jev-bookmarks) — inferred / community-sdk — ⭐1
 - `+` [iptton-ai/dsh-jev](https://github.com/iptton-ai/dsh-jev) — inferred / evaluation — ⭐0
 - `+` [xingzhen199186/dsh-jev-ultrafast](https://github.com/xingzhen199186/dsh-jev-ultrafast) — inferred / agent-tooling — ⭐0
+
+## 2026-12-14T01:21:44+08:00
+- 收录总数 **785**；本次更新新增 **5**
+- `+` [faizsahmed2gmaildotcom/jev-skill-decider](https://github.com/faizsahmed2gmaildotcom/jev-skill-decider) — inferred / agent-tooling — ⭐0
+- `+` [seherdogan/nobetci-triz-jev](https://github.com/seherdogan/nobetci-triz-jev) — inferred / community-sdk — ⭐0
+- `+` [Abdulrahman-Akkash/kampanya-kuponu-jev](https://github.com/Abdulrahman-Akkash/kampanya-kuponu-jev) — inferred / community-sdk — ⭐0
+- `+` [cosmosapien200/jev](https://github.com/cosmosapien200/jev) — inferred / agent-tooling — ⭐0
+- `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
