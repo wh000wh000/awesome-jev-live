@@ -12015,3 +12015,10 @@
 - `+` [manjunathshiva/opendecider](https://github.com/manjunathshiva/opendecider) — inferred / evaluation — ⭐44
 - `+` [suenot/jev-trading-bots-research](https://github.com/suenot/jev-trading-bots-research) — inferred / research-models — ⭐0
 - `+` [Chonyoomin/Email-Checker](https://github.com/Chonyoomin/Email-Checker) — observed / other — ⭐0
+
+## 2026-12-13T21:08:45+08:00
+- 收录总数 **785**；本次更新新增 **4**
+- `+` [alexei-led/claude-router](https://github.com/alexei-led/claude-router) — inferred / agent-tooling — ⭐55
+- `+` [elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions) — observed / community-sdk — ⭐8
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [allen716/MyJev](https://github.com/allen716/MyJev) — inferred / agent-tooling — ⭐0
