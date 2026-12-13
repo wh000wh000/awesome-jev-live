@@ -12042,3 +12042,32 @@
 - `+` [0xSufi/jev-ai](https://github.com/0xSufi/jev-ai) — inferred / research-models — ⭐0
 - `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
 - `+` [KANGSIK-SEO/jev](https://github.com/KANGSIK-SEO/jev) — inferred / other — ⭐0
+
+## 2026-12-14T05:34:07+08:00
+- 收录总数 **797**；本次更新新增 **37**
+- `+` [oallw/jephos](https://github.com/oallw/jephos) — unverified / other — ⭐3
+- `+` [gbesse/jev-codebook](https://github.com/gbesse/jev-codebook) — inferred / evaluation — ⭐1
+- `+` [digitalfrost84/openclaw-jev-openrouter](https://github.com/digitalfrost84/openclaw-jev-openrouter) — inferred / agent-tooling — ⭐0
+- `+` [gbesse/dagster-jev](https://github.com/gbesse/dagster-jev) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/formbricks-jev](https://github.com/gbesse/formbricks-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/flink-jev](https://github.com/gbesse/flink-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/kestra-jev](https://github.com/gbesse/kestra-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/argo-jev](https://github.com/gbesse/argo-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/qgis-jev-review](https://github.com/gbesse/qgis-jev-review) — inferred / other — ⭐0
+- `+` [gbesse/meilisearch-jev](https://github.com/gbesse/meilisearch-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/seatunnel-jev](https://github.com/gbesse/seatunnel-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/airbyte-jev](https://github.com/gbesse/airbyte-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/node-red-contrib-jev-decisions](https://github.com/gbesse/node-red-contrib-jev-decisions) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-unreal-statetree](https://github.com/gbesse/jev-unreal-statetree) — inferred / apps-demos — ⭐0
+- `+` [gbesse/redpanda-connect-jev](https://github.com/gbesse/redpanda-connect-jev) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/saleor-jev-catalog-review](https://github.com/gbesse/saleor-jev-catalog-review) — inferred / agent-tooling — ⭐0
+- `+` [gbesse/jev-banc-francais](https://github.com/gbesse/jev-banc-francais) — inferred / evaluation — ⭐0
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
+- `+` [gbesse/jev-utility](https://github.com/gbesse/jev-utility) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-catalog-truth](https://github.com/gbesse/jev-catalog-truth) — inferred / other — ⭐0
+- `+` [gbesse/harbor-jev-exceptions](https://github.com/gbesse/harbor-jev-exceptions) — inferred / other — ⭐0
+- `+` [gbesse/jev-trace](https://github.com/gbesse/jev-trace) — inferred / other — ⭐0
+- `+` [gbesse/jev-duelarena](https://github.com/gbesse/jev-duelarena) — inferred / evaluation — ⭐0
+- `+` [gbesse/jev-naf25-review](https://github.com/gbesse/jev-naf25-review) — inferred / other — ⭐0
+- `+` [gbesse/jev-air-episode-context](https://github.com/gbesse/jev-air-episode-context) — inferred / other — ⭐0
+- …另有 12 条新增
