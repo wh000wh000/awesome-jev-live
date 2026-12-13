@@ -11976,3 +11976,12 @@
 - `+` [suenot/jev-bots-bench](https://github.com/suenot/jev-bots-bench) — inferred / evaluation — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [cosmosapien200/jev-flight-deck](https://github.com/cosmosapien200/jev-flight-deck) — inferred / agent-tooling — ⭐0
+
+## 2026-12-13T10:40:38+08:00
+- 收录总数 **789**；本次更新新增 **6**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [hiroki-abe-58/sokudan](https://github.com/hiroki-abe-58/sokudan) — inferred / other — ⭐10
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [amuldowney/jev-explorer](https://github.com/amuldowney/jev-explorer) — inferred / agent-tooling — ⭐0
+- `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
+- `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
