@@ -12036,3 +12036,9 @@
 - `+` [Abdulrahman-Akkash/kampanya-kuponu-jev](https://github.com/Abdulrahman-Akkash/kampanya-kuponu-jev) — inferred / community-sdk — ⭐0
 - `+` [cosmosapien200/jev](https://github.com/cosmosapien200/jev) — inferred / agent-tooling — ⭐0
 - `+` [ahmadghoniem/jev-lf2](https://github.com/ahmadghoniem/jev-lf2) — inferred / other — ⭐0
+
+## 2026-12-14T03:27:59+08:00
+- 收录总数 **781**；本次更新新增 **3**
+- `+` [0xSufi/jev-ai](https://github.com/0xSufi/jev-ai) — inferred / research-models — ⭐0
+- `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
+- `+` [KANGSIK-SEO/jev](https://github.com/KANGSIK-SEO/jev) — inferred / other — ⭐0
