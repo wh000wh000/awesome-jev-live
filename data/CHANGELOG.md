@@ -11985,3 +11985,10 @@
 - `+` [amuldowney/jev-explorer](https://github.com/amuldowney/jev-explorer) — inferred / agent-tooling — ⭐0
 - `+` [pedrovgo/jev-flashcards-api](https://github.com/pedrovgo/jev-flashcards-api) — inferred / routing-guardrails — ⭐0
 - `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
+
+## 2026-12-13T12:45:50+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [aidreamy/aiface](https://github.com/aidreamy/aiface) — unverified / community-sdk — ⭐3
+- `+` [bitranox/btx-skill-jev-judge](https://github.com/bitranox/btx-skill-jev-judge) — inferred / community-sdk — ⭐1
+- `+` [bahree/myJEV](https://github.com/bahree/myJEV) — inferred / community-sdk — ⭐1
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
