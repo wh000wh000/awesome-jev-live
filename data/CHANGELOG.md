@@ -12022,3 +12022,9 @@
 - `+` [elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions) — observed / community-sdk — ⭐8
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
 - `+` [allen716/MyJev](https://github.com/allen716/MyJev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-13T23:15:06+08:00
+- 收录总数 **783**；本次更新新增 **3**
+- `+` [kitepon/jev-bookmarks](https://github.com/kitepon/jev-bookmarks) — inferred / community-sdk — ⭐1
+- `+` [iptton-ai/dsh-jev](https://github.com/iptton-ai/dsh-jev) — inferred / evaluation — ⭐0
+- `+` [xingzhen199186/dsh-jev-ultrafast](https://github.com/xingzhen199186/dsh-jev-ultrafast) — inferred / agent-tooling — ⭐0
