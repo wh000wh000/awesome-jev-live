@@ -12001,3 +12001,11 @@
 - `+` [GrainSack/jev-seminar-assets](https://github.com/GrainSack/jev-seminar-assets) — inferred / other — ⭐0
 - `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
 - `+` [schrolemons/JEV-Notes](https://github.com/schrolemons/JEV-Notes) — inferred / other — ⭐0
+
+## 2026-12-13T16:57:14+08:00
+- 收录总数 **789**；本次更新新增 **5**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [bydeng01/scientific-decision-eval](https://github.com/bydeng01/scientific-decision-eval) — observed / evaluation — ⭐4
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Raffy0-1/jev-decision-engine](https://github.com/Raffy0-1/jev-decision-engine) — inferred / community-sdk — ⭐0
