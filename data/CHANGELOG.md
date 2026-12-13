@@ -11992,3 +11992,12 @@
 - `+` [bitranox/btx-skill-jev-judge](https://github.com/bitranox/btx-skill-jev-judge) — inferred / community-sdk — ⭐1
 - `+` [bahree/myJEV](https://github.com/bahree/myJEV) — inferred / community-sdk — ⭐1
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+
+## 2026-12-13T14:51:16+08:00
+- 收录总数 **789**；本次更新新增 **6**
+- `+` [Chorylee7/JEV](https://github.com/Chorylee7/JEV) — inferred / routing-guardrails — ⭐3
+- `+` [diluteoxygen/JevCheckers](https://github.com/diluteoxygen/JevCheckers) — inferred / apps-demos — ⭐0
+- `+` [diluteoxygen/JevChess](https://github.com/diluteoxygen/JevChess) — inferred / apps-demos — ⭐0
+- `+` [GrainSack/jev-seminar-assets](https://github.com/GrainSack/jev-seminar-assets) — inferred / other — ⭐0
+- `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
+- `+` [schrolemons/JEV-Notes](https://github.com/schrolemons/JEV-Notes) — inferred / other — ⭐0
