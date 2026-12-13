@@ -12071,3 +12071,13 @@
 - `+` [gbesse/jev-naf25-review](https://github.com/gbesse/jev-naf25-review) — inferred / other — ⭐0
 - `+` [gbesse/jev-air-episode-context](https://github.com/gbesse/jev-air-episode-context) — inferred / other — ⭐0
 - …另有 12 条新增
+
+## 2026-12-14T07:41:00+08:00
+- 收录总数 **798**；本次更新新增 **7**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [andervrz/JEV-MINI-LAB](https://github.com/andervrz/JEV-MINI-LAB) — inferred / routing-guardrails — ⭐0
+- `+` [oscarhtb/experimento-jev-noticias-2022](https://github.com/oscarhtb/experimento-jev-noticias-2022) — inferred / other — ⭐0
+- `+` [codycollier/local-system-one-examples](https://github.com/codycollier/local-system-one-examples) — observed / apps-demos — ⭐0
