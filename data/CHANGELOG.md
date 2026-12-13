@@ -11970,3 +11970,9 @@
 - `+` [sport-viz/jev-guard](https://github.com/sport-viz/jev-guard) — inferred / agent-tooling — ⭐0
 - `+` [onlynextstep/jev-village](https://github.com/onlynextstep/jev-village) — inferred / agent-tooling — ⭐0
 - `+` [oscarhtb/experimento-jev-noticias-2022](https://github.com/oscarhtb/experimento-jev-noticias-2022) — inferred / other — ⭐0
+
+## 2026-12-13T08:34:50+08:00
+- 收录总数 **788**；本次更新新增 **3**
+- `+` [suenot/jev-bots-bench](https://github.com/suenot/jev-bots-bench) — inferred / evaluation — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [cosmosapien200/jev-flight-deck](https://github.com/cosmosapien200/jev-flight-deck) — inferred / agent-tooling — ⭐0
