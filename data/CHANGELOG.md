@@ -12152,3 +12152,9 @@
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [ooo07q/jev-plugins](https://github.com/ooo07q/jev-plugins) — inferred / agent-tooling — ⭐0
 - `+` [lymagics/jev-gate](https://github.com/lymagics/jev-gate) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-14T20:47:44+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [Yum-wu/dsh-jev-preset](https://github.com/Yum-wu/dsh-jev-preset) — inferred / other — ⭐2
+- `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
+- `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
