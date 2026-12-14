@@ -1,56 +1,56 @@
 {
- "generated_at": "2026-12-14T22:57:00+08:00",
- "total": 794,
- "new_this_tick": 7,
+ "generated_at": "2026-12-15T01:03:27+08:00",
+ "total": 804,
+ "new_this_tick": 17,
  "by_category": {
   "official-sdk": 7,
   "community-sdk": 144,
-  "agent-tooling": 238,
+  "agent-tooling": 240,
   "routing-guardrails": 51,
   "evaluation": 82,
-  "research-models": 56,
-  "apps-demos": 44,
-  "media-discussions": 74,
-  "other": 98
+  "research-models": 55,
+  "apps-demos": 45,
+  "media-discussions": 84,
+  "other": 96
  },
  "by_evidence": {
   "official": 18,
-  "observed": 207,
-  "inferred": 493,
-  "unverified": 76
+  "observed": 216,
+  "inferred": 495,
+  "unverified": 75
  },
  "by_tier": {
   "official": 7,
-  "community": 787
+  "community": 797
  },
  "by_language": {
-  "Python": 361,
-  "TypeScript": 125,
-  "JavaScript": 71,
+  "Python": 364,
+  "TypeScript": 127,
+  "JavaScript": 69,
   "Rust": 33,
   "HTML": 30,
   "Jupyter": 17,
-  "Go": 13,
+  "Go": 12,
   "Java": 6,
   "C#": 6,
+  "C++": 6,
   "Elixir": 5,
-  "C++": 5,
   "PHP": 4,
   "Swift": 4,
   "Ruby": 3,
   "Shell": 3,
-  "Kotlin": 3,
   "PowerShell": 2,
   "XS": 2,
   "CSS": 2,
   "TeX": 2,
   "Pascal": 1,
   "Haskell": 1,
+  "Kotlin": 1,
   "Astro": 1,
   "C": 1
  },
- "repos": 730,
- "models": 2,
- "discussions": 13,
- "total_stars": 193054
+ "repos": 731,
+ "models": 1,
+ "discussions": 23,
+ "total_stars": 193703
 }
