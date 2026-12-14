@@ -12188,3 +12188,8 @@
 - `+` [Rao-Aditya-127/jev-collusion-monitor](https://github.com/Rao-Aditya-127/jev-collusion-monitor) — inferred / agent-tooling — ⭐0
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
 - `+` [taituo/mindflayr](https://github.com/taituo/mindflayr) — observed / agent-tooling — ⭐0
+
+## 2026-12-15T03:09:46+08:00
+- 收录总数 **791**；本次更新新增 **2**
+- `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐168
+- `+` [fal3/grokbot-jev-skills](https://github.com/fal3/grokbot-jev-skills) — inferred / agent-tooling — ⭐1
