@@ -12115,3 +12115,21 @@
 - `+` [wjintian086-star/jev-local-skill](https://github.com/wjintian086-star/jev-local-skill) — inferred / agent-tooling — ⭐1
 - `+` [watchmeship/jev-hook-grader](https://github.com/watchmeship/jev-hook-grader) — inferred / agent-tooling — ⭐1
 - …另有 32 条新增
+
+## 2026-12-14T14:26:22+08:00
+- 收录总数 **802**；本次更新新增 **15**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [AIAnytime/snapcall](https://github.com/AIAnytime/snapcall) — inferred / community-sdk — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) — inferred / other — ⭐0
+- `+` [fan56/dsh-jev-core](https://github.com/fan56/dsh-jev-core) — inferred / community-sdk — ⭐0
+- `+` [taylor-giles/SystemOne-Assist](https://github.com/taylor-giles/SystemOne-Assist) — observed / community-sdk — ⭐0
+- `+` [EivoldSantos/VagasJevAssit](https://github.com/EivoldSantos/VagasJevAssit) — inferred / other — ⭐0
+- `+` [tasadapullo-svg/Soft-Hinge-JEV-Low-FCD-20261214](https://github.com/tasadapullo-svg/Soft-Hinge-JEV-Low-FCD-20261214) — inferred / evaluation — ⭐0
