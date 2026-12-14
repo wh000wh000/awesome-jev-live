@@ -12081,3 +12081,8 @@
 - `+` [andervrz/JEV-MINI-LAB](https://github.com/andervrz/JEV-MINI-LAB) — inferred / routing-guardrails — ⭐0
 - `+` [oscarhtb/experimento-jev-noticias-2022](https://github.com/oscarhtb/experimento-jev-noticias-2022) — inferred / other — ⭐0
 - `+` [codycollier/local-system-one-examples](https://github.com/codycollier/local-system-one-examples) — observed / apps-demos — ⭐0
+
+## 2026-12-14T10:01:46+08:00
+- 收录总数 **743**；本次更新新增 **2**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
