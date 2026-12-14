@@ -12133,3 +12133,22 @@
 - `+` [taylor-giles/SystemOne-Assist](https://github.com/taylor-giles/SystemOne-Assist) — observed / community-sdk — ⭐0
 - `+` [EivoldSantos/VagasJevAssit](https://github.com/EivoldSantos/VagasJevAssit) — inferred / other — ⭐0
 - `+` [tasadapullo-svg/Soft-Hinge-JEV-Low-FCD-20261214](https://github.com/tasadapullo-svg/Soft-Hinge-JEV-Low-FCD-20261214) — inferred / evaluation — ⭐0
+
+## 2026-12-14T18:33:25+08:00
+- 收录总数 **795**；本次更新新增 **16**
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐106
+- `+` [dominicrico/jev-router](https://github.com/dominicrico/jev-router) — inferred / agent-tooling — ⭐21
+- `+` [harshwasan/jev-sentinel](https://github.com/harshwasan/jev-sentinel) — inferred / agent-tooling — ⭐15
+- `+` [Dino-Kupinic/blackrose](https://github.com/Dino-Kupinic/blackrose) — inferred / routing-guardrails — ⭐6
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [ujjwal-theninehertz/JEV-POC](https://github.com/ujjwal-theninehertz/JEV-POC) — inferred / other — ⭐0
+- `+` [Yeinz0296/jev-review](https://github.com/Yeinz0296/jev-review) — inferred / media-discussions — ⭐0
+- `+` [junkaleb-hash/jev-omp](https://github.com/junkaleb-hash/jev-omp) — inferred / agent-tooling — ⭐0
+- `+` [WiredMind2/jev](https://github.com/WiredMind2/jev) — inferred / evaluation — ⭐0
+- `+` [GrainSack/jev-seminar-assets](https://github.com/GrainSack/jev-seminar-assets) — inferred / other — ⭐0
+- `+` [aleksandryessin/jev-scifact-eval](https://github.com/aleksandryessin/jev-scifact-eval) — inferred / evaluation — ⭐0
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+- `+` [AliMoeinian/jev-research-week-2026](https://github.com/AliMoeinian/jev-research-week-2026) — inferred / research-models — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [ooo07q/jev-plugins](https://github.com/ooo07q/jev-plugins) — inferred / agent-tooling — ⭐0
+- `+` [lymagics/jev-gate](https://github.com/lymagics/jev-gate) — inferred / routing-guardrails — ⭐0
