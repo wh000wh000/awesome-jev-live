@@ -12086,3 +12086,32 @@
 - 收录总数 **743**；本次更新新增 **2**
 - `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
 - `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+
+## 2026-12-14T12:18:40+08:00
+- 收录总数 **794**；本次更新新增 **57**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐296
+- `+` [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction) — inferred / agent-tooling — ⭐236
+- `+` [DevLoops-ai/unified-brain](https://github.com/DevLoops-ai/unified-brain) — inferred / community-sdk — ⭐39
+- `+` [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) — unverified / agent-tooling — ⭐38
+- `+` [tinyhumansai/tinycomputer](https://github.com/tinyhumansai/tinycomputer) — unverified / agent-tooling — ⭐14
+- `+` [chris-wozniczek/jev-voice-control](https://github.com/chris-wozniczek/jev-voice-control) — observed / apps-demos — ⭐7
+- `+` [gilljon/typesafe-ai-rs](https://github.com/gilljon/typesafe-ai-rs) — unverified / community-sdk — ⭐7
+- `+` [sanamhub/typesafe-dotnet](https://github.com/sanamhub/typesafe-dotnet) — inferred / community-sdk — ⭐6
+- `+` [artalis-io/jev-bush](https://github.com/artalis-io/jev-bush) — inferred / other — ⭐6
+- `+` [IKEASven69/dsh-opencli](https://github.com/IKEASven69/dsh-opencli) — unverified / community-sdk — ⭐6
+- `+` [StellarieX/Heliotrope](https://github.com/StellarieX/Heliotrope) — unverified / other — ⭐5
+- `+` [skydiving94/klint](https://github.com/skydiving94/klint) — inferred / research-models — ⭐5
+- `+` [jtnkminimal/awesome-jev](https://github.com/jtnkminimal/awesome-jev) — observed / media-discussions — ⭐4
+- `+` [freepik-company/jev-mcp](https://github.com/freepik-company/jev-mcp) — inferred / community-sdk — ⭐4
+- `+` [coo-quack/vigilant-heron](https://github.com/coo-quack/vigilant-heron) — unverified / other — ⭐3
+- `+` [MojoAI-King/jev-paper-trader](https://github.com/MojoAI-King/jev-paper-trader) — inferred / agent-tooling — ⭐3
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [andrewncheng/jevidence](https://github.com/andrewncheng/jevidence) — observed / other — ⭐2
+- `+` [skylence-org/claudecode-jev-marketplace](https://github.com/skylence-org/claudecode-jev-marketplace) — inferred / agent-tooling — ⭐1
+- `+` [dengzhe-hou/CogJev](https://github.com/dengzhe-hou/CogJev) — inferred / evaluation — ⭐1
+- `+` [173787247/dsh-wsl-jev](https://github.com/173787247/dsh-wsl-jev) — inferred / agent-tooling — ⭐1
+- `+` [fiale-plus/jev-cli](https://github.com/fiale-plus/jev-cli) — inferred / community-sdk — ⭐1
+- `+` [CodingAbdullah/jev-agent-chess](https://github.com/CodingAbdullah/jev-agent-chess) — observed / agent-tooling — ⭐1
+- `+` [wjintian086-star/jev-local-skill](https://github.com/wjintian086-star/jev-local-skill) — inferred / agent-tooling — ⭐1
+- `+` [watchmeship/jev-hook-grader](https://github.com/watchmeship/jev-hook-grader) — inferred / agent-tooling — ⭐1
+- …另有 32 条新增
