@@ -12193,3 +12193,7 @@
 - 收录总数 **791**；本次更新新增 **2**
 - `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐168
 - `+` [fal3/grokbot-jev-skills](https://github.com/fal3/grokbot-jev-skills) — inferred / agent-tooling — ⭐1
+
+## 2026-12-15T05:17:28+08:00
+- 收录总数 **786**；本次更新新增 **1**
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
