@@ -12197,3 +12197,12 @@
 ## 2026-12-15T05:17:28+08:00
 - 收录总数 **786**；本次更新新增 **1**
 - `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+
+## 2026-12-15T07:25:14+08:00
+- 收录总数 **784**；本次更新新增 **6**
+- `+` [managedcode/LlmTestServer](https://github.com/managedcode/LlmTestServer) — inferred / community-sdk — ⭐13
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
+- `+` [acastro2/opencode-jev-badge](https://github.com/acastro2/opencode-jev-badge) — inferred / other — ⭐0
+- `+` [DAXZEIT/Pi-JEV-VCC-memory-relevance](https://github.com/DAXZEIT/Pi-JEV-VCC-memory-relevance) — inferred / agent-tooling — ⭐0
+- `+` [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) — observed / other — ⭐0
