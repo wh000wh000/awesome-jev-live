@@ -12158,3 +12158,13 @@
 - `+` [Yum-wu/dsh-jev-preset](https://github.com/Yum-wu/dsh-jev-preset) — inferred / other — ⭐2
 - `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
 - `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐0
+
+## 2026-12-14T22:57:00+08:00
+- 收录总数 **794**；本次更新新增 **7**
+- `+` [rhighs/jev-code](https://github.com/rhighs/jev-code) — inferred / community-sdk — ⭐21
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [syntaxerror64/hermes-jev-panel](https://github.com/syntaxerror64/hermes-jev-panel) — inferred / agent-tooling — ⭐0
+- `+` [NguyenVietNguyen2612/Benchmark_Jev](https://github.com/NguyenVietNguyen2612/Benchmark_Jev) — inferred / evaluation — ⭐0
+- `+` [notix3333/jev](https://github.com/notix3333/jev) — inferred / other — ⭐0
+- `+` [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) — observed / evaluation — ⭐0
+- `+` [ant-intl/Shield-Jev-1.0-9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) — observed / research-models — ⭐0
