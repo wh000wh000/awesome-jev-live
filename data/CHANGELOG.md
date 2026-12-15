@@ -12344,3 +12344,13 @@
 - `+` [vrtnis/jev-screen](https://github.com/vrtnis/jev-screen) — inferred / apps-demos — ⭐0
 - `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
 - `+` [ritza-co/jev-refund-policy](https://github.com/ritza-co/jev-refund-policy) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-16T06:33:42+08:00
+- 收录总数 **811**；本次更新新增 **7**
+- `+` [harshwasan/jev-sentinel](https://github.com/harshwasan/jev-sentinel) — inferred / agent-tooling — ⭐15
+- `+` [alexzomai/slop-block](https://github.com/alexzomai/slop-block) — inferred / routing-guardrails — ⭐3
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [JamesRamone/system-one-topography](https://github.com/JamesRamone/system-one-topography) — observed / community-sdk — ⭐0
+- `+` [hkumar1549/jev-logo-challenge](https://github.com/hkumar1549/jev-logo-challenge) — inferred / research-models — ⭐0
+- `+` [superlowburn/hermes-jev-cron-gate](https://github.com/superlowburn/hermes-jev-cron-gate) — inferred / agent-tooling — ⭐0
+- `+` [avnish-deobhakta/jev-clinical-calibration](https://github.com/avnish-deobhakta/jev-clinical-calibration) — observed / agent-tooling — ⭐0
