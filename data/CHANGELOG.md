@@ -12225,3 +12225,32 @@
 - `+` [jonathanmelian/jev-draw](https://github.com/jonathanmelian/jev-draw) — inferred / other — ⭐0
 - `+` [DuskLin/cpr-jev-router](https://github.com/DuskLin/cpr-jev-router) — inferred / agent-tooling — ⭐0
 - `+` [alpha-sixer/jev-madness](https://github.com/alpha-sixer/jev-madness) — inferred / apps-demos — ⭐0
+
+## 2026-12-15T14:09:00+08:00
+- 收录总数 **792**；本次更新新增 **105**
+- `+` [NanmiCoder/jev-arena](https://github.com/NanmiCoder/jev-arena) — inferred / apps-demos — ⭐127
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [buberlo/jev-trader](https://github.com/buberlo/jev-trader) — inferred / evaluation — ⭐52
+- `+` [intikhab49/open-jev-typed-decision-engine](https://github.com/intikhab49/open-jev-typed-decision-engine) — inferred / agent-tooling — ⭐52
+- `+` [zhangcy122/OpenJev](https://github.com/zhangcy122/OpenJev) — inferred / routing-guardrails — ⭐46
+- `+` [emrickgarrett/OneVOneJev](https://github.com/emrickgarrett/OneVOneJev) — observed / apps-demos — ⭐42
+- `+` [mithalouni/system-one-open](https://github.com/mithalouni/system-one-open) — unverified / evaluation — ⭐41
+- `+` [bytelabs-oss/clash-jev](https://github.com/bytelabs-oss/clash-jev) — inferred / routing-guardrails — ⭐41
+- `+` [AkashPriyadarshii/jev-superpowers](https://github.com/AkashPriyadarshii/jev-superpowers) — observed / community-sdk — ⭐41
+- `+` [I-You-Dream/jev-from-scratch](https://github.com/I-You-Dream/jev-from-scratch) — inferred / other — ⭐38
+- `+` [2951461586/Jev-Register-Tool](https://github.com/2951461586/Jev-Register-Tool) — inferred / other — ⭐37
+- `+` [hawkymisc/typed-decision-bert](https://github.com/hawkymisc/typed-decision-bert) — unverified / other — ⭐35
+- `+` [yijunyu/jev-rs](https://github.com/yijunyu/jev-rs) — inferred / other — ⭐27
+- `+` [aliaihub/awesome-jev-usecases](https://github.com/aliaihub/awesome-jev-usecases) — observed / media-discussions — ⭐26
+- `+` [abhishek085/open-spark-jev](https://github.com/abhishek085/open-spark-jev) — inferred / agent-tooling — ⭐26
+- `+` [parth-kp/jev-mail-classifier](https://github.com/parth-kp/jev-mail-classifier) — observed / other — ⭐25
+- `+` [gaborishka/jev-canvas](https://github.com/gaborishka/jev-canvas) — inferred / routing-guardrails — ⭐25
+- `+` [sorrycc/typesafe-snake](https://github.com/sorrycc/typesafe-snake) — unverified / apps-demos — ⭐24
+- `+` [arjun988/Kev](https://github.com/arjun988/Kev) — inferred / community-sdk — ⭐23
+- `+` [hev/reranker](https://github.com/hev/reranker) — observed / evaluation — ⭐21
+- `+` [zhulinchng/jevper](https://github.com/zhulinchng/jevper) — unverified / community-sdk — ⭐20
+- `+` [Ray-Hughes/jevalyn](https://github.com/Ray-Hughes/jevalyn) — inferred / community-sdk — ⭐20
+- `+` [anandi1989/awesome-jev-usecases](https://github.com/anandi1989/awesome-jev-usecases) — inferred / agent-tooling — ⭐19
+- `+` [nvkudva/ollajev](https://github.com/nvkudva/ollajev) — inferred / other — ⭐18
+- `+` [vynnlee/jev-mail](https://github.com/vynnlee/jev-mail) — inferred / routing-guardrails — ⭐18
+- …另有 80 条新增
