@@ -12217,3 +12217,11 @@
 - `+` [jevplay-games/jev-arcade-hub](https://github.com/jevplay-games/jev-arcade-hub) — inferred / apps-demos — ⭐0
 - `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
 - `+` [jevplay-games/jev-factorio-mission-control](https://github.com/jevplay-games/jev-factorio-mission-control) — inferred / apps-demos — ⭐0
+
+## 2026-12-15T11:52:37+08:00
+- 收录总数 **692**；本次更新新增 **5**
+- `+` [DarkisuSu/Jev-Claude-Router](https://github.com/DarkisuSu/Jev-Claude-Router) — inferred / agent-tooling — ⭐1
+- `+` [AMX07/jev-logo-finder](https://github.com/AMX07/jev-logo-finder) — inferred / other — ⭐0
+- `+` [jonathanmelian/jev-draw](https://github.com/jonathanmelian/jev-draw) — inferred / other — ⭐0
+- `+` [DuskLin/cpr-jev-router](https://github.com/DuskLin/cpr-jev-router) — inferred / agent-tooling — ⭐0
+- `+` [alpha-sixer/jev-madness](https://github.com/alpha-sixer/jev-madness) — inferred / apps-demos — ⭐0
