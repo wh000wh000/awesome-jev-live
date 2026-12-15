@@ -12275,3 +12275,14 @@
 - `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
 - `+` [wangbaohangwang/jev-llm-teacher-distill](https://github.com/wangbaohangwang/jev-llm-teacher-distill) — inferred / research-models — ⭐0
 - `+` [tlheoldrthachi/clef-spam-detection](https://github.com/tlheoldrthachi/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-15T18:38:25+08:00
+- 收录总数 **749**；本次更新新增 **8**
+- `+` [Jev-Engineering/jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) — inferred / agent-tooling — ⭐1
+- `+` [prasanthj/parallax](https://github.com/prasanthj/parallax) — observed / other — ⭐0
+- `+` [Shay636/jev-em-logo-finder](https://github.com/Shay636/jev-em-logo-finder) — inferred / other — ⭐0
+- `+` [lexmount/webextract-jev](https://github.com/lexmount/webextract-jev) — inferred / evaluation — ⭐0
+- `+` [ssk090/pi-jev-agent-router](https://github.com/ssk090/pi-jev-agent-router) — inferred / agent-tooling — ⭐0
+- `+` [johnyoonh/jev-ground](https://github.com/johnyoonh/jev-ground) — inferred / agent-tooling — ⭐0
+- `+` [cran/typesafer](https://github.com/cran/typesafer) — observed / community-sdk — ⭐0
+- `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
