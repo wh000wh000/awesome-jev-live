@@ -12315,3 +12315,17 @@
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
 - `+` [bismawy/pi-jev-eye](https://github.com/bismawy/pi-jev-eye) — inferred / agent-tooling — ⭐1
 - …另有 44 条新增
+
+## 2026-12-16T00:10:47+08:00
+- 收录总数 **813**；本次更新新增 **11**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐294
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [idiap/optio-audio-jev](https://github.com/idiap/optio-audio-jev) — inferred / evaluation — ⭐6
+- `+` [az9713/jev-model-router](https://github.com/az9713/jev-model-router) — inferred / routing-guardrails — ⭐2
+- `+` [quonfig/jev-with-style](https://github.com/quonfig/jev-with-style) — inferred / other — ⭐0
+- `+` [az9713/jev-projects](https://github.com/az9713/jev-projects) — inferred / agent-tooling — ⭐0
+- `+` [az9713/jev-email-triage](https://github.com/az9713/jev-email-triage) — inferred / routing-guardrails — ⭐0
+- `+` [0saifw11-blip/SelfJev](https://github.com/0saifw11-blip/SelfJev) — inferred / community-sdk — ⭐0
+- `+` [az9713/decisions_api_vs_jev](https://github.com/az9713/decisions_api_vs_jev) — inferred / apps-demos — ⭐0
+- `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
+- `+` [SammySN-car/jev-deliberation-judge](https://github.com/SammySN-car/jev-deliberation-judge) — inferred / agent-tooling — ⭐0
