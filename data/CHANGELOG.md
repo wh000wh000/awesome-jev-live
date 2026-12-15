@@ -12329,3 +12329,10 @@
 - `+` [az9713/decisions_api_vs_jev](https://github.com/az9713/decisions_api_vs_jev) — inferred / apps-demos — ⭐0
 - `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
 - `+` [SammySN-car/jev-deliberation-judge](https://github.com/SammySN-car/jev-deliberation-judge) — inferred / agent-tooling — ⭐0
+
+## 2026-12-16T02:20:18+08:00
+- 收录总数 **810**；本次更新新增 **4**
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [znq19/KiraAI_jev_game_plugin](https://github.com/znq19/KiraAI_jev_game_plugin) — inferred / agent-tooling — ⭐1
+- `+` [heimy2000/energy-jev](https://github.com/heimy2000/energy-jev) — inferred / routing-guardrails — ⭐0
+- `+` [EltoumKU/jev-style-qwen3-1.7b](https://huggingface.co/EltoumKU/jev-style-qwen3-1.7b) — observed / research-models — ⭐0
