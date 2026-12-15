@@ -12336,3 +12336,11 @@
 - `+` [znq19/KiraAI_jev_game_plugin](https://github.com/znq19/KiraAI_jev_game_plugin) — inferred / agent-tooling — ⭐1
 - `+` [heimy2000/energy-jev](https://github.com/heimy2000/energy-jev) — inferred / routing-guardrails — ⭐0
 - `+` [EltoumKU/jev-style-qwen3-1.7b](https://huggingface.co/EltoumKU/jev-style-qwen3-1.7b) — observed / research-models — ⭐0
+
+## 2026-12-16T04:27:00+08:00
+- 收录总数 **810**；本次更新新增 **5**
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [robertn702/reasoning-router](https://github.com/robertn702/reasoning-router) — inferred / community-sdk — ⭐5
+- `+` [vrtnis/jev-screen](https://github.com/vrtnis/jev-screen) — inferred / apps-demos — ⭐0
+- `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
+- `+` [ritza-co/jev-refund-policy](https://github.com/ritza-co/jev-refund-policy) — inferred / routing-guardrails — ⭐0
