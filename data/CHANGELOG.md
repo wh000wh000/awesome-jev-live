@@ -12206,3 +12206,14 @@
 - `+` [acastro2/opencode-jev-badge](https://github.com/acastro2/opencode-jev-badge) — inferred / other — ⭐0
 - `+` [DAXZEIT/Pi-JEV-VCC-memory-relevance](https://github.com/DAXZEIT/Pi-JEV-VCC-memory-relevance) — inferred / agent-tooling — ⭐0
 - `+` [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) — observed / other — ⭐0
+
+## 2026-12-15T09:32:34+08:00
+- 收录总数 **788**；本次更新新增 **8**
+- `+` [tak-bro/local-jev-bench](https://github.com/tak-bro/local-jev-bench) — inferred / evaluation — ⭐4
+- `+` [Jev-Enomics: Accuracy, Confidence, Cost](https://news.ycombinator.com/item?id=50898523) — observed / media-discussions — ⭐2
+- `+` [jonathanmelian/jev-disappearing-logo](https://github.com/jonathanmelian/jev-disappearing-logo) — inferred / other — ⭐0
+- `+` [HassamGani/jev-logo-hunt](https://github.com/HassamGani/jev-logo-hunt) — inferred / apps-demos — ⭐0
+- `+` [awesamarth/jev-logo-hunt](https://github.com/awesamarth/jev-logo-hunt) — inferred / other — ⭐0
+- `+` [jevplay-games/jev-arcade-hub](https://github.com/jevplay-games/jev-arcade-hub) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-factorio-mission-control](https://github.com/jevplay-games/jev-factorio-mission-control) — inferred / apps-demos — ⭐0
