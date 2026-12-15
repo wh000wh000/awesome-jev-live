@@ -12286,3 +12286,32 @@
 - `+` [johnyoonh/jev-ground](https://github.com/johnyoonh/jev-ground) — inferred / agent-tooling — ⭐0
 - `+` [cran/typesafer](https://github.com/cran/typesafer) — observed / community-sdk — ⭐0
 - `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
+
+## 2026-12-15T21:59:13+08:00
+- 收录总数 **808**；本次更新新增 **69**
+- `+` [HITsz-TMG/JevEmbed](https://github.com/HITsz-TMG/JevEmbed) — inferred / other — ⭐83
+- `+` [teo-nex/jev-codex-harness](https://github.com/teo-nex/jev-codex-harness) — inferred / agent-tooling — ⭐29
+- `+` [WXK-AI/jev-opus](https://github.com/WXK-AI/jev-opus) — inferred / community-sdk — ⭐22
+- `+` [dominicrico/jev-router](https://github.com/dominicrico/jev-router) — inferred / agent-tooling — ⭐21
+- `+` [hyspacex/jev-router](https://github.com/hyspacex/jev-router) — inferred / routing-guardrails — ⭐13
+- `+` [AIAnytime/Jev-Router](https://github.com/AIAnytime/Jev-Router) — inferred / community-sdk — ⭐8
+- `+` [PerryLink/llm-jev-laya-bench](https://github.com/PerryLink/llm-jev-laya-bench) — inferred / evaluation — ⭐5
+- `+` [TheCoder30ec4/model_router_python](https://github.com/TheCoder30ec4/model_router_python) — unverified / routing-guardrails — ⭐5
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐4
+- `+` [Rvn0xsy/kev-gate](https://github.com/Rvn0xsy/kev-gate) — unverified / agent-tooling — ⭐4
+- `+` [docwilde/doxa](https://github.com/docwilde/doxa) — inferred / community-sdk — ⭐4
+- `+` [zerone-agents/jev-model-router](https://github.com/zerone-agents/jev-model-router) — inferred / community-sdk — ⭐4
+- `+` [MongLong0214/jev-gate](https://github.com/MongLong0214/jev-gate) — inferred / agent-tooling — ⭐4
+- `+` [xartifact/x-herald](https://github.com/xartifact/x-herald) — unverified / routing-guardrails — ⭐4
+- `+` [Ridlo543/systemone-judge](https://github.com/Ridlo543/systemone-judge) — unverified / community-sdk — ⭐3
+- `+` [dfranco-projects/jev-guardbench](https://github.com/dfranco-projects/jev-guardbench) — observed / agent-tooling — ⭐3
+- `+` [deepansh-saxena/jev-guardrails](https://github.com/deepansh-saxena/jev-guardrails) — inferred / agent-tooling — ⭐3
+- `+` [oluies/jev-vs-spacy](https://github.com/oluies/jev-vs-spacy) — inferred / routing-guardrails — ⭐3
+- `+` [tinypi-extension/tinysubagent](https://github.com/tinypi-extension/tinysubagent) — inferred / agent-tooling — ⭐3
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [rahilmavani/piedpiper-jev-buildathon](https://github.com/rahilmavani/piedpiper-jev-buildathon) — inferred / agent-tooling — ⭐2
+- `+` [jms-dcksn/jev-pii-guardrail](https://github.com/jms-dcksn/jev-pii-guardrail) — inferred / agent-tooling — ⭐2
+- `+` [Jev-Engineering/jev-integration-evaluator](https://github.com/Jev-Engineering/jev-integration-evaluator) — inferred / community-sdk — ⭐1
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [bismawy/pi-jev-eye](https://github.com/bismawy/pi-jev-eye) — inferred / agent-tooling — ⭐1
+- …另有 44 条新增
