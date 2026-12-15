@@ -12254,3 +12254,24 @@
 - `+` [nvkudva/ollajev](https://github.com/nvkudva/ollajev) — inferred / other — ⭐18
 - `+` [vynnlee/jev-mail](https://github.com/vynnlee/jev-mail) — inferred / routing-guardrails — ⭐18
 - …另有 80 条新增
+
+## 2026-12-15T16:22:34+08:00
+- 收录总数 **807**；本次更新新增 **18**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [ondata/vd-jev](https://github.com/ondata/vd-jev) — inferred / community-sdk — ⭐2
+- `+` [GodModeAI2025/JevCoreML](https://github.com/GodModeAI2025/JevCoreML) — inferred / other — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [jmurray10/jev_naics](https://github.com/jmurray10/jev_naics) — inferred / community-sdk — ⭐0
+- `+` [pusucip25/jev-search](https://github.com/pusucip25/jev-search) — inferred / apps-demos — ⭐0
+- `+` [Charan-2004/jev-logo-lineup](https://github.com/Charan-2004/jev-logo-lineup) — inferred / other — ⭐0
+- `+` [api-evangelist/jev-model](https://github.com/api-evangelist/jev-model) — inferred / other — ⭐0
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
+- `+` [wangbaohangwang/jev-llm-teacher-distill](https://github.com/wangbaohangwang/jev-llm-teacher-distill) — inferred / research-models — ⭐0
+- `+` [tlheoldrthachi/clef-spam-detection](https://github.com/tlheoldrthachi/clef-spam-detection) — observed / other — ⭐0
