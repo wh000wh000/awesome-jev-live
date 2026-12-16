@@ -12367,3 +12367,8 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [awesome-agents-hq/awesome-system-one-models](https://github.com/awesome-agents-hq/awesome-system-one-models) — observed / media-discussions — ⭐0
+
+## 2026-12-16T10:46:20+08:00
+- 收录总数 **800**；本次更新新增 **2**
+- `+` [jkudish/jev-agent-tools](https://github.com/jkudish/jev-agent-tools) — inferred / agent-tooling — ⭐6
+- `+` [Argo-RUA/RUA-JEV](https://github.com/Argo-RUA/RUA-JEV) — inferred / apps-demos — ⭐0
