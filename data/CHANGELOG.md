@@ -12407,3 +12407,21 @@
 - `+` [KanishkaGD/decision-rerank](https://github.com/KanishkaGD/decision-rerank) — unverified / evaluation — ⭐5
 - `+` [maxtarno/jev-build-to-find](https://github.com/maxtarno/jev-build-to-find) — inferred / other — ⭐0
 - `+` [taoszhang/JevAgent](https://github.com/taoszhang/JevAgent) — inferred / agent-tooling — ⭐0
+
+## 2026-12-16T21:26:25+08:00
+- 收录总数 **807**；本次更新新增 **15**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [agentscope-ai/HarnessJevBench](https://github.com/agentscope-ai/HarnessJevBench) — inferred / agent-tooling — ⭐8
+- `+` [7starsseeker/dsh-fact-check](https://github.com/7starsseeker/dsh-fact-check) — inferred / agent-tooling — ⭐6
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐6
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [7starsseeker/dsh-jev-guard](https://github.com/7starsseeker/dsh-jev-guard) — inferred / agent-tooling — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [cklxx/jev-ops-bench](https://github.com/cklxx/jev-ops-bench) — inferred / routing-guardrails — ⭐0
