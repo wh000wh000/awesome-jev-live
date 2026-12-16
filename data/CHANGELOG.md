@@ -12399,3 +12399,11 @@
 - `+` [shubhamjoshipromail-svg/jev-market-radar](https://github.com/shubhamjoshipromail-svg/jev-market-radar) — inferred / apps-demos — ⭐0
 - `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
 - `+` [monkey1sai/codex-jev-integration](https://github.com/monkey1sai/codex-jev-integration) — inferred / community-sdk — ⭐0
+
+## 2026-12-16T19:19:35+08:00
+- 收录总数 **797**；本次更新新增 **5**
+- `+` [kikoncuo/jevfire](https://github.com/kikoncuo/jevfire) — inferred / agent-tooling — ⭐77
+- `+` [DeepAleph/jevreel](https://github.com/DeepAleph/jevreel) — inferred / agent-tooling — ⭐56
+- `+` [KanishkaGD/decision-rerank](https://github.com/KanishkaGD/decision-rerank) — unverified / evaluation — ⭐5
+- `+` [maxtarno/jev-build-to-find](https://github.com/maxtarno/jev-build-to-find) — inferred / other — ⭐0
+- `+` [taoszhang/JevAgent](https://github.com/taoszhang/JevAgent) — inferred / agent-tooling — ⭐0
