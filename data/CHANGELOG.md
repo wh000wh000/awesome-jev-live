@@ -12372,3 +12372,17 @@
 - 收录总数 **800**；本次更新新增 **2**
 - `+` [jkudish/jev-agent-tools](https://github.com/jkudish/jev-agent-tools) — inferred / agent-tooling — ⭐6
 - `+` [Argo-RUA/RUA-JEV](https://github.com/Argo-RUA/RUA-JEV) — inferred / apps-demos — ⭐0
+
+## 2026-12-16T12:54:01+08:00
+- 收录总数 **801**；本次更新新增 **11**
+- `+` [xz-dev/pi-jev-todo-audit](https://github.com/xz-dev/pi-jev-todo-audit) — inferred / agent-tooling — ⭐3
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [TomRichner/can-jev-bayes](https://github.com/TomRichner/can-jev-bayes) — inferred / other — ⭐2
+- `+` [inematds/jev-open](https://github.com/inematds/jev-open) — inferred / other — ⭐1
+- `+` [maxtarno/jev-logo-count](https://github.com/maxtarno/jev-logo-count) — inferred / other — ⭐0
+- `+` [jipika/dsh-jev-grep](https://github.com/jipika/dsh-jev-grep) — inferred / agent-tooling — ⭐0
+- `+` [gm2211/jev-polls](https://github.com/gm2211/jev-polls) — inferred / apps-demos — ⭐0
+- `+` [inematds/decisions-jev](https://github.com/inematds/decisions-jev) — inferred / other — ⭐0
+- `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
+- `+` [inematds/jev-gw](https://github.com/inematds/jev-gw) — inferred / community-sdk — ⭐0
