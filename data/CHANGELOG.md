@@ -12386,3 +12386,9 @@
 - `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
 - `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
 - `+` [inematds/jev-gw](https://github.com/inematds/jev-gw) — inferred / community-sdk — ⭐0
+
+## 2026-12-16T15:03:54+08:00
+- 收录总数 **799**；本次更新新增 **3**
+- `+` [Awesome-llms-labs/awesome-jev](https://github.com/Awesome-llms-labs/awesome-jev) — observed / agent-tooling — ⭐1
+- `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+- `+` [arterialist/jev-robot](https://github.com/arterialist/jev-robot) — inferred / routing-guardrails — ⭐0
