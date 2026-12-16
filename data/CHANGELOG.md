@@ -12437,3 +12437,17 @@
 - `+` [KulkarniSristi/jev-ad-budget-decision-engine](https://github.com/KulkarniSristi/jev-ad-budget-decision-engine) — inferred / community-sdk — ⭐0
 - `+` [aleksandryessin/jev-scifact-eval](https://github.com/aleksandryessin/jev-scifact-eval) — inferred / evaluation — ⭐0
 - `+` [unclejobs-ai/jev-tripwire](https://github.com/unclejobs-ai/jev-tripwire) — inferred / agent-tooling — ⭐0
+
+## 2026-12-17T01:43:44+08:00
+- 收录总数 **794**；本次更新新增 **11**
+- `+` [alexei-led/pi-model-router](https://github.com/alexei-led/pi-model-router) — inferred / agent-tooling — ⭐11
+- `+` [coderexpert123/jev-browser-wingman](https://github.com/coderexpert123/jev-browser-wingman) — inferred / agent-tooling — ⭐7
+- `+` [jevplay-games/jev-factorio-agent](https://github.com/jevplay-games/jev-factorio-agent) — inferred / agent-tooling — ⭐4
+- `+` [unownone/jevsume](https://github.com/unownone/jevsume) — unverified / other — ⭐4
+- `+` [Zuhair-01/laya-windows](https://github.com/Zuhair-01/laya-windows) — inferred / other — ⭐3
+- `+` [Jev-Engineering/jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) — inferred / agent-tooling — ⭐1
+- `+` [chyiiiiiiiiiiii/jev-wingman](https://github.com/chyiiiiiiiiiiii/jev-wingman) — inferred / apps-demos — ⭐0
+- `+` [panchicore/jev-dj-router](https://github.com/panchicore/jev-dj-router) — inferred / routing-guardrails — ⭐0
+- `+` [sh4i-yurei/jev-decision-layer](https://github.com/sh4i-yurei/jev-decision-layer) — inferred / community-sdk — ⭐0
+- `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
+- `+` [jevplay-games/jev-factorio-mission-control](https://github.com/jevplay-games/jev-factorio-mission-control) — inferred / apps-demos — ⭐0
