@@ -12451,3 +12451,12 @@
 - `+` [sh4i-yurei/jev-decision-layer](https://github.com/sh4i-yurei/jev-decision-layer) — inferred / community-sdk — ⭐0
 - `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
 - `+` [jevplay-games/jev-factorio-mission-control](https://github.com/jevplay-games/jev-factorio-mission-control) — inferred / apps-demos — ⭐0
+
+## 2026-12-17T03:51:45+08:00
+- 收录总数 **795**；本次更新新增 **6**
+- `+` [hybridgroup/jeyzma](https://github.com/hybridgroup/jeyzma) — observed / apps-demos — ⭐17
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [light-cheng/Light-Decision-MCP](https://github.com/light-cheng/Light-Decision-MCP) — observed / agent-tooling — ⭐1
+- `+` [EventumAI/jev-doodle-search](https://github.com/EventumAI/jev-doodle-search) — inferred / apps-demos — ⭐0
+- `+` [rbalch/ouija](https://github.com/rbalch/ouija) — observed / community-sdk — ⭐0
+- `+` [dexmac221/system-switch](https://github.com/dexmac221/system-switch) — observed / research-models — ⭐0
