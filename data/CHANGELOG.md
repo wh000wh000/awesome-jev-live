@@ -12460,3 +12460,14 @@
 - `+` [EventumAI/jev-doodle-search](https://github.com/EventumAI/jev-doodle-search) — inferred / apps-demos — ⭐0
 - `+` [rbalch/ouija](https://github.com/rbalch/ouija) — observed / community-sdk — ⭐0
 - `+` [dexmac221/system-switch](https://github.com/dexmac221/system-switch) — observed / research-models — ⭐0
+
+## 2026-12-17T05:59:18+08:00
+- 收录总数 **797**；本次更新新增 **8**
+- `+` [AntonioCoppe/jev-harness](https://github.com/AntonioCoppe/jev-harness) — observed / community-sdk — ⭐15
+- `+` [xzx34/JevOut](https://github.com/xzx34/JevOut) — inferred / evaluation — ⭐4
+- `+` [arihantbansal/jev-radar](https://github.com/arihantbansal/jev-radar) — inferred / apps-demos — ⭐0
+- `+` [arihantbansal/jev-dna](https://github.com/arihantbansal/jev-dna) — inferred / apps-demos — ⭐0
+- `+` [crzyc0d3r/jev-agent-judge](https://github.com/crzyc0d3r/jev-agent-judge) — inferred / agent-tooling — ⭐0
+- `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
+- `+` [northtwilight/jev-qwen-lean](https://github.com/northtwilight/jev-qwen-lean) — inferred / other — ⭐0
+- `+` [hirusha-adi/hinge-automation](https://github.com/hirusha-adi/hinge-automation) — observed / other — ⭐0
