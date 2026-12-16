@@ -12425,3 +12425,15 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - `+` [cklxx/jev-ops-bench](https://github.com/cklxx/jev-ops-bench) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-16T23:35:48+08:00
+- 收录总数 **796**；本次更新新增 **9**
+- `+` [mizchi/jev-lint](https://github.com/mizchi/jev-lint) — inferred / research-models — ⭐144
+- `+` [green-dalii/pi-shift-router](https://github.com/green-dalii/pi-shift-router) — inferred / agent-tooling — ⭐17
+- `+` [hardkoded/typesafe-sdk-dotnet](https://github.com/hardkoded/typesafe-sdk-dotnet) — unverified / community-sdk — ⭐3
+- `+` [devanshupathak9/jev-reranker](https://github.com/devanshupathak9/jev-reranker) — inferred / agent-tooling — ⭐2
+- `+` [twilso24/jev_router](https://github.com/twilso24/jev_router) — inferred / agent-tooling — ⭐1
+- `+` [JEV-27B/JEV-27B-Desktop](https://github.com/JEV-27B/JEV-27B-Desktop) — observed / agent-tooling — ⭐1
+- `+` [KulkarniSristi/jev-ad-budget-decision-engine](https://github.com/KulkarniSristi/jev-ad-budget-decision-engine) — inferred / community-sdk — ⭐0
+- `+` [aleksandryessin/jev-scifact-eval](https://github.com/aleksandryessin/jev-scifact-eval) — inferred / evaluation — ⭐0
+- `+` [unclejobs-ai/jev-tripwire](https://github.com/unclejobs-ai/jev-tripwire) — inferred / agent-tooling — ⭐0
