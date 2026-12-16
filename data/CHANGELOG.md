@@ -12392,3 +12392,10 @@
 - `+` [Awesome-llms-labs/awesome-jev](https://github.com/Awesome-llms-labs/awesome-jev) — observed / agent-tooling — ⭐1
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
 - `+` [arterialist/jev-robot](https://github.com/arterialist/jev-robot) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-16T17:12:16+08:00
+- 收录总数 **796**；本次更新新增 **4**
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [shubhamjoshipromail-svg/jev-market-radar](https://github.com/shubhamjoshipromail-svg/jev-market-radar) — inferred / apps-demos — ⭐0
+- `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+- `+` [monkey1sai/codex-jev-integration](https://github.com/monkey1sai/codex-jev-integration) — inferred / community-sdk — ⭐0
