@@ -12499,3 +12499,15 @@
 - `+` [kellystuard/jev-gmail-classifier](https://github.com/kellystuard/jev-gmail-classifier) — inferred / routing-guardrails — ⭐0
 - `+` [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) — observed / routing-guardrails — ⭐0
 - `+` [rxthlessbeats/jev-aflow](https://github.com/rxthlessbeats/jev-aflow) — inferred / agent-tooling — ⭐0
+
+## 2026-12-17T14:21:44+08:00
+- 收录总数 **808**；本次更新新增 **9**
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [Jev 1.16](https://news.ycombinator.com/item?id=50931160) — observed / media-discussions — ⭐4
+- `+` [Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)](https://news.ycombinator.com/item?id=50930430) — observed / media-discussions — ⭐4
+- `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
+- `+` [sunilmehta-si/jev-inference-router](https://github.com/sunilmehta-si/jev-inference-router) — inferred / routing-guardrails — ⭐0
+- `+` [Foreverwonder/jev-disk-mvp](https://github.com/Foreverwonder/jev-disk-mvp) — inferred / agent-tooling — ⭐0
+- `+` [heiwa4126/jev-node1](https://github.com/heiwa4126/jev-node1) — inferred / community-sdk — ⭐0
+- `+` [heimy2000/energy-jev](https://github.com/heimy2000/energy-jev) — inferred / routing-guardrails — ⭐0
+- `+` [fdu-me-ztr/Jev-plays-2048-game](https://github.com/fdu-me-ztr/Jev-plays-2048-game) — inferred / apps-demos — ⭐0
