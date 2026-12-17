@@ -12487,3 +12487,15 @@
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
 - `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
 - `+` [devsoniclk/jev-polymarket-executor](https://github.com/devsoniclk/jev-polymarket-executor) — inferred / research-models — ⭐0
+
+## 2026-12-17T12:14:24+08:00
+- 收录总数 **804**；本次更新新增 **9**
+- `+` [vinilana/jev-gateway](https://github.com/vinilana/jev-gateway) — inferred / agent-tooling — ⭐328
+- `+` [romeromarcelo/jev-retrieval](https://github.com/romeromarcelo/jev-retrieval) — inferred / community-sdk — ⭐10
+- `+` [Momen-devv/multitenant-ecommerce](https://github.com/Momen-devv/multitenant-ecommerce) — inferred / community-sdk — ⭐3
+- `+` [yiminghub2024/jev-duo-agent](https://github.com/yiminghub2024/jev-duo-agent) — inferred / agent-tooling — ⭐1
+- `+` [dengzhe-hou/CogJev](https://github.com/dengzhe-hou/CogJev) — inferred / evaluation — ⭐1
+- `+` [EventumAI/jevoodle](https://github.com/EventumAI/jevoodle) — observed / apps-demos — ⭐0
+- `+` [kellystuard/jev-gmail-classifier](https://github.com/kellystuard/jev-gmail-classifier) — inferred / routing-guardrails — ⭐0
+- `+` [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) — observed / routing-guardrails — ⭐0
+- `+` [rxthlessbeats/jev-aflow](https://github.com/rxthlessbeats/jev-aflow) — inferred / agent-tooling — ⭐0
