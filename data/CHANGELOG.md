@@ -12523,3 +12523,10 @@
 - `+` [EventumAI/jev-fingerprint](https://github.com/EventumAI/jev-fingerprint) — inferred / other — ⭐0
 - `+` [netcode001/jev](https://github.com/netcode001/jev) — inferred / apps-demos — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2026-12-17T20:10:23+08:00
+- 收录总数 **801**；本次更新新增 **4**
+- `+` [DuvInc/jev-table-import-mapper](https://github.com/DuvInc/jev-table-import-mapper) — inferred / research-models — ⭐1
+- `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
+- `+` [chialab/system-one-italian-tests](https://github.com/chialab/system-one-italian-tests) — observed / routing-guardrails — ⭐0
+- `+` [Nara3544/jev-distill](https://github.com/Nara3544/jev-distill) — observed / research-models — ⭐0
