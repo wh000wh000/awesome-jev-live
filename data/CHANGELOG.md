@@ -12560,3 +12560,13 @@
 - `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐15
 - `+` [shark2202/jev-model-router](https://github.com/shark2202/jev-model-router) — inferred / agent-tooling — ⭐0
 - `+` [compozy/compozy-ext-jev-labels](https://github.com/compozy/compozy-ext-jev-labels) — inferred / agent-tooling — ⭐0
+
+## 2026-12-18T04:39:08+08:00
+- 收录总数 **798**；本次更新新增 **7**
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐105
+- `+` [manjunathshiva/opendecider](https://github.com/manjunathshiva/opendecider) — inferred / evaluation — ⭐48
+- `+` [bearcut/GLaDOS](https://github.com/bearcut/GLaDOS) — unverified / routing-guardrails — ⭐3
+- `+` [jcarlosrodicio/subq-vs-jev](https://github.com/jcarlosrodicio/subq-vs-jev) — inferred / research-models — ⭐1
+- `+` [HappyHackingSpace/jev](https://github.com/HappyHackingSpace/jev) — inferred / community-sdk — ⭐0
+- `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
+- `+` [crzyc0d3r/jev-agent-judge](https://github.com/crzyc0d3r/jev-agent-judge) — inferred / agent-tooling — ⭐0
