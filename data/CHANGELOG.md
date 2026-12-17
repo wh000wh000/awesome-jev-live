@@ -12554,3 +12554,9 @@
 - `+` [meetrais/system-one-models](https://github.com/meetrais/system-one-models) — observed / other — ⭐0
 - `+` [miguelcotrinaia/decision-models-jev-gemini](https://github.com/miguelcotrinaia/decision-models-jev-gemini) — inferred / community-sdk — ⭐0
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+
+## 2026-12-18T02:32:52+08:00
+- 收录总数 **796**；本次更新新增 **3**
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐15
+- `+` [shark2202/jev-model-router](https://github.com/shark2202/jev-model-router) — inferred / agent-tooling — ⭐0
+- `+` [compozy/compozy-ext-jev-labels](https://github.com/compozy/compozy-ext-jev-labels) — inferred / agent-tooling — ⭐0
