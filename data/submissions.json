@@ -66,6 +66,28 @@
       },
       "replies_url": "https://x.com/tspy/status/2100864234523685146",
       "source_note": "Submitted by the maintainer 2026-09-18. Project link and updated metrics read from the author's own reply in the thread on 2026-09-19."
+    },
+    {
+      "id": "web:nace/drex-jev-tools",
+      "kind": "post",
+      "platform": "web",
+      "url": "https://console.nace.ai/docs/integrations/jev-tools",
+      "title": {
+        "en": "Drex — Nace's System One-compatible model"
+      },
+      "author": "Nace",
+      "author_url": "https://nace.ai",
+      "summary": {
+        "en": "Hosted model that answers the System One request/response contract at `https://console.nace.ai/v1/systemone` as `drex-latest`; listed on OpenRouter's Decisions API as `nace-ai/drex-max-v2`."
+      },
+      "category": "community-sdk",
+      "tier": "community",
+      "evidence": "inferred",
+      "project_url": "https://nace.ai",
+      "project_label": {
+        "en": "Vendor (Nace)"
+      },
+      "source_note": "Submitted by a Nace employee 2026-12-17. Setup page: \"Use Drex with Jev tools\". Checked 2026-12-17: jkudish/jev-mcp 0.15.0 with JEV_PROVIDER=compatible, JEV_API_BASE_URL=https://console.nace.ai/v1/systemone and JEV_MCP_MODEL=drex-latest ran all 12 of its tools against this endpoint."
     }
   ]
 }
