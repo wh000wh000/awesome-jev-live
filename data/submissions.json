@@ -78,7 +78,7 @@
       "author": "Nace",
       "author_url": "https://nace.ai",
       "summary": {
-        "en": "Hosted model that answers the System One request/response contract at `https://console.nace.ai/v1/systemone` as `drex-latest`; listed on OpenRouter's Decisions API as `nace-ai/drex-max-v2`."
+        "en": "Hosted System One-compatible decision model from Nace: drex-latest at console.nace.ai/v1/systemone, or nace-ai/drex-max-v2 on OpenRouter's Decisions API."
       },
       "category": "community-sdk",
       "tier": "community",
