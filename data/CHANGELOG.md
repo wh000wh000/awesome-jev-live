@@ -12471,3 +12471,19 @@
 - `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
 - `+` [northtwilight/jev-qwen-lean](https://github.com/northtwilight/jev-qwen-lean) — inferred / other — ⭐0
 - `+` [hirusha-adi/hinge-automation](https://github.com/hirusha-adi/hinge-automation) — observed / other — ⭐0
+
+## 2026-12-17T08:08:52+08:00
+- 收录总数 **805**；本次更新新增 **13**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [darup67/jev-client](https://github.com/darup67/jev-client) — inferred / community-sdk — ⭐1
+- `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+- `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
+- `+` [devsoniclk/jev-polymarket-executor](https://github.com/devsoniclk/jev-polymarket-executor) — inferred / research-models — ⭐0
