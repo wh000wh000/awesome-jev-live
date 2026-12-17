@@ -12511,3 +12511,15 @@
 - `+` [heiwa4126/jev-node1](https://github.com/heiwa4126/jev-node1) — inferred / community-sdk — ⭐0
 - `+` [heimy2000/energy-jev](https://github.com/heimy2000/energy-jev) — inferred / routing-guardrails — ⭐0
 - `+` [fdu-me-ztr/Jev-plays-2048-game](https://github.com/fdu-me-ztr/Jev-plays-2048-game) — inferred / apps-demos — ⭐0
+
+## 2026-12-17T18:02:41+08:00
+- 收录总数 **804**；本次更新新增 **9**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [pambrose/jev4k](https://github.com/pambrose/jev4k) — inferred / community-sdk — ⭐12
+- `+` [bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio) — inferred / agent-tooling — ⭐10
+- `+` [hrabanazviking/RuneForgeAI-SnowFall](https://github.com/hrabanazviking/RuneForgeAI-SnowFall) — inferred / routing-guardrails — ⭐3
+- `+` [SpatialAgentLab/JevDuo](https://github.com/SpatialAgentLab/JevDuo) — inferred / routing-guardrails — ⭐2
+- `+` [sdogantekin/jev-orchestrator](https://github.com/sdogantekin/jev-orchestrator) — inferred / routing-guardrails — ⭐1
+- `+` [EventumAI/jev-fingerprint](https://github.com/EventumAI/jev-fingerprint) — inferred / other — ⭐0
+- `+` [netcode001/jev](https://github.com/netcode001/jev) — inferred / apps-demos — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
