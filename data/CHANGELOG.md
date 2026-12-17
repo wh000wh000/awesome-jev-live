@@ -12545,3 +12545,12 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [internet-projects/autotrust-jev35b-mlx](https://github.com/internet-projects/autotrust-jev35b-mlx) — inferred / evaluation — ⭐1
 - `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
+
+## 2026-12-18T00:25:40+08:00
+- 收录总数 **803**；本次更新新增 **6**
+- `+` [ThinkFlowLab/system1-agents](https://github.com/ThinkFlowLab/system1-agents) — inferred / agent-tooling — ⭐186
+- `+` [Jev 1.16](https://news.ycombinator.com/item?id=50936480) — observed / media-discussions — ⭐5
+- `+` [orca-zhang/SonicJev](https://github.com/orca-zhang/SonicJev) — inferred / community-sdk — ⭐1
+- `+` [meetrais/system-one-models](https://github.com/meetrais/system-one-models) — observed / other — ⭐0
+- `+` [miguelcotrinaia/decision-models-jev-gemini](https://github.com/miguelcotrinaia/decision-models-jev-gemini) — inferred / community-sdk — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
