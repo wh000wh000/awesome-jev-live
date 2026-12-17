@@ -12570,3 +12570,9 @@
 - `+` [HappyHackingSpace/jev](https://github.com/HappyHackingSpace/jev) — inferred / community-sdk — ⭐0
 - `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
 - `+` [crzyc0d3r/jev-agent-judge](https://github.com/crzyc0d3r/jev-agent-judge) — inferred / agent-tooling — ⭐0
+
+## 2026-12-18T06:45:32+08:00
+- 收录总数 **797**；本次更新新增 **3**
+- `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
+- `+` [JWE24-code/dsh-jev-loop](https://github.com/JWE24-code/dsh-jev-loop) — inferred / agent-tooling — ⭐0
+- `+` [WiredMind2/jev](https://github.com/WiredMind2/jev) — inferred / evaluation — ⭐0
