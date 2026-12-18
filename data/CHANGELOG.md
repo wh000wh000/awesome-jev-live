@@ -12586,3 +12586,23 @@
 - `+` [sam-cp-test/jev-forest](https://github.com/sam-cp-test/jev-forest) — inferred / other — ⭐0
 - `+` [byte5ai/idaria-jev-plugin](https://github.com/byte5ai/idaria-jev-plugin) — inferred / agent-tooling — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-18T10:58:13+08:00
+- 收录总数 **811**；本次更新新增 **17**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [chauvoluuhuong/jev-classify-poc](https://github.com/chauvoluuhuong/jev-classify-poc) — inferred / other — ⭐0
+- `+` [jevplay-games/jev-2048-arcade](https://github.com/jevplay-games/jev-2048-arcade) — inferred / community-sdk — ⭐0
+- `+` [jevplay-games/jev-connect-four](https://github.com/jevplay-games/jev-connect-four) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-tic-tac-toe](https://github.com/jevplay-games/jev-tic-tac-toe) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
+- `+` [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) — inferred / other — ⭐0
+- `+` [Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel) — inferred / agent-tooling — ⭐0
+- `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
+- `+` [CompleteTech-LLC-AI-Research/jev-codex-approval](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) — inferred / agent-tooling — ⭐0
+- `+` [Sapphirine/202612-31-JevMarket](https://github.com/Sapphirine/202612-31-JevMarket) — inferred / other — ⭐0
+- `+` [gbesse/dagster-jev](https://github.com/gbesse/dagster-jev) — inferred / routing-guardrails — ⭐0
