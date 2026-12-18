@@ -12606,3 +12606,10 @@
 - `+` [CompleteTech-LLC-AI-Research/jev-codex-approval](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval) — inferred / agent-tooling — ⭐0
 - `+` [Sapphirine/202612-31-JevMarket](https://github.com/Sapphirine/202612-31-JevMarket) — inferred / other — ⭐0
 - `+` [gbesse/dagster-jev](https://github.com/gbesse/dagster-jev) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-18T13:07:14+08:00
+- 收录总数 **806**；本次更新新增 **4**
+- `+` [robertn702/reasoning-router](https://github.com/robertn702/reasoning-router) — inferred / community-sdk — ⭐6
+- `+` [The first System One model for {Struct}ured Extraction](https://news.ycombinator.com/item?id=50938794) — observed / media-discussions — ⭐2
+- `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
