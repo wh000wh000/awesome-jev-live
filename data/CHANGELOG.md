@@ -12637,3 +12637,11 @@
 - `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
 - `+` [crzyc0d3r/jev-agent-judge](https://github.com/crzyc0d3r/jev-agent-judge) — inferred / agent-tooling — ⭐0
 - `+` [xuls0801/sf-jev-vl](https://huggingface.co/xuls0801/sf-jev-vl) — observed / research-models — ⭐0
+
+## 2026-12-18T21:41:18+08:00
+- 收录总数 **806**；本次更新新增 **5**
+- `+` [hrabanazviking/RuneForgeAI-SnowFall](https://github.com/hrabanazviking/RuneForgeAI-SnowFall) — inferred / routing-guardrails — ⭐3
+- `+` [cocodedk/jev-bench](https://github.com/cocodedk/jev-bench) — inferred / evaluation — ⭐1
+- `+` [li95-crypto/jev-bendi-moxing-ban](https://github.com/li95-crypto/jev-bendi-moxing-ban) — inferred / other — ⭐0
+- `+` [li95-crypto/jev-goutoujuns-baodian](https://github.com/li95-crypto/jev-goutoujuns-baodian) — inferred / other — ⭐0
+- `+` [Avojvoda01/Decision-Model-Client](https://github.com/Avojvoda01/Decision-Model-Client) — observed / community-sdk — ⭐0
