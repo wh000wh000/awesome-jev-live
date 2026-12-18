@@ -12619,3 +12619,10 @@
 - `+` [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit) — inferred / evaluation — ⭐13
 - `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+
+## 2026-12-18T17:23:09+08:00
+- 收录总数 **803**；本次更新新增 **4**
+- `+` [angel291592/dsh-myintent](https://github.com/angel291592/dsh-myintent) — inferred / agent-tooling — ⭐120
+- `+` [csskrtao/jev-to-answer](https://github.com/csskrtao/jev-to-answer) — inferred / other — ⭐24
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [ant-intl/Shield-Jev-1.0-27B](https://huggingface.co/ant-intl/Shield-Jev-1.0-27B) — observed / research-models — ⭐0
