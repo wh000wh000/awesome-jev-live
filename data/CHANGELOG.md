@@ -12645,3 +12645,11 @@
 - `+` [li95-crypto/jev-bendi-moxing-ban](https://github.com/li95-crypto/jev-bendi-moxing-ban) — inferred / other — ⭐0
 - `+` [li95-crypto/jev-goutoujuns-baodian](https://github.com/li95-crypto/jev-goutoujuns-baodian) — inferred / other — ⭐0
 - `+` [Avojvoda01/Decision-Model-Client](https://github.com/Avojvoda01/Decision-Model-Client) — observed / community-sdk — ⭐0
+
+## 2026-12-18T23:49:32+08:00
+- 收录总数 **805**；本次更新新增 **5**
+- `+` [keltokhy/jsort](https://github.com/keltokhy/jsort) — inferred / community-sdk — ⭐31
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [keltokhy/jselect](https://github.com/keltokhy/jselect) — inferred / community-sdk — ⭐4
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [kotikkonstantin/jev-hybrid-search-benchmark](https://github.com/kotikkonstantin/jev-hybrid-search-benchmark) — observed / evaluation — ⭐0
