@@ -12626,3 +12626,14 @@
 - `+` [csskrtao/jev-to-answer](https://github.com/csskrtao/jev-to-answer) — inferred / other — ⭐24
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [ant-intl/Shield-Jev-1.0-27B](https://huggingface.co/ant-intl/Shield-Jev-1.0-27B) — observed / research-models — ⭐0
+
+## 2026-12-18T19:29:55+08:00
+- 收录总数 **806**；本次更新新增 **8**
+- `+` [obie/ruby_decision_model](https://github.com/obie/ruby_decision_model) — observed / community-sdk — ⭐62
+- `+` [majiayu000/awesome-jev](https://github.com/majiayu000/awesome-jev) — inferred / agent-tooling — ⭐2
+- `+` [david1gp/jev](https://github.com/david1gp/jev) — inferred / community-sdk — ⭐0
+- `+` [ooo07q/jev-plugins](https://github.com/ooo07q/jev-plugins) — inferred / agent-tooling — ⭐0
+- `+` [lesderid/maddy-jev-filter](https://github.com/lesderid/maddy-jev-filter) — inferred / routing-guardrails — ⭐0
+- `+` [crzyc0d3r/jev-rag-evidence-gate](https://github.com/crzyc0d3r/jev-rag-evidence-gate) — inferred / routing-guardrails — ⭐0
+- `+` [crzyc0d3r/jev-agent-judge](https://github.com/crzyc0d3r/jev-agent-judge) — inferred / agent-tooling — ⭐0
+- `+` [xuls0801/sf-jev-vl](https://huggingface.co/xuls0801/sf-jev-vl) — observed / research-models — ⭐0
