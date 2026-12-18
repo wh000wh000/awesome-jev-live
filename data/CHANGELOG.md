@@ -12662,3 +12662,10 @@
 - `+` [jev-merge-queue-lab/jev-dev-harness](https://github.com/jev-merge-queue-lab/jev-dev-harness) — inferred / agent-tooling — ⭐1
 - `+` [JustinRoderick/jev-test](https://github.com/JustinRoderick/jev-test) — observed / other — ⭐0
 - `+` [kasperihallinen/football-ai](https://github.com/kasperihallinen/football-ai) — observed / other — ⭐0
+
+## 2026-12-19T04:02:57+08:00
+- 收录总数 **803**；本次更新新增 **4**
+- `+` [kikoncuo/jevfire](https://github.com/kikoncuo/jevfire) — inferred / agent-tooling — ⭐77
+- `+` [montnyc/jev-hilbert](https://github.com/montnyc/jev-hilbert) — inferred / apps-demos — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+- `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
