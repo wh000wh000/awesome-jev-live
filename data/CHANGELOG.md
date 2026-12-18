@@ -12613,3 +12613,9 @@
 - `+` [The first System One model for {Struct}ured Extraction](https://news.ycombinator.com/item?id=50938794) — observed / media-discussions — ⭐2
 - `+` [NaYangyeee/Jev-Distillation-SFT-Qwen](https://github.com/NaYangyeee/Jev-Distillation-SFT-Qwen) — observed / research-models — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2026-12-18T15:14:11+08:00
+- 收录总数 **804**；本次更新新增 **3**
+- `+` [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit) — inferred / evaluation — ⭐13
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
+- `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
