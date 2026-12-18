@@ -12576,3 +12576,13 @@
 - `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
 - `+` [JWE24-code/dsh-jev-loop](https://github.com/JWE24-code/dsh-jev-loop) — inferred / agent-tooling — ⭐0
 - `+` [WiredMind2/jev](https://github.com/WiredMind2/jev) — inferred / evaluation — ⭐0
+
+## 2026-12-18T08:51:32+08:00
+- 收录总数 **800**；本次更新新增 **7**
+- `+` [jesset/pi-verdict](https://github.com/jesset/pi-verdict) — inferred / agent-tooling — ⭐16
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [gjy1992/dsh-jev](https://github.com/gjy1992/dsh-jev) — inferred / agent-tooling — ⭐0
+- `+` [sam-cp-test/jev-forest](https://github.com/sam-cp-test/jev-forest) — inferred / other — ⭐0
+- `+` [byte5ai/idaria-jev-plugin](https://github.com/byte5ai/idaria-jev-plugin) — inferred / agent-tooling — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
