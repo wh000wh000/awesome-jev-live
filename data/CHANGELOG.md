@@ -12731,3 +12731,12 @@
 - `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
 - `+` [nico2525nn/jev-trans](https://github.com/nico2525nn/jev-trans) — inferred / other — ⭐0
 - `+` [holgergp/opencode-jev-router](https://github.com/holgergp/opencode-jev-router) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-19T20:55:17+08:00
+- 收录总数 **791**；本次更新新增 **6**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐303
+- `+` [joch/jevman](https://github.com/joch/jevman) — inferred / apps-demos — ⭐8
+- `+` [roma-vibe/jev-governor](https://github.com/roma-vibe/jev-governor) — inferred / agent-tooling — ⭐1
+- `+` [kevinyin9/next-steps-jev](https://github.com/kevinyin9/next-steps-jev) — inferred / agent-tooling — ⭐0
+- `+` [bariskisir/JevSharp](https://github.com/bariskisir/JevSharp) — inferred / community-sdk — ⭐0
+- `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
