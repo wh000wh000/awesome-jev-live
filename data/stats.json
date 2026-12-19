@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-19T16:41:42+08:00",
- "total": 795,
- "new_this_tick": 10,
+ "generated_at": "2026-12-19T18:48:12+08:00",
+ "total": 796,
+ "new_this_tick": 3,
  "by_category": {
   "official-sdk": 6,
-  "community-sdk": 143,
+  "community-sdk": 142,
   "agent-tooling": 250,
-  "routing-guardrails": 53,
+  "routing-guardrails": 54,
   "evaluation": 82,
   "research-models": 58,
   "apps-demos": 44,
   "media-discussions": 81,
-  "other": 78
+  "other": 79
  },
  "by_evidence": {
   "official": 17,
   "observed": 218,
   "inferred": 486,
-  "unverified": 74
+  "unverified": 75
  },
  "by_tier": {
   "official": 6,
-  "community": 789
+  "community": 790
  },
  "by_language": {
   "Python": 336,
@@ -30,27 +30,27 @@
   "Rust": 32,
   "HTML": 28,
   "Jupyter": 19,
-  "Go": 15,
+  "Go": 16,
   "C#": 9,
   "Swift": 5,
   "Elixir": 5,
-  "Java": 4,
+  "Java": 3,
   "PHP": 3,
   "Shell": 3,
+  "C++": 3,
   "Ruby": 2,
   "Kotlin": 2,
   "PowerShell": 2,
   "XS": 2,
   "CSS": 2,
   "TeX": 2,
-  "C++": 2,
   "Pascal": 1,
   "R": 1,
   "Haskell": 1,
   "Astro": 1
  },
- "repos": 722,
+ "repos": 723,
  "models": 4,
  "discussions": 20,
- "total_stars": 185861
+ "total_stars": 185862
 }

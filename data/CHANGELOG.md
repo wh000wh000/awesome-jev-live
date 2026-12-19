@@ -12725,3 +12725,9 @@
 - `+` [G0-0000/pi-subagent-jev](https://github.com/G0-0000/pi-subagent-jev) — inferred / agent-tooling — ⭐2
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [G0-0000/subagent-jev](https://github.com/G0-0000/subagent-jev) — inferred / agent-tooling — ⭐1
+
+## 2026-12-19T18:48:12+08:00
+- 收录总数 **796**；本次更新新增 **3**
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [nico2525nn/jev-trans](https://github.com/nico2525nn/jev-trans) — inferred / other — ⭐0
+- `+` [holgergp/opencode-jev-router](https://github.com/holgergp/opencode-jev-router) — inferred / routing-guardrails — ⭐0
