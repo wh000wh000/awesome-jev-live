@@ -12683,3 +12683,8 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [xenstar/ego-decision](https://github.com/xenstar/ego-decision) — observed / agent-tooling — ⭐1
 - `+` [ak--47/ak-jev](https://github.com/ak--47/ak-jev) — observed / community-sdk — ⭐0
+
+## 2026-12-19T08:16:58+08:00
+- 收录总数 **806**；本次更新新增 **2**
+- `+` [john-rocky/coreai-kit](https://github.com/john-rocky/coreai-kit) — observed / community-sdk — ⭐127
+- `+` [jeppevammenkristensen/jev-runner](https://github.com/jeppevammenkristensen/jev-runner) — inferred / community-sdk — ⭐0
