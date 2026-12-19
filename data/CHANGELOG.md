@@ -12749,3 +12749,9 @@
 - `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
 - `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
 - `+` [hdaguerre/connection-scorer](https://github.com/hdaguerre/connection-scorer) — observed / agent-tooling — ⭐0
+
+## 2026-12-20T01:08:13+08:00
+- 收录总数 **791**；本次更新新增 **3**
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [SoftwareDeployed/pi-auto-goal-jev](https://github.com/SoftwareDeployed/pi-auto-goal-jev) — inferred / other — ⭐0
+- `+` [unclejobs-ai/jev-tripwire](https://github.com/unclejobs-ai/jev-tripwire) — inferred / agent-tooling — ⭐0
