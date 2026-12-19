@@ -12688,3 +12688,13 @@
 - 收录总数 **806**；本次更新新增 **2**
 - `+` [john-rocky/coreai-kit](https://github.com/john-rocky/coreai-kit) — observed / community-sdk — ⭐127
 - `+` [jeppevammenkristensen/jev-runner](https://github.com/jeppevammenkristensen/jev-runner) — inferred / community-sdk — ⭐0
+
+## 2026-12-19T10:22:53+08:00
+- 收录总数 **788**；本次更新新增 **7**
+- `+` [assistant-ui/jevia](https://github.com/assistant-ui/jevia) — inferred / agent-tooling — ⭐11
+- `+` [yamadashy/jev-labeler-action](https://github.com/yamadashy/jev-labeler-action) — inferred / other — ⭐3
+- `+` [anishthite/jev-experiments](https://github.com/anishthite/jev-experiments) — inferred / apps-demos — ⭐0
+- `+` [CopperConsulting/Jev-MCP](https://github.com/CopperConsulting/Jev-MCP) — observed / agent-tooling — ⭐0
+- `+` [0saifw11-blip/SelfJev](https://github.com/0saifw11-blip/SelfJev) — inferred / community-sdk — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
