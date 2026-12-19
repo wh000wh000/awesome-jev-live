@@ -12703,3 +12703,12 @@
 - 收录总数 **789**；本次更新新增 **2**
 - `+` [RickTorresJr/jev-detect-ai](https://github.com/RickTorresJr/jev-detect-ai) — observed / other — ⭐0
 - `+` [Rao-Aditya-127/jev-collusion-monitor](https://github.com/Rao-Aditya-127/jev-collusion-monitor) — inferred / agent-tooling — ⭐0
+
+## 2026-12-19T14:35:39+08:00
+- 收录总数 **791**；本次更新新增 **6**
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [zurfyx/jev-browser-skill](https://github.com/zurfyx/jev-browser-skill) — inferred / agent-tooling — ⭐4
+- `+` [argval/pokemon-red-jev](https://github.com/argval/pokemon-red-jev) — inferred / other — ⭐1
+- `+` [ghantaram4/financial-rag-jev](https://github.com/ghantaram4/financial-rag-jev) — inferred / community-sdk — ⭐0
+- `+` [ghantaram4/deal-review-jev-extension](https://github.com/ghantaram4/deal-review-jev-extension) — inferred / agent-tooling — ⭐0
+- `+` [amapara27/jev-pilot](https://github.com/amapara27/jev-pilot) — inferred / other — ⭐0
