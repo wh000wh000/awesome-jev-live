@@ -12698,3 +12698,8 @@
 - `+` [0saifw11-blip/SelfJev](https://github.com/0saifw11-blip/SelfJev) — inferred / community-sdk — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [moruku36/jev-learning-quest](https://github.com/moruku36/jev-learning-quest) — inferred / agent-tooling — ⭐0
+
+## 2026-12-19T12:30:01+08:00
+- 收录总数 **789**；本次更新新增 **2**
+- `+` [RickTorresJr/jev-detect-ai](https://github.com/RickTorresJr/jev-detect-ai) — observed / other — ⭐0
+- `+` [Rao-Aditya-127/jev-collusion-monitor](https://github.com/Rao-Aditya-127/jev-collusion-monitor) — inferred / agent-tooling — ⭐0
