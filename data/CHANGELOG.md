@@ -12773,3 +12773,10 @@
 - `+` [PRATHMESHTALHANDE/Tuning-LLM-to-Jev](https://github.com/PRATHMESHTALHANDE/Tuning-LLM-to-Jev) — inferred / evaluation — ⭐0
 - `+` [SammySN-car/jev-deliberation-judge](https://github.com/SammySN-car/jev-deliberation-judge) — inferred / agent-tooling — ⭐0
 - `+` [bishnu-dutta/system-one-model](https://github.com/bishnu-dutta/system-one-model) — observed / other — ⭐0
+
+## 2026-12-20T07:29:07+08:00
+- 收录总数 **796**；本次更新新增 **4**
+- `+` [Akfavo/EasyJev](https://github.com/Akfavo/EasyJev) — inferred / other — ⭐0
+- `+` [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) — inferred / agent-tooling — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
+- `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
