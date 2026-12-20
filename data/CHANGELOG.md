@@ -12814,3 +12814,11 @@
 - `+` [yasumorishima/jev-baseball](https://github.com/yasumorishima/jev-baseball) — inferred / evaluation — ⭐0
 - `+` [programmerftw/jev-car-game](https://github.com/programmerftw/jev-car-game) — inferred / apps-demos — ⭐0
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+
+## 2026-12-20T17:58:36+08:00
+- 收录总数 **802**；本次更新新增 **5**
+- `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
+- `+` [idlivada/JevGPT](https://github.com/idlivada/JevGPT) — observed / other — ⭐3
+- `+` [adrian-2414745/jev-logo-hunt](https://github.com/adrian-2414745/jev-logo-hunt) — inferred / other — ⭐0
+- `+` [ggufvault/Shield-Jev-1.0-9B-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-GGUF) — observed / research-models — ⭐0
+- `+` [ggufvault/Shield-Jev-1.0-9B-i1-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-i1-GGUF) — observed / research-models — ⭐0
