@@ -12784,3 +12784,12 @@
 ## 2026-12-20T09:36:02+08:00
 - 收录总数 **793**；本次更新新增 **1**
 - `+` [sport-viz/jev-guard](https://github.com/sport-viz/jev-guard) — inferred / agent-tooling — ⭐0
+
+## 2026-12-20T11:41:30+08:00
+- 收录总数 **797**；本次更新新增 **6**
+- `+` [choyiny/decidebench](https://github.com/choyiny/decidebench) — unverified / evaluation — ⭐3
+- `+` [Momen-devv/multitenant-ecommerce](https://github.com/Momen-devv/multitenant-ecommerce) — inferred / community-sdk — ⭐3
+- `+` [abhydesai/jev-text-classification](https://github.com/abhydesai/jev-text-classification) — inferred / routing-guardrails — ⭐2
+- `+` [Can Jev catch UI bugs better than vision models or a pixel diff?](https://news.ycombinator.com/item?id=50971569) — observed / media-discussions — ⭐2
+- `+` [p-palma/laravel-rust-jev](https://github.com/p-palma/laravel-rust-jev) — inferred / community-sdk — ⭐0
+- `+` [chepyle/jev-test](https://github.com/chepyle/jev-test) — inferred / evaluation — ⭐0
