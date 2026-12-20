@@ -12806,3 +12806,11 @@
 - `+` [snowd-zk/grill-me-jev](https://github.com/snowd-zk/grill-me-jev) — inferred / other — ⭐0
 - `+` [Vimal-Raj-003/driver-safety-jev-rust-backend](https://github.com/Vimal-Raj-003/driver-safety-jev-rust-backend) — inferred / community-sdk — ⭐0
 - `+` [lijiangcheng-cell/Jev-MC](https://github.com/lijiangcheng-cell/Jev-MC) — inferred / evaluation — ⭐0
+
+## 2026-12-20T15:52:52+08:00
+- 收录总数 **801**；本次更新新增 **5**
+- `+` [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) — inferred / agent-tooling — ⭐29
+- `+` [Yeinz0296/jev-review](https://github.com/Yeinz0296/jev-review) — inferred / media-discussions — ⭐0
+- `+` [yasumorishima/jev-baseball](https://github.com/yasumorishima/jev-baseball) — inferred / evaluation — ⭐0
+- `+` [programmerftw/jev-car-game](https://github.com/programmerftw/jev-car-game) — inferred / apps-demos — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
