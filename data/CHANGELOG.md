@@ -12780,3 +12780,7 @@
 - `+` [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) — inferred / agent-tooling — ⭐0
 - `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
 - `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
+
+## 2026-12-20T09:36:02+08:00
+- 收录总数 **793**；本次更新新增 **1**
+- `+` [sport-viz/jev-guard](https://github.com/sport-viz/jev-guard) — inferred / agent-tooling — ⭐0
