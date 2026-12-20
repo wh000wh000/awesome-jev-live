@@ -12822,3 +12822,9 @@
 - `+` [adrian-2414745/jev-logo-hunt](https://github.com/adrian-2414745/jev-logo-hunt) — inferred / other — ⭐0
 - `+` [ggufvault/Shield-Jev-1.0-9B-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-GGUF) — observed / research-models — ⭐0
 - `+` [ggufvault/Shield-Jev-1.0-9B-i1-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-i1-GGUF) — observed / research-models — ⭐0
+
+## 2026-12-20T20:04:47+08:00
+- 收录总数 **802**；本次更新新增 **3**
+- `+` [PerryLink/llm-jev-laya-bench](https://github.com/PerryLink/llm-jev-laya-bench) — inferred / evaluation — ⭐5
+- `+` [hugues-vnsgn/jev-ios-bridge](https://github.com/hugues-vnsgn/jev-ios-bridge) — inferred / agent-tooling — ⭐3
+- `+` [cocodedk/jev-bench](https://github.com/cocodedk/jev-bench) — inferred / evaluation — ⭐1
