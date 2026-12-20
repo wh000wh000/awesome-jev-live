@@ -12858,3 +12858,10 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [hasim2006/JEVDrive](https://github.com/hasim2006/JEVDrive) — inferred / routing-guardrails — ⭐1
+
+## 2026-12-21T04:29:23+08:00
+- 收录总数 **808**；本次更新新增 **4**
+- `+` [shiftynick/jev-axi](https://github.com/shiftynick/jev-axi) — inferred / community-sdk — ⭐51
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐9
+- `+` [nedzen/jev-terminal-browser-driver](https://github.com/nedzen/jev-terminal-browser-driver) — inferred / agent-tooling — ⭐1
+- `+` [EgorFarafonov367578/DeLLMa-Jev](https://github.com/EgorFarafonov367578/DeLLMa-Jev) — inferred / other — ⭐0
