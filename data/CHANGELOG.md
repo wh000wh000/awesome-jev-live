@@ -12838,3 +12838,9 @@
 - `+` [gvitolocs/lucina-jev](https://github.com/gvitolocs/lucina-jev) — inferred / community-sdk — ⭐0
 - `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
 - `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
+
+## 2026-12-21T00:16:33+08:00
+- 收录总数 **804**；本次更新新增 **3**
+- `+` [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit) — inferred / evaluation — ⭐13
+- `+` [ababdotai/SkyJev](https://github.com/ababdotai/SkyJev) — inferred / research-models — ⭐0
+- `+` [notix3333/jev-handoff](https://github.com/notix3333/jev-handoff) — inferred / other — ⭐0
