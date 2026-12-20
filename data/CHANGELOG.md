@@ -12865,3 +12865,7 @@
 - `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐9
 - `+` [nedzen/jev-terminal-browser-driver](https://github.com/nedzen/jev-terminal-browser-driver) — inferred / agent-tooling — ⭐1
 - `+` [EgorFarafonov367578/DeLLMa-Jev](https://github.com/EgorFarafonov367578/DeLLMa-Jev) — inferred / other — ⭐0
+
+## 2026-12-21T06:35:05+08:00
+- 收录总数 **804**；本次更新新增 **1**
+- `+` [YuyaForest/JEV-Prompt-Injection-Guardian](https://github.com/YuyaForest/JEV-Prompt-Injection-Guardian) — inferred / evaluation — ⭐0
