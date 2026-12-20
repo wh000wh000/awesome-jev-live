@@ -12828,3 +12828,13 @@
 - `+` [PerryLink/llm-jev-laya-bench](https://github.com/PerryLink/llm-jev-laya-bench) — inferred / evaluation — ⭐5
 - `+` [hugues-vnsgn/jev-ios-bridge](https://github.com/hugues-vnsgn/jev-ios-bridge) — inferred / agent-tooling — ⭐3
 - `+` [cocodedk/jev-bench](https://github.com/cocodedk/jev-bench) — inferred / evaluation — ⭐1
+
+## 2026-12-20T22:10:45+08:00
+- 收录总数 **804**；本次更新新增 **7**
+- `+` [Can Jev catch UI bugs better than vision models or a pixel diff?](https://news.ycombinator.com/item?id=50971569) — observed / media-discussions — ⭐2
+- `+` [Strands Decider v2: open, calibrated system one models](https://news.ycombinator.com/item?id=50643915) — observed / media-discussions — ⭐2
+- `+` [113636xfh/jev-decision-head](https://github.com/113636xfh/jev-decision-head) — inferred / evaluation — ⭐1
+- `+` [weiDaXinXin/jev-kube-scheduler](https://github.com/weiDaXinXin/jev-kube-scheduler) — inferred / agent-tooling — ⭐0
+- `+` [gvitolocs/lucina-jev](https://github.com/gvitolocs/lucina-jev) — inferred / community-sdk — ⭐0
+- `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
+- `+` [brahmapsen/jev-medicaid](https://github.com/brahmapsen/jev-medicaid) — inferred / other — ⭐0
