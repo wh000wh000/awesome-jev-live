@@ -12928,3 +12928,13 @@
 - `+` [AIGeeksGroup/JevBot](https://github.com/AIGeeksGroup/JevBot) — inferred / agent-tooling — ⭐0
 - `+` [Arbues/tesis1-jev-confidence](https://github.com/Arbues/tesis1-jev-confidence) — inferred / other — ⭐0
 - `+` [pabloiea1995/audiencia-youtube-jev](https://github.com/pabloiea1995/audiencia-youtube-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-21T23:31:50+08:00
+- 收录总数 **795**；本次更新新增 **7**
+- `+` [agentex-ai/SonicDecision](https://github.com/agentex-ai/SonicDecision) — inferred / community-sdk — ⭐51
+- `+` [Nanako0129/stingray](https://github.com/Nanako0129/stingray) — unverified / agent-tooling — ⭐12
+- `+` [WiktorB2004/llama-index-jev](https://github.com/WiktorB2004/llama-index-jev) — inferred / routing-guardrails — ⭐8
+- `+` [ItsAnhReal/jev-codex-hermes](https://github.com/ItsAnhReal/jev-codex-hermes) — inferred / community-sdk — ⭐1
+- `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
