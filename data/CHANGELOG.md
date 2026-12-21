@@ -12915,3 +12915,16 @@
 - `+` [satyapalsharma/lfm3-jev-intent-router](https://github.com/satyapalsharma/lfm3-jev-intent-router) — inferred / routing-guardrails — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
 - `+` [lesderid/maddy-jev-filter](https://github.com/lesderid/maddy-jev-filter) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-21T21:24:01+08:00
+- 收录总数 **791**；本次更新新增 **10**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐307
+- `+` [atoma-run/atoma](https://github.com/atoma-run/atoma) — inferred / agent-tooling — ⭐21
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐9
+- `+` [ant-intl/Shield-Jev-1.0](https://github.com/ant-intl/Shield-Jev-1.0) — observed / other — ⭐7
+- `+` [Hijanhv/jev-wrong-vs-right](https://github.com/Hijanhv/jev-wrong-vs-right) — inferred / evaluation — ⭐0
+- `+` [huntersenseirope/ofgkhx](https://github.com/huntersenseirope/ofgkhx) — observed / other — ⭐0
+- `+` [speedalchemistremain/syhxpt](https://github.com/speedalchemistremain/syhxpt) — observed / other — ⭐0
+- `+` [AIGeeksGroup/JevBot](https://github.com/AIGeeksGroup/JevBot) — inferred / agent-tooling — ⭐0
+- `+` [Arbues/tesis1-jev-confidence](https://github.com/Arbues/tesis1-jev-confidence) — inferred / other — ⭐0
+- `+` [pabloiea1995/audiencia-youtube-jev](https://github.com/pabloiea1995/audiencia-youtube-jev) — inferred / agent-tooling — ⭐0
