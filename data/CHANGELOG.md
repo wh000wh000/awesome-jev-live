@@ -12892,3 +12892,9 @@
 - 收录总数 **793**；本次更新新增 **2**
 - `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
 - `+` [JiaWeiXie/decision-enhanced-plugin](https://github.com/JiaWeiXie/decision-enhanced-plugin) — observed / agent-tooling — ⭐1
+
+## 2026-12-21T17:08:44+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [yushen100/wechat-jev-assistant](https://github.com/yushen100/wechat-jev-assistant) — inferred / other — ⭐20
+- `+` [Dino-Kupinic/blackrose](https://github.com/Dino-Kupinic/blackrose) — inferred / routing-guardrails — ⭐6
+- `+` [copyleftdev/jev-decision-lab](https://github.com/copyleftdev/jev-decision-lab) — inferred / evaluation — ⭐0
