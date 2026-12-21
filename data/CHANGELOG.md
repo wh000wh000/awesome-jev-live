@@ -12882,3 +12882,8 @@
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
 - `+` [Ed-gjd/jev-lab](https://github.com/Ed-gjd/jev-lab) — inferred / evaluation — ⭐0
 - `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
+
+## 2026-12-21T12:53:17+08:00
+- 收录总数 **797**；本次更新新增 **2**
+- `+` [lijiangcheng-cell/Jev-MC](https://github.com/lijiangcheng-cell/Jev-MC) — inferred / evaluation — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
