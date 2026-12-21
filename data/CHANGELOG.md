@@ -12887,3 +12887,8 @@
 - 收录总数 **797**；本次更新新增 **2**
 - `+` [lijiangcheng-cell/Jev-MC](https://github.com/lijiangcheng-cell/Jev-MC) — inferred / evaluation — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2026-12-21T14:59:56+08:00
+- 收录总数 **793**；本次更新新增 **2**
+- `+` [Monkeypox966/arxiv-jev-digest](https://github.com/Monkeypox966/arxiv-jev-digest) — inferred / research-models — ⭐2
+- `+` [JiaWeiXie/decision-enhanced-plugin](https://github.com/JiaWeiXie/decision-enhanced-plugin) — observed / agent-tooling — ⭐1
