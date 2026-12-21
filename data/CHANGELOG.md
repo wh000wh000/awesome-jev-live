@@ -12938,3 +12938,19 @@
 - `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
 - `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
 - `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
+
+## 2026-12-22T01:39:19+08:00
+- 收录总数 **795**；本次更新新增 **13**
+- `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐170
+- `+` [MarissaFamularo/citation-verifier](https://github.com/MarissaFamularo/citation-verifier) — unverified / agent-tooling — ⭐12
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10
+- `+` [KirtanUgreja/jev-mail](https://github.com/KirtanUgreja/jev-mail) — inferred / routing-guardrails — ⭐2
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [Jev 1.16: One small step for model number, one giant leap for prod](https://news.ycombinator.com/item?id=50992829) — observed / media-discussions — ⭐2
+- `+` [bitranox/btx-skill-jev-judge](https://github.com/bitranox/btx-skill-jev-judge) — inferred / community-sdk — ⭐1
+- `+` [CrossProductionSense/rlodpg](https://github.com/CrossProductionSense/rlodpg) — observed / apps-demos — ⭐0
+- `+` [vergeseniorshack/wuefmo](https://github.com/vergeseniorshack/wuefmo) — observed / apps-demos — ⭐0
+- `+` [dirnbauer/typo3-webcon-jev](https://github.com/dirnbauer/typo3-webcon-jev) — inferred / routing-guardrails — ⭐0
+- `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
+- `+` [vanch007/mlx-qwen-audio-jev](https://github.com/vanch007/mlx-qwen-audio-jev) — inferred / research-models — ⭐0
+- `+` [unclejobs-ai/jev-tripwire](https://github.com/unclejobs-ai/jev-tripwire) — inferred / agent-tooling — ⭐0
