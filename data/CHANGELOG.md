@@ -12869,3 +12869,9 @@
 ## 2026-12-21T06:35:05+08:00
 - 收录总数 **804**；本次更新新增 **1**
 - `+` [YuyaForest/JEV-Prompt-Injection-Guardian](https://github.com/YuyaForest/JEV-Prompt-Injection-Guardian) — inferred / evaluation — ⭐0
+
+## 2026-12-21T08:40:33+08:00
+- 收录总数 **800**；本次更新新增 **3**
+- `+` [inso1337/revl](https://github.com/inso1337/revl) — inferred / agent-tooling — ⭐9
+- `+` [shiiivvaam/jev-hub](https://github.com/shiiivvaam/jev-hub) — inferred / media-discussions — ⭐1
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
