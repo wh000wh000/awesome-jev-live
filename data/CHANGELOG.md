@@ -12966,3 +12966,8 @@
 - `+` [TimMikeladze/JevLang](https://github.com/TimMikeladze/JevLang) — inferred / agent-tooling — ⭐1
 - `+` [kshivashankarin/system-one-model-jev](https://github.com/kshivashankarin/system-one-model-jev) — observed / other — ⭐0
 - `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
+
+## 2026-12-22T05:52:19+08:00
+- 收录总数 **790**；本次更新新增 **2**
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐15
+- `+` [roma-vibe/jev-governor](https://github.com/roma-vibe/jev-governor) — inferred / agent-tooling — ⭐1
