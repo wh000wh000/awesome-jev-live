@@ -12898,3 +12898,20 @@
 - `+` [yushen100/wechat-jev-assistant](https://github.com/yushen100/wechat-jev-assistant) — inferred / other — ⭐20
 - `+` [Dino-Kupinic/blackrose](https://github.com/Dino-Kupinic/blackrose) — inferred / routing-guardrails — ⭐6
 - `+` [copyleftdev/jev-decision-lab](https://github.com/copyleftdev/jev-decision-lab) — inferred / evaluation — ⭐0
+
+## 2026-12-21T19:16:08+08:00
+- 收录总数 **800**；本次更新新增 **14**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Promethe-us/awesome-jev](https://github.com/Promethe-us/awesome-jev) — inferred / agent-tooling — ⭐138
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [gkrtjd99/Jev_Orchestration](https://github.com/gkrtjd99/Jev_Orchestration) — inferred / agent-tooling — ⭐1
+- `+` [sawa25/jev-core](https://github.com/sawa25/jev-core) — inferred / other — ⭐0
+- `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+- `+` [satyapalsharma/lfm3-jev-intent-router](https://github.com/satyapalsharma/lfm3-jev-intent-router) — inferred / routing-guardrails — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [lesderid/maddy-jev-filter](https://github.com/lesderid/maddy-jev-filter) — inferred / routing-guardrails — ⭐0
