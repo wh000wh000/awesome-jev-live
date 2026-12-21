@@ -12875,3 +12875,10 @@
 - `+` [inso1337/revl](https://github.com/inso1337/revl) — inferred / agent-tooling — ⭐9
 - `+` [shiiivvaam/jev-hub](https://github.com/shiiivvaam/jev-hub) — inferred / media-discussions — ⭐1
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-21T10:46:41+08:00
+- 收录总数 **797**；本次更新新增 **4**
+- `+` [twidtwid/jev-dronecam](https://github.com/twidtwid/jev-dronecam) — inferred / apps-demos — ⭐1
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [Ed-gjd/jev-lab](https://github.com/Ed-gjd/jev-lab) — inferred / evaluation — ⭐0
+- `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
