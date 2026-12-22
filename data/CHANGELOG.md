@@ -13052,3 +13052,10 @@
 - `+` [kxchia1/InsureJev](https://github.com/kxchia1/InsureJev) — inferred / other — ⭐0
 - `+` [CiroVilmer/jev-agent-router](https://github.com/CiroVilmer/jev-agent-router) — inferred / agent-tooling — ⭐0
 - `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
+
+## 2026-12-23T02:59:35+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [globalmpc/jev-router-effort](https://github.com/globalmpc/jev-router-effort) — inferred / routing-guardrails — ⭐17
+- `+` [hiyoku/jev-orc](https://github.com/hiyoku/jev-orc) — inferred / other — ⭐6
+- `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
+- `+` [cosmicstudentload/lproot](https://github.com/cosmicstudentload/lproot) — observed / apps-demos — ⭐0
