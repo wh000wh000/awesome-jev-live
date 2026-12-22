@@ -13026,3 +13026,11 @@
 - `+` [7hemas7er/jev-hooks](https://github.com/7hemas7er/jev-hooks) — inferred / agent-tooling — ⭐0
 - `+` [scallion7/jev-inspired-spam-triage](https://github.com/scallion7/jev-inspired-spam-triage) — inferred / routing-guardrails — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+
+## 2026-12-22T20:38:49+08:00
+- 收录总数 **793**；本次更新新增 **5**
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Danielxu0208/OmniVideo-Jev_ProjectPage](https://github.com/Danielxu0208/OmniVideo-Jev_ProjectPage) — inferred / apps-demos — ⭐0
+- `+` [SammySN-car/jev-deliberation-judge](https://github.com/SammySN-car/jev-deliberation-judge) — inferred / agent-tooling — ⭐0
