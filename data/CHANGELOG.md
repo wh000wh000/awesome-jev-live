@@ -12982,3 +12982,10 @@
 - `+` [SuperInstance/quilt-jev-toolkit-push](https://github.com/SuperInstance/quilt-jev-toolkit-push) — inferred / other — ⭐0
 - `+` [SuperInstance/quilt-cowboy-jev](https://github.com/SuperInstance/quilt-cowboy-jev) — inferred / community-sdk — ⭐0
 - `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-22T10:04:32+08:00
+- 收录总数 **789**；本次更新新增 **4**
+- `+` [keltokhy/jlink](https://github.com/keltokhy/jlink) — inferred / community-sdk — ⭐9
+- `+` [ndowler/jev-hr-router](https://github.com/ndowler/jev-hr-router) — inferred / routing-guardrails — ⭐0
+- `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
+- `+` [basi/typesafe-ai-php-client](https://github.com/basi/typesafe-ai-php-client) — observed / community-sdk — ⭐0
