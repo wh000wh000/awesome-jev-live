@@ -12993,3 +12993,15 @@
 ## 2026-12-22T12:10:28+08:00
 - 收录总数 **788**；本次更新新增 **1**
 - `+` [JackChoiJournal/project_zomboid_jev](https://github.com/JackChoiJournal/project_zomboid_jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-22T14:16:43+08:00
+- 收录总数 **792**；本次更新新增 **9**
+- `+` [hugues-vnsgn/jev-ios-bridge](https://github.com/hugues-vnsgn/jev-ios-bridge) — inferred / agent-tooling — ⭐3
+- `+` [nico2525nn/jev-trans](https://github.com/nico2525nn/jev-trans) — inferred / other — ⭐0
+- `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
+- `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-classify](https://github.com/deer-flow/deerflow-extension-jev-classify) — inferred / community-sdk — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-context](https://github.com/deer-flow/deerflow-extension-jev-context) — inferred / other — ⭐0
+- `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
+- `+` [ciretoehcona/clef-spam-detection](https://github.com/ciretoehcona/clef-spam-detection) — observed / other — ⭐0
+- `+` [wangromano/clef-spam-detection](https://github.com/wangromano/clef-spam-detection) — observed / other — ⭐0
