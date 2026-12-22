@@ -13041,3 +13041,14 @@
 - `+` [alexei-led/codex-router](https://github.com/alexei-led/codex-router) — inferred / community-sdk — ⭐4
 - `+` [Strands Decider v2: open, calibrated system one models](https://news.ycombinator.com/item?id=50643915) — observed / media-discussions — ⭐2
 - `+` [thanakijwanavit/cursor-jev](https://github.com/thanakijwanavit/cursor-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-23T00:52:40+08:00
+- 收录总数 **786**；本次更新新增 **8**
+- `+` [socai-io/jev-social](https://github.com/socai-io/jev-social) — inferred / community-sdk — ⭐249
+- `+` [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) — inferred / agent-tooling — ⭐107
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [ZephyrDeng/ego-jev](https://github.com/ZephyrDeng/ego-jev) — inferred / agent-tooling — ⭐19
+- `+` [RicardoZ-kisara/cyber-jev](https://github.com/RicardoZ-kisara/cyber-jev) — inferred / routing-guardrails — ⭐2
+- `+` [kxchia1/InsureJev](https://github.com/kxchia1/InsureJev) — inferred / other — ⭐0
+- `+` [CiroVilmer/jev-agent-router](https://github.com/CiroVilmer/jev-agent-router) — inferred / agent-tooling — ⭐0
+- `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
