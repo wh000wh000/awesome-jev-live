@@ -13034,3 +13034,10 @@
 - `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
 - `+` [Danielxu0208/OmniVideo-Jev_ProjectPage](https://github.com/Danielxu0208/OmniVideo-Jev_ProjectPage) — inferred / apps-demos — ⭐0
 - `+` [SammySN-car/jev-deliberation-judge](https://github.com/SammySN-car/jev-deliberation-judge) — inferred / agent-tooling — ⭐0
+
+## 2026-12-22T22:46:02+08:00
+- 收录总数 **783**；本次更新新增 **4**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐10
+- `+` [alexei-led/codex-router](https://github.com/alexei-led/codex-router) — inferred / community-sdk — ⭐4
+- `+` [Strands Decider v2: open, calibrated system one models](https://news.ycombinator.com/item?id=50643915) — observed / media-discussions — ⭐2
+- `+` [thanakijwanavit/cursor-jev](https://github.com/thanakijwanavit/cursor-jev) — inferred / agent-tooling — ⭐0
