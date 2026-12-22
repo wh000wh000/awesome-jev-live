@@ -13059,3 +13059,11 @@
 - `+` [hiyoku/jev-orc](https://github.com/hiyoku/jev-orc) — inferred / other — ⭐6
 - `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
 - `+` [cosmicstudentload/lproot](https://github.com/cosmicstudentload/lproot) — observed / apps-demos — ⭐0
+
+## 2026-12-23T05:05:42+08:00
+- 收录总数 **787**；本次更新新增 **5**
+- `+` [minorun365/jev-cloud-quiz](https://github.com/minorun365/jev-cloud-quiz) — inferred / community-sdk — ⭐2
+- `+` [danfry1/jev-triage](https://github.com/danfry1/jev-triage) — inferred / routing-guardrails — ⭐1
+- `+` [tavily-ai/tavily-jev-public](https://github.com/tavily-ai/tavily-jev-public) — inferred / apps-demos — ⭐1
+- `+` [citron/Jev2DMP](https://github.com/citron/Jev2DMP) — inferred / agent-tooling — ⭐0
+- `+` [all3n2601/jev-langgraph-router](https://github.com/all3n2601/jev-langgraph-router) — inferred / community-sdk — ⭐0
