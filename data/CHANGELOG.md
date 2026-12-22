@@ -12989,3 +12989,7 @@
 - `+` [ndowler/jev-hr-router](https://github.com/ndowler/jev-hr-router) — inferred / routing-guardrails — ⭐0
 - `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
 - `+` [basi/typesafe-ai-php-client](https://github.com/basi/typesafe-ai-php-client) — observed / community-sdk — ⭐0
+
+## 2026-12-22T12:10:28+08:00
+- 收录总数 **788**；本次更新新增 **1**
+- `+` [JackChoiJournal/project_zomboid_jev](https://github.com/JackChoiJournal/project_zomboid_jev) — inferred / agent-tooling — ⭐0
