@@ -13005,3 +13005,14 @@
 - `+` [deer-flow/deerflow-extension-jev-screening](https://github.com/deer-flow/deerflow-extension-jev-screening) — inferred / apps-demos — ⭐0
 - `+` [ciretoehcona/clef-spam-detection](https://github.com/ciretoehcona/clef-spam-detection) — observed / other — ⭐0
 - `+` [wangromano/clef-spam-detection](https://github.com/wangromano/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-22T16:24:31+08:00
+- 收录总数 **793**；本次更新新增 **8**
+- `+` [Mosi-AI/JevStream-RUA](https://github.com/Mosi-AI/JevStream-RUA) — inferred / other — ⭐38
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [inboxpraveen/Cleanframe](https://github.com/inboxpraveen/Cleanframe) — inferred / agent-tooling — ⭐6
+- `+` [MongLong0214/jev-gate](https://github.com/MongLong0214/jev-gate) — inferred / agent-tooling — ⭐4
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [duyet/aidr](https://github.com/duyet/aidr) — inferred / routing-guardrails — ⭐3
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
