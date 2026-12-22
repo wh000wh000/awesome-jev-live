@@ -13016,3 +13016,13 @@
 - `+` [duyet/aidr](https://github.com/duyet/aidr) — inferred / routing-guardrails — ⭐3
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
 - `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-22T18:32:29+08:00
+- 收录总数 **791**；本次更新新增 **7**
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [Hyper-AI-Lab/openclaw-jev](https://github.com/Hyper-AI-Lab/openclaw-jev) — inferred / community-sdk — ⭐1
+- `+` [DrGekoz/JevDive](https://github.com/DrGekoz/JevDive) — inferred / agent-tooling — ⭐1
+- `+` [fortemate/dicechess-bot-jev](https://github.com/fortemate/dicechess-bot-jev) — inferred / agent-tooling — ⭐0
+- `+` [7hemas7er/jev-hooks](https://github.com/7hemas7er/jev-hooks) — inferred / agent-tooling — ⭐0
+- `+` [scallion7/jev-inspired-spam-triage](https://github.com/scallion7/jev-inspired-spam-triage) — inferred / routing-guardrails — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
