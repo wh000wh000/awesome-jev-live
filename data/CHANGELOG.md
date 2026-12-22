@@ -12971,3 +12971,14 @@
 - 收录总数 **790**；本次更新新增 **2**
 - `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐15
 - `+` [roma-vibe/jev-governor](https://github.com/roma-vibe/jev-governor) — inferred / agent-tooling — ⭐1
+
+## 2026-12-22T07:57:56+08:00
+- 收录总数 **791**；本次更新新增 **8**
+- `+` [ursuciprian/reflex](https://github.com/ursuciprian/reflex) — inferred / community-sdk — ⭐5
+- `+` [SuperInstance/quilt-jev-toolkit](https://github.com/SuperInstance/quilt-jev-toolkit) — inferred / other — ⭐0
+- `+` [SuperInstance/cot-quilt](https://github.com/SuperInstance/cot-quilt) — observed / community-sdk — ⭐0
+- `+` [galfredevs/jev](https://github.com/galfredevs/jev) — inferred / agent-tooling — ⭐0
+- `+` [SuperInstance/quilt-jev-oracle](https://github.com/SuperInstance/quilt-jev-oracle) — inferred / other — ⭐0
+- `+` [SuperInstance/quilt-jev-toolkit-push](https://github.com/SuperInstance/quilt-jev-toolkit-push) — inferred / other — ⭐0
+- `+` [SuperInstance/quilt-cowboy-jev](https://github.com/SuperInstance/quilt-cowboy-jev) — inferred / community-sdk — ⭐0
+- `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
