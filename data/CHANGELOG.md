@@ -13067,3 +13067,12 @@
 - `+` [tavily-ai/tavily-jev-public](https://github.com/tavily-ai/tavily-jev-public) — inferred / apps-demos — ⭐1
 - `+` [citron/Jev2DMP](https://github.com/citron/Jev2DMP) — inferred / agent-tooling — ⭐0
 - `+` [all3n2601/jev-langgraph-router](https://github.com/all3n2601/jev-langgraph-router) — inferred / community-sdk — ⭐0
+
+## 2026-12-23T07:12:03+08:00
+- 收录总数 **787**；本次更新新增 **6**
+- `+` [waynesutton/ask-jev-ai](https://github.com/waynesutton/ask-jev-ai) — inferred / other — ⭐4
+- `+` [The first System One model for {struct}ured extraction](https://news.ycombinator.com/item?id=51014158) — observed / media-discussions — ⭐4
+- `+` [ngallodev-software/jev-decision-support](https://github.com/ngallodev-software/jev-decision-support) — inferred / agent-tooling — ⭐0
+- `+` [vilinski/jev-benchmarks](https://github.com/vilinski/jev-benchmarks) — inferred / evaluation — ⭐0
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
+- `+` [mdimamhosen/jev](https://github.com/mdimamhosen/jev) — inferred / community-sdk — ⭐0
