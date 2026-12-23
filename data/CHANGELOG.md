@@ -13076,3 +13076,10 @@
 - `+` [vilinski/jev-benchmarks](https://github.com/vilinski/jev-benchmarks) — inferred / evaluation — ⭐0
 - `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
 - `+` [mdimamhosen/jev](https://github.com/mdimamhosen/jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-23T09:17:40+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [RaulLazaro/jev-agent](https://github.com/RaulLazaro/jev-agent) — inferred / agent-tooling — ⭐0
+- `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
