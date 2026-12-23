@@ -13083,3 +13083,11 @@
 - `+` [RaulLazaro/jev-agent](https://github.com/RaulLazaro/jev-agent) — inferred / agent-tooling — ⭐0
 - `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-23T11:24:56+08:00
+- 收录总数 **787**；本次更新新增 **5**
+- `+` [vinilana/jev-gateway](https://github.com/vinilana/jev-gateway) — inferred / agent-tooling — ⭐326
+- `+` [hotdata-dev/datafusion-jev](https://github.com/hotdata-dev/datafusion-jev) — inferred / community-sdk — ⭐7
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [ShellMonster/huaxia-2048-jev](https://github.com/ShellMonster/huaxia-2048-jev) — inferred / apps-demos — ⭐0
+- `+` [peterzdhuang/audio-jev](https://github.com/peterzdhuang/audio-jev) — inferred / other — ⭐0

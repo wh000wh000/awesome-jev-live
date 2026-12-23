@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-23T09:17:40+08:00",
+ "generated_at": "2026-12-23T11:24:56+08:00",
  "total": 787,
- "new_this_tick": 4,
+ "new_this_tick": 5,
  "by_category": {
   "official-sdk": 6,
-  "community-sdk": 133,
+  "community-sdk": 134,
   "agent-tooling": 246,
-  "routing-guardrails": 58,
+  "routing-guardrails": 55,
   "evaluation": 79,
   "research-models": 57,
-  "apps-demos": 44,
+  "apps-demos": 46,
   "media-discussions": 75,
   "other": 89
  },
@@ -25,10 +25,10 @@
  },
  "by_language": {
   "Python": 331,
-  "TypeScript": 138,
-  "JavaScript": 81,
-  "Rust": 30,
-  "HTML": 28,
+  "TypeScript": 137,
+  "JavaScript": 80,
+  "Rust": 31,
+  "HTML": 29,
   "Jupyter": 17,
   "Go": 15,
   "C#": 8,
@@ -51,5 +51,5 @@
  "repos": 719,
  "models": 5,
  "discussions": 14,
- "total_stars": 186330
+ "total_stars": 186651
 }
