@@ -13128,3 +13128,10 @@
 - `+` [ColaPrinceCHEN/EMERGE-Jev](https://github.com/ColaPrinceCHEN/EMERGE-Jev) — inferred / apps-demos — ⭐0
 - `+` [tancy-920/jev-agentic-wiki](https://github.com/tancy-920/jev-agentic-wiki) — inferred / community-sdk — ⭐0
 - `+` [metalurg77/jev-nba-picks](https://github.com/metalurg77/jev-nba-picks) — inferred / research-models — ⭐0
+
+## 2026-12-23T19:55:01+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio) — inferred / agent-tooling — ⭐137
+- `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
+- `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / other — ⭐0
+- `+` [lioncitydevops/jev-momentum-radar](https://github.com/lioncitydevops/jev-momentum-radar) — inferred / other — ⭐0
