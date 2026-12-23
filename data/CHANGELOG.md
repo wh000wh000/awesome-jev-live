@@ -13156,3 +13156,10 @@
 - `+` [Spykoninho/trading-bot-jev](https://github.com/Spykoninho/trading-bot-jev) — inferred / apps-demos — ⭐3
 - `+` [Caph-dev/pi-jev-router](https://github.com/Caph-dev/pi-jev-router) — inferred / agent-tooling — ⭐1
 - `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-24T02:18:11+08:00
+- 收录总数 **787**；本次更新新增 **4**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [systemonedev/systemone-builder](https://github.com/systemonedev/systemone-builder) — unverified / evaluation — ⭐3
+- `+` [Kilerd/jev-labeler](https://github.com/Kilerd/jev-labeler) — inferred / other — ⭐0
+- `+` [gonulnazire/jev-whatsapp-asistani](https://github.com/gonulnazire/jev-whatsapp-asistani) — inferred / other — ⭐0
