@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:18:11+08:00",
+ "generated_at": "2026-12-24T04:24:21+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -768,7 +768,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-23T11:40:03Z"
+   "pushed_at": "2026-12-23T19:10:06Z"
   },
   "gh:OmniJev/OneJev": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T17:42:09Z"
+   "pushed_at": "2026-12-23T19:55:06Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1415,7 +1415,7 @@
     "videos": 1,
     "external": 0
    },
-   "pushed_at": "2026-12-22T16:48:21Z"
+   "pushed_at": "2026-12-23T19:24:48Z"
   },
   "gh:typesafe-ai/system-one-adapter-python": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T16:38:20Z"
+   "pushed_at": "2026-12-23T20:20:30Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -1622,7 +1622,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T17:54:44Z"
+   "pushed_at": "2026-12-23T20:15:55Z"
   },
   "gh:frodi-karlsson/onesie": {
    "bundled": false,
@@ -1735,7 +1735,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-19T15:06:48Z"
+   "pushed_at": "2026-12-23T18:35:00Z"
   },
   "gh:keeltrace/hermes-nerve": {
    "bundled": false,
@@ -7024,7 +7024,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T13:27:20Z"
+   "pushed_at": "2026-12-23T19:51:30Z"
   },
   "gh:caiovicentino/jev-risk-check-provider": {
    "bundled": true,
@@ -12034,26 +12034,6 @@
    },
    "pushed_at": "2026-09-29T17:56:31Z"
   },
-  "gh:hdaguerre/connection-scorer": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "https://raw.githubusercontent.com/hdaguerre/connection-scorer/main/docs/4-results.png",
-   "image_alt": "",
-   "image_source": "https://raw.githubusercontent.com/hdaguerre/connection-scorer/main/docs/4-results.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme+hotlink(license)",
-   "candidates": {
-    "images": 5,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-20T12:09:36Z"
-  },
   "gh:bishnu-dutta/system-one-model": {
    "bundled": false,
    "license_ok": false,
@@ -12113,26 +12093,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-20T05:06:46Z"
-  },
-  "gh:lirantal/discoprint": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "Apache-2.0",
-   "image": "media/lirantal--discoprint/f4fe25198b3532a6.png",
-   "image_alt": "lirantal/discoprint screenshot",
-   "image_source": "https://github.com/user-attachments/assets/4902e4a4-cc84-4180-b61f-bed6128ef5ce",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 3,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-20T07:37:39Z"
   },
   "gh:idlivada/JevGPT": {
    "bundled": false,
@@ -12232,7 +12192,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T17:50:24Z"
+   "pushed_at": "2026-12-23T20:19:58Z"
   },
   "gh:shiiivvaam/jev-hub": {
    "bundled": false,
@@ -12406,26 +12366,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-23T06:32:12Z"
-  },
-  "gh:Hijanhv/jev-wrong-vs-right": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-21T11:42:07Z"
   },
   "gh:huntersenseirope/ofgkhx": {
    "bundled": true,
@@ -12937,7 +12877,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T17:41:58Z"
+   "pushed_at": "2026-12-23T20:01:40Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -13118,7 +13058,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T14:23:15Z"
+   "pushed_at": "2026-12-23T18:45:14Z"
   },
   "gh:kxchia1/InsureJev": {
    "bundled": false,
@@ -13298,7 +13238,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-22T21:09:58Z"
+   "pushed_at": "2026-12-23T19:15:08Z"
   },
   "gh:RaulLazaro/jev-agent": {
    "bundled": false,
@@ -13613,7 +13553,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-23T09:12:26Z"
+   "pushed_at": "2026-12-23T19:19:28Z"
   },
   "gh:ColaPrinceCHEN/EMERGE-Jev": {
    "bundled": false,
@@ -13713,7 +13653,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T11:47:55Z"
+   "pushed_at": "2026-12-23T19:26:33Z"
   },
   "gh:Vicente-MD/jev-resilience": {
    "bundled": false,
@@ -13753,7 +13693,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T13:12:03Z"
+   "pushed_at": "2026-12-23T19:05:50Z"
   },
   "gh:globalmpc/jev-router-effort": {
    "bundled": true,
@@ -14088,8 +14028,28 @@
     "external": 0
    },
    "pushed_at": "2026-12-23T16:56:10Z"
+  },
+  "gh:hiyoku/jev-orc": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-23T19:05:16Z"
   }
  },
- "bundled_bytes": 165470767,
- "bundled_files": 255
+ "bundled_bytes": 164587260,
+ "bundled_files": 254
 }

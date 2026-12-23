@@ -13163,3 +13163,7 @@
 - `+` [systemonedev/systemone-builder](https://github.com/systemonedev/systemone-builder) — unverified / evaluation — ⭐3
 - `+` [Kilerd/jev-labeler](https://github.com/Kilerd/jev-labeler) — inferred / other — ⭐0
 - `+` [gonulnazire/jev-whatsapp-asistani](https://github.com/gonulnazire/jev-whatsapp-asistani) — inferred / other — ⭐0
+
+## 2026-12-24T04:24:20+08:00
+- 收录总数 **785**；本次更新新增 **1**
+- `+` [hiyoku/jev-orc](https://github.com/hiyoku/jev-orc) — inferred / other — ⭐6
