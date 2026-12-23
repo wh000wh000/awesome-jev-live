@@ -13108,3 +13108,11 @@
 - `+` [Amarel-Taylor-Scott/jev-and-jed-human-trafficking-benchmark](https://github.com/Amarel-Taylor-Scott/jev-and-jed-human-trafficking-benchmark) — inferred / routing-guardrails — ⭐0
 - `+` [unclejobs-ai/jev-tripwire](https://github.com/unclejobs-ai/jev-tripwire) — inferred / agent-tooling — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2026-12-23T15:40:04+08:00
+- 收录总数 **793**；本次更新新增 **5**
+- `+` [xenstar/ego-decision](https://github.com/xenstar/ego-decision) — observed / agent-tooling — ⭐1
+- `+` [Paktion/typesafejev](https://github.com/Paktion/typesafejev) — observed / community-sdk — ⭐0
+- `+` [Vajraaaang/jev-experimental-science](https://github.com/Vajraaaang/jev-experimental-science) — inferred / agent-tooling — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+- `+` [mzyazuan12/jev-kalshi-trader](https://github.com/mzyazuan12/jev-kalshi-trader) — inferred / research-models — ⭐0
