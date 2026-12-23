@@ -13146,3 +13146,13 @@
 - `+` [sh4i-yurei/jev-decision-layer](https://github.com/sh4i-yurei/jev-decision-layer) — inferred / community-sdk — ⭐0
 - `+` [Leipengpeng/JEV-Heart-Mentor](https://github.com/Leipengpeng/JEV-Heart-Mentor) — inferred / research-models — ⭐0
 - `+` [jmschnei/n4c-decision-broker](https://github.com/jmschnei/n4c-decision-broker) — observed / other — ⭐0
+
+## 2026-12-24T00:11:08+08:00
+- 收录总数 **790**；本次更新新增 **7**
+- `+` [BeatAPI/awesome-jev](https://github.com/BeatAPI/awesome-jev) — inferred / community-sdk — ⭐74
+- `+` [erkamyaman/jev-enforce](https://github.com/erkamyaman/jev-enforce) — inferred / agent-tooling — ⭐28
+- `+` [TrustifAI/typed_evals](https://github.com/TrustifAI/typed_evals) — observed / agent-tooling — ⭐20
+- `+` [albri/nxk](https://github.com/albri/nxk) — inferred / agent-tooling — ⭐4
+- `+` [Spykoninho/trading-bot-jev](https://github.com/Spykoninho/trading-bot-jev) — inferred / apps-demos — ⭐3
+- `+` [Caph-dev/pi-jev-router](https://github.com/Caph-dev/pi-jev-router) — inferred / agent-tooling — ⭐1
+- `+` [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev) — inferred / community-sdk — ⭐0
