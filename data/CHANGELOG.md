@@ -13167,3 +13167,7 @@
 ## 2026-12-24T04:24:20+08:00
 - 收录总数 **785**；本次更新新增 **1**
 - `+` [hiyoku/jev-orc](https://github.com/hiyoku/jev-orc) — inferred / other — ⭐6
+
+## 2026-12-24T06:31:34+08:00
+- 收录总数 **784**；本次更新新增 **1**
+- `+` [Natuworkguy/flash-jev](https://github.com/Natuworkguy/flash-jev) — observed / evaluation — ⭐0

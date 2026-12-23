@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:24:21+08:00",
+ "generated_at": "2026-12-24T06:31:35+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-23T15:01:17Z"
+   "pushed_at": "2026-12-23T21:02:41Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T19:55:06Z"
+   "pushed_at": "2026-12-23T22:25:11Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1415,7 +1415,7 @@
     "videos": 1,
     "external": 0
    },
-   "pushed_at": "2026-12-23T19:24:48Z"
+   "pushed_at": "2026-12-23T21:39:33Z"
   },
   "gh:typesafe-ai/system-one-adapter-python": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T20:20:30Z"
+   "pushed_at": "2026-12-23T22:23:12Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -1622,7 +1622,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T20:15:55Z"
+   "pushed_at": "2026-12-23T20:20:42Z"
   },
   "gh:frodi-karlsson/onesie": {
    "bundled": false,
@@ -2487,7 +2487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T09:20:27Z"
+   "pushed_at": "2026-12-23T22:16:42Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -3716,7 +3716,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-21T18:27:14Z"
+   "pushed_at": "2026-12-23T22:01:19Z"
   },
   "gh:mertkayacs/jevoss": {
    "bundled": true,
@@ -3737,7 +3737,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-22T08:46:47Z"
+   "pushed_at": "2026-12-23T22:01:10Z"
   },
   "gh:CosmoIknosLab/EarthJev": {
    "bundled": true,
@@ -4489,7 +4489,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-09-22T00:45:41Z"
+   "pushed_at": "2026-12-23T21:52:35Z"
   },
   "gh:Sac-Y/Jev-cu": {
    "bundled": false,
@@ -4803,7 +4803,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-18T13:34:45Z"
+   "pushed_at": "2026-12-23T22:01:28Z"
   },
   "gh:qbeka/jev-job-search": {
    "bundled": true,
@@ -6863,7 +6863,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T17:25:01Z"
+   "pushed_at": "2026-12-23T21:32:18Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -6984,7 +6984,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-22T19:26:17Z"
+   "pushed_at": "2026-12-23T21:05:37Z"
   },
   "gh:ZKeepCurious/jev-system-one-survey": {
    "bundled": false,
@@ -7166,7 +7166,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-18T17:00:47Z"
+   "pushed_at": "2026-12-23T21:55:52Z"
   },
   "gh:jevai-free/jev-ai-free": {
    "bundled": true,
@@ -7792,7 +7792,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T18:01:51Z"
+   "pushed_at": "2026-12-23T20:51:35Z"
   },
   "gh:watchmeship/jev-hook-grader": {
    "bundled": false,
@@ -11722,7 +11722,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-18T13:53:50Z"
+   "pushed_at": "2026-12-23T22:24:42Z"
   },
   "gh:majiayu000/awesome-jev": {
    "bundled": false,
@@ -12192,7 +12192,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T20:19:58Z"
+   "pushed_at": "2026-12-23T22:18:54Z"
   },
   "gh:shiiivvaam/jev-hub": {
    "bundled": false,
@@ -12477,7 +12477,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-21T16:00:54Z"
+   "pushed_at": "2026-12-23T21:53:46Z"
   },
   "gh:MarissaFamularo/citation-verifier": {
    "bundled": false,
@@ -12938,26 +12938,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-22T08:52:03Z"
-  },
-  "gh:Danielxu0208/OmniVideo-Jev_ProjectPage": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-22T11:07:33Z"
   },
   "gh:alexei-led/codex-router": {
    "bundled": false,
@@ -13615,26 +13595,6 @@
    },
    "pushed_at": "2026-12-23T14:03:44Z"
   },
-  "gh:lioncitydevops/jev-momentum-radar": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-23T10:12:14Z"
-  },
   "gh:Vajraaaang/jev-context-compactor": {
    "bundled": false,
    "license_ok": true,
@@ -13649,11 +13609,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 0,
+    "images": 2,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T19:26:33Z"
+   "pushed_at": "2026-12-23T21:11:48Z"
   },
   "gh:Vicente-MD/jev-resilience": {
    "bundled": false,
@@ -13693,7 +13653,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T19:05:50Z"
+   "pushed_at": "2026-12-23T20:26:55Z"
   },
   "gh:globalmpc/jev-router-effort": {
    "bundled": true,
@@ -14048,6 +14008,26 @@
     "external": 0
    },
    "pushed_at": "2026-12-23T19:05:16Z"
+  },
+  "gh:Natuworkguy/flash-jev": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-23T20:23:42Z"
   }
  },
  "bundled_bytes": 164587260,
