@@ -13135,3 +13135,14 @@
 - `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
 - `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / other — ⭐0
 - `+` [lioncitydevops/jev-momentum-radar](https://github.com/lioncitydevops/jev-momentum-radar) — inferred / other — ⭐0
+
+## 2026-12-23T22:02:47+08:00
+- 收录总数 **789**；本次更新新增 **8**
+- `+` [jiwidi/jiwo](https://github.com/jiwidi/jiwo) — unverified / evaluation — ⭐329
+- `+` [globalmpc/jev-router-effort](https://github.com/globalmpc/jev-router-effort) — inferred / routing-guardrails — ⭐17
+- `+` [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit) — inferred / evaluation — ⭐15
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐12
+- `+` [0xArx/jevegis](https://github.com/0xArx/jevegis) — unverified / routing-guardrails — ⭐4
+- `+` [sh4i-yurei/jev-decision-layer](https://github.com/sh4i-yurei/jev-decision-layer) — inferred / community-sdk — ⭐0
+- `+` [Leipengpeng/JEV-Heart-Mentor](https://github.com/Leipengpeng/JEV-Heart-Mentor) — inferred / research-models — ⭐0
+- `+` [jmschnei/n4c-decision-broker](https://github.com/jmschnei/n4c-decision-broker) — observed / other — ⭐0
