@@ -13201,3 +13201,11 @@
 - `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
 - `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
 - `+` [babaksongdo/clef-spam-detection](https://github.com/babaksongdo/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-24T15:02:45+08:00
+- 收录总数 **781**；本次更新新增 **5**
+- `+` [Cernanto/cernanto](https://github.com/Cernanto/cernanto) — inferred / agent-tooling — ⭐25
+- `+` [gilljon/typesafe-ai-rs](https://github.com/gilljon/typesafe-ai-rs) — unverified / community-sdk — ⭐8
+- `+` [HikaruEgashira/jev-algorithms](https://github.com/HikaruEgashira/jev-algorithms) — inferred / evaluation — ⭐0
+- `+` [nadirblazesoar/ecfrdq](https://github.com/nadirblazesoar/ecfrdq) — observed / apps-demos — ⭐0
+- `+` [ChenZihua-cn/spinJev](https://github.com/ChenZihua-cn/spinJev) — inferred / agent-tooling — ⭐0
