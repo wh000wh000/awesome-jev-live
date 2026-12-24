@@ -13299,3 +13299,8 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Ryanmitchell-web3/clef-spam-detection](https://github.com/Ryanmitchell-web3/clef-spam-detection) — observed / other — ⭐1
 - `+` [snowu/jev-fighter](https://github.com/snowu/jev-fighter) — inferred / other — ⭐0
+
+## 2026-12-25T05:54:16+08:00
+- 收录总数 **786**；本次更新新增 **2**
+- `+` [ljt019/tusk](https://github.com/ljt019/tusk) — unverified / other — ⭐3
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
