@@ -13189,3 +13189,15 @@
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
 - `+` [efracodes/tool-jev](https://github.com/efracodes/tool-jev) — inferred / community-sdk — ⭐0
 - `+` [Tencent-AIPD/llm2jev-sdd](https://github.com/Tencent-AIPD/llm2jev-sdd) — inferred / research-models — ⭐0
+
+## 2026-12-24T12:55:35+08:00
+- 收录总数 **791**；本次更新新增 **9**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
+- `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
+- `+` [babaksongdo/clef-spam-detection](https://github.com/babaksongdo/clef-spam-detection) — observed / other — ⭐0
