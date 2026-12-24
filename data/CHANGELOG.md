@@ -13269,3 +13269,10 @@
 - `+` [soderlind/jev-mail-triage](https://github.com/soderlind/jev-mail-triage) — inferred / routing-guardrails — ⭐0
 - `+` [raniellimontagna/jev-guard-mcp](https://github.com/raniellimontagna/jev-guard-mcp) — inferred / agent-tooling — ⭐0
 - `+` [fully356/JevAssistant-iOS](https://github.com/fully356/JevAssistant-iOS) — inferred / apps-demos — ⭐0
+
+## 2026-12-25T01:40:21+08:00
+- 收录总数 **793**；本次更新新增 **4**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐12
+- `+` [PerryLink/llm-jev-laya-bench](https://github.com/PerryLink/llm-jev-laya-bench) — inferred / evaluation — ⭐5
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
