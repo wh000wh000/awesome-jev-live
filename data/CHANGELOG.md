@@ -13250,3 +13250,22 @@
 - `+` [ant-intl/Shield-Jev-1.0-27B](https://huggingface.co/ant-intl/Shield-Jev-1.0-27B) — observed / research-models — ⭐0
 - `+` [ant-intl/Shield-Jev-1.0-9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) — observed / research-models — ⭐0
 - `+` [xuls0801/sf-jev-vl](https://huggingface.co/xuls0801/sf-jev-vl) — observed / research-models — ⭐0
+
+## 2026-12-24T23:33:39+08:00
+- 收录总数 **810**；本次更新新增 **16**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [HorusJiang/dsh-jev-tools](https://github.com/HorusJiang/dsh-jev-tools) — inferred / agent-tooling — ⭐13
+- `+` [sanamhub/typesafe-dotnet](https://github.com/sanamhub/typesafe-dotnet) — inferred / community-sdk — ⭐6
+- `+` [inboxpraveen/Cleanframe](https://github.com/inboxpraveen/Cleanframe) — inferred / agent-tooling — ⭐6
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [soderlind/jev-comment-triage](https://github.com/soderlind/jev-comment-triage) — inferred / agent-tooling — ⭐4
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Decision Index 0.2.1 – 70 open reproductions of TypeSafe Jev's "Decision Model"](https://news.ycombinator.com/item?id=49934879) — observed / media-discussions — ⭐4
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- `+` [Startup TypeSafe AI's Jev Model Sparks Copycats, Talk of LLM Alternatives](https://news.ycombinator.com/item?id=49951597) — observed / media-discussions — ⭐2
+- `+` [Strands Decider v2: open, calibrated system one models](https://news.ycombinator.com/item?id=50643915) — observed / media-discussions — ⭐2
+- `+` [4esv/jev-eval](https://github.com/4esv/jev-eval) — inferred / routing-guardrails — ⭐1
+- `+` [soderlind/jev-mail-triage](https://github.com/soderlind/jev-mail-triage) — inferred / routing-guardrails — ⭐0
+- `+` [raniellimontagna/jev-guard-mcp](https://github.com/raniellimontagna/jev-guard-mcp) — inferred / agent-tooling — ⭐0
+- `+` [fully356/JevAssistant-iOS](https://github.com/fully356/JevAssistant-iOS) — inferred / apps-demos — ⭐0
