@@ -13209,3 +13209,14 @@
 - `+` [HikaruEgashira/jev-algorithms](https://github.com/HikaruEgashira/jev-algorithms) — inferred / evaluation — ⭐0
 - `+` [nadirblazesoar/ecfrdq](https://github.com/nadirblazesoar/ecfrdq) — observed / apps-demos — ⭐0
 - `+` [ChenZihua-cn/spinJev](https://github.com/ChenZihua-cn/spinJev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-24T17:10:18+08:00
+- 收录总数 **787**；本次更新新增 **8**
+- `+` [Kevthetech143/super-jev](https://github.com/Kevthetech143/super-jev) — inferred / other — ⭐15
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [serrynaimo/stunning-md](https://github.com/serrynaimo/stunning-md) — inferred / other — ⭐5
+- `+` [ldc861117/jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) — inferred / agent-tooling — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / other — ⭐0
+- `+` [peterzdhuang/audio-jev](https://github.com/peterzdhuang/audio-jev) — inferred / other — ⭐0
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
+- `+` [kimlahcona/clef-spam-detection](https://github.com/kimlahcona/clef-spam-detection) — observed / other — ⭐0
