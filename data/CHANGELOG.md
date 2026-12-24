@@ -13230,3 +13230,23 @@
 - `+` [netcode001/jev](https://github.com/netcode001/jev) — inferred / apps-demos — ⭐0
 - `+` [Tiger-zzZ/jev-gold](https://github.com/Tiger-zzZ/jev-gold) — inferred / evaluation — ⭐0
 - `+` [Jingwei-dev99/MiniSkydive-Jev](https://github.com/Jingwei-dev99/MiniSkydive-Jev) — inferred / research-models — ⭐0
+
+## 2026-12-24T21:26:54+08:00
+- 收录总数 **800**；本次更新新增 **17**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [ajanm007/jevrag](https://github.com/ajanm007/jevrag) — inferred / routing-guardrails — ⭐9
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [2skr1996-cloud/kira-ai-plugin-multi-decision](https://github.com/2skr1996-cloud/kira-ai-plugin-multi-decision) — unverified / agent-tooling — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [eshitakundu/jev-flow](https://github.com/eshitakundu/jev-flow) — inferred / agent-tooling — ⭐1
+- `+` [campossrg/mario-speed-run-jev](https://github.com/campossrg/mario-speed-run-jev) — inferred / apps-demos — ⭐0
+- `+` [ggufvault/Shield-Jev-1.0-9B-i1-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-i1-GGUF) — observed / research-models — ⭐0
+- `+` [ggufvault/Shield-Jev-1.0-9B-GGUF](https://huggingface.co/ggufvault/Shield-Jev-1.0-9B-GGUF) — observed / research-models — ⭐0
+- `+` [ant-intl/Shield-Jev-1.0-27B](https://huggingface.co/ant-intl/Shield-Jev-1.0-27B) — observed / research-models — ⭐0
+- `+` [ant-intl/Shield-Jev-1.0-9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) — observed / research-models — ⭐0
+- `+` [xuls0801/sf-jev-vl](https://huggingface.co/xuls0801/sf-jev-vl) — observed / research-models — ⭐0
