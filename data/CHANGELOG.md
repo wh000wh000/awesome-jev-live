@@ -13220,3 +13220,13 @@
 - `+` [peterzdhuang/audio-jev](https://github.com/peterzdhuang/audio-jev) — inferred / other — ⭐0
 - `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
 - `+` [kimlahcona/clef-spam-detection](https://github.com/kimlahcona/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-24T19:19:55+08:00
+- 收录总数 **786**；本次更新新增 **7**
+- `+` [StartLuxLabs/StartLux-Prism](https://github.com/StartLuxLabs/StartLux-Prism) — unverified / community-sdk — ⭐494
+- `+` [DataZooDE/anofox-decide](https://github.com/DataZooDE/anofox-decide) — unverified / agent-tooling — ⭐4
+- `+` [nedzen/jev-terminal-browser-driver](https://github.com/nedzen/jev-terminal-browser-driver) — inferred / agent-tooling — ⭐1
+- `+` [ajaman190/lumen](https://github.com/ajaman190/lumen) — observed / community-sdk — ⭐1
+- `+` [netcode001/jev](https://github.com/netcode001/jev) — inferred / apps-demos — ⭐0
+- `+` [Tiger-zzZ/jev-gold](https://github.com/Tiger-zzZ/jev-gold) — inferred / evaluation — ⭐0
+- `+` [Jingwei-dev99/MiniSkydive-Jev](https://github.com/Jingwei-dev99/MiniSkydive-Jev) — inferred / research-models — ⭐0
