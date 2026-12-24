@@ -13171,3 +13171,13 @@
 ## 2026-12-24T06:31:34+08:00
 - 收录总数 **784**；本次更新新增 **1**
 - `+` [Natuworkguy/flash-jev](https://github.com/Natuworkguy/flash-jev) — observed / evaluation — ⭐0
+
+## 2026-12-24T08:37:58+08:00
+- 收录总数 **788**；本次更新新增 **7**
+- `+` [docwilde/doxa](https://github.com/docwilde/doxa) — inferred / community-sdk — ⭐4
+- `+` [AlexBzal/jev-guard](https://github.com/AlexBzal/jev-guard) — inferred / agent-tooling — ⭐0
+- `+` [veermshah/jev-support-desk](https://github.com/veermshah/jev-support-desk) — inferred / routing-guardrails — ⭐0
+- `+` [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) — inferred / other — ⭐0
+- `+` [amapara27/jev-pilot](https://github.com/amapara27/jev-pilot) — inferred / other — ⭐0
+- `+` [gdsmith1/jev-playlist-bucketer](https://github.com/gdsmith1/jev-playlist-bucketer) — inferred / other — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
