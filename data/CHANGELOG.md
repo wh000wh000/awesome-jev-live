@@ -13349,3 +13349,11 @@
 - `+` [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) — unverified / agent-tooling — ⭐41
 - `+` [shinpr/jev-reranker](https://github.com/shinpr/jev-reranker) — inferred / community-sdk — ⭐4
 - `+` [atharvb7/proofgate](https://github.com/atharvb7/proofgate) — unverified / agent-tooling — ⭐3
+
+## 2026-12-25T16:32:50+08:00
+- 收录总数 **780**；本次更新新增 **5**
+- `+` [ZeroTang05/Situation-Puzzle](https://github.com/ZeroTang05/Situation-Puzzle) — inferred / apps-demos — ⭐25
+- `+` [inclusionAI/cyber-jev-bench](https://github.com/inclusionAI/cyber-jev-bench) — inferred / evaluation — ⭐11
+- `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
+- `+` [camilothomas/jev-runway](https://github.com/camilothomas/jev-runway) — inferred / community-sdk — ⭐0
+- `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / routing-guardrails — ⭐0
