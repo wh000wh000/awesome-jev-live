@@ -13310,3 +13310,7 @@
 - `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐25
 - `+` [hemanth/jev-chess](https://github.com/hemanth/jev-chess) — inferred / evaluation — ⭐3
 - `+` [thanhauco/jev-prompt-injection-detect](https://github.com/thanhauco/jev-prompt-injection-detect) — inferred / other — ⭐0
+
+## 2026-12-25T10:09:24+08:00
+- 收录总数 **780**；本次更新新增 **1**
+- `+` [mraburke64/clef-spam-detection](https://github.com/mraburke64/clef-spam-detection) — observed / other — ⭐0
