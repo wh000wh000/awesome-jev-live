@@ -13304,3 +13304,9 @@
 - 收录总数 **786**；本次更新新增 **2**
 - `+` [ljt019/tusk](https://github.com/ljt019/tusk) — unverified / other — ⭐3
 - `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
+
+## 2026-12-25T08:03:06+08:00
+- 收录总数 **781**；本次更新新增 **3**
+- `+` [mas-bandwidth/nova-sprint](https://github.com/mas-bandwidth/nova-sprint) — inferred / agent-tooling — ⭐25
+- `+` [hemanth/jev-chess](https://github.com/hemanth/jev-chess) — inferred / evaluation — ⭐3
+- `+` [thanhauco/jev-prompt-injection-detect](https://github.com/thanhauco/jev-prompt-injection-detect) — inferred / other — ⭐0
