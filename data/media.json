@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:15:53+08:00",
+ "generated_at": "2026-12-25T14:24:44+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-25T01:58:43Z"
+   "pushed_at": "2026-12-25T06:14:51Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -386,7 +386,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T20:05:23Z"
+   "pushed_at": "2026-12-25T05:52:40Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -840,7 +840,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-24T11:41:48Z"
+   "pushed_at": "2026-12-25T04:24:54Z"
   },
   "gh:eulogik/nirnay": {
    "bundled": true,
@@ -900,7 +900,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T22:49:00Z"
+   "pushed_at": "2026-12-25T05:54:18Z"
   },
   "gh:AnotiaWang/awesome-decision-models": {
    "bundled": false,
@@ -1006,7 +1006,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T04:04:41Z"
+   "pushed_at": "2026-12-25T06:11:08Z"
   },
   "gh:clouatre-labs/decisions-judge-mcp": {
    "bundled": true,
@@ -1027,7 +1027,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-21T18:43:26Z"
+   "pushed_at": "2026-12-25T05:56:34Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T03:22:45Z"
+   "pushed_at": "2026-12-25T05:53:47Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -1655,7 +1655,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-24T23:03:48Z"
+   "pushed_at": "2026-12-25T05:44:12Z"
   },
   "gh:jkudish/jev-mcp": {
    "bundled": false,
@@ -2802,7 +2802,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-20T09:43:27Z"
+   "pushed_at": "2026-12-25T04:38:45Z"
   },
   "gh:Nisaka520/JevIntent": {
    "bundled": false,
@@ -3123,7 +3123,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 2 (0.5 MB)",
-   "pushed_at": "2026-12-25T04:07:12Z"
+   "pushed_at": "2026-12-25T06:17:05Z"
   },
   "gh:mars-tw/jev-trading-command-center": {
    "bundled": true,
@@ -4368,7 +4368,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T23:50:24Z"
+   "pushed_at": "2026-12-25T05:47:22Z"
   },
   "gh:Yinsongxu/LLM2Jev": {
    "bundled": true,
@@ -4997,7 +4997,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-22T06:08:28Z"
+   "pushed_at": "2026-12-25T05:20:05Z"
   },
   "gh:coo-quack/jev-pii-checker": {
    "bundled": false,
@@ -5583,7 +5583,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T03:10:42Z"
+   "pushed_at": "2026-12-25T04:14:00Z"
   },
   "gh:Avinash-jetwani/jevmem": {
    "bundled": true,
@@ -6884,7 +6884,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T10:38:12Z"
+   "pushed_at": "2026-12-25T06:02:13Z"
   },
   "gh:BrendanH18/OpenStreetDrive": {
    "bundled": true,
@@ -6925,26 +6925,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-03T06:18:33Z"
-  },
-  "gh:caiovicentino/jev-risk-check-provider": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/caiovicentino--jev-risk-check-provider/267a82389b482a2f.jpg",
-   "image_alt": "caiovicentino/jev-risk-check-provider screenshot",
-   "image_source": "https://i.ytimg.com/vi/MCOWk7nh5r8/hqdefault.jpg",
-   "video": {
-    "state": "external",
-    "src": "https://youtu.be/MCOWk7nh5r8",
-    "poster": "media/caiovicentino--jev-risk-check-provider/267a82389b482a2f.jpg"
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 1,
-    "videos": 0,
-    "external": 1
-   },
-   "pushed_at": "2026-12-24T12:27:28Z"
   },
   "gh:hyfine/decision-prism": {
    "bundled": false,
@@ -7711,7 +7691,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T14:59:55Z"
+   "pushed_at": "2026-12-25T04:29:08Z"
   },
   "gh:taylor-giles/SystemOne-Assist": {
    "bundled": false,
@@ -11633,7 +11613,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T04:03:04Z"
+   "pushed_at": "2026-12-25T06:10:46Z"
   },
   "gh:JiaWeiXie/decision-enhanced-plugin": {
    "bundled": false,
@@ -12198,7 +12178,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T04:11:37Z"
+   "pushed_at": "2026-12-25T06:09:24Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -12218,7 +12198,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T00:14:17Z"
+   "pushed_at": "2026-12-25T05:47:34Z"
   },
   "gh:DrGekoz/JevDive": {
    "bundled": true,
@@ -12581,7 +12561,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-22T23:06:35Z"
+   "pushed_at": "2026-12-25T05:23:59Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -13124,11 +13104,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 0,
+    "images": 1,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T08:24:07Z"
+   "pushed_at": "2026-12-25T05:19:38Z"
   },
   "gh:kimlahcona/clef-spam-detection": {
    "bundled": false,
@@ -13936,9 +13916,69 @@
     "videos": 0,
     "external": 1
    },
-   "pushed_at": "2026-12-25T03:39:36Z"
+   "pushed_at": "2026-12-25T05:48:06Z"
+  },
+  "gh:shinpr/jev-reranker": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/shinpr--jev-reranker/800a4587b96312fa.jpg",
+   "image_alt": "shinpr/jev-reranker screenshot",
+   "image_source": "https://raw.githubusercontent.com/shinpr/jev-reranker/main/assets/banner.jpg",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T04:54:49Z"
+  },
+  "gh:gogoymh/git-ontology-agent": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/gogoymh--git-ontology-agent/6af7978590292d5e.png",
+   "image_alt": "gogoymh/git-ontology-agent screenshot",
+   "image_source": "https://raw.githubusercontent.com/gogoymh/git-ontology-agent/main/docs/assets/banner.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 2,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T06:12:17Z"
+  },
+  "gh:atharvb7/proofgate": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T04:15:45Z"
   }
  },
- "bundled_bytes": 169197911,
- "bundled_files": 256
+ "bundled_bytes": 170388064,
+ "bundled_files": 257
 }

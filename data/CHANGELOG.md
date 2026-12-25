@@ -13343,3 +13343,9 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
 - …另有 3 条新增
+
+## 2026-12-25T14:24:42+08:00
+- 收录总数 **781**；本次更新新增 **3**
+- `+` [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) — unverified / agent-tooling — ⭐41
+- `+` [shinpr/jev-reranker](https://github.com/shinpr/jev-reranker) — inferred / community-sdk — ⭐4
+- `+` [atharvb7/proofgate](https://github.com/atharvb7/proofgate) — unverified / agent-tooling — ⭐3
