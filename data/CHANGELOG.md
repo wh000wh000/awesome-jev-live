@@ -13365,3 +13365,8 @@
 - `+` [saberfazliahmadi/clinguard-laya-rag](https://github.com/saberfazliahmadi/clinguard-laya-rag) — unverified / evaluation — ⭐5
 - `+` [alitrack/jev-clone](https://github.com/alitrack/jev-clone) — inferred / evaluation — ⭐1
 - `+` [STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide) — observed / agent-tooling — ⭐0
+
+## 2026-12-25T20:47:51+08:00
+- 收录总数 **779**；本次更新新增 **2**
+- `+` [Foreverwonder/jev-disk-mvp](https://github.com/Foreverwonder/jev-disk-mvp) — inferred / agent-tooling — ⭐0
+- `+` [inematds/decisions-jev](https://github.com/inematds/decisions-jev) — inferred / other — ⭐0
