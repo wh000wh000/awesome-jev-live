@@ -13391,3 +13391,13 @@
 - `+` [Startup TypeSafe AI's Jev Model Sparks Copycats, Talk of LLM Alternatives](https://news.ycombinator.com/item?id=49951597) — observed / media-discussions — ⭐2
 - `+` [ai-freer/jev-feishu](https://github.com/ai-freer/jev-feishu) — inferred / other — ⭐0
 - `+` [alexandresm0581-ux/Arena-Jev-vs-Laya](https://github.com/alexandresm0581-ux/Arena-Jev-vs-Laya) — inferred / apps-demos — ⭐0
+
+## 2026-12-26T05:40:13+08:00
+- 收录总数 **776**；本次更新新增 **7**
+- `+` [Jev 1.16](https://news.ycombinator.com/item?id=51052794) — observed / media-discussions — ⭐93
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐12
+- `+` [YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin) — inferred / agent-tooling — ⭐1
+- `+` [kitepon/jev-bookmarks](https://github.com/kitepon/jev-bookmarks) — inferred / community-sdk — ⭐1
+- `+` [jblack541-sketch/agent-guard-jev](https://github.com/jblack541-sketch/agent-guard-jev) — inferred / agent-tooling — ⭐0
+- `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
+- `+` [ezequielcutin/jev-color-canvas](https://github.com/ezequielcutin/jev-color-canvas) — inferred / other — ⭐0
