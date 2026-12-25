@@ -13357,3 +13357,11 @@
 - `+` [elanthus/news-briefing](https://github.com/elanthus/news-briefing) — inferred / community-sdk — ⭐4
 - `+` [camilothomas/jev-runway](https://github.com/camilothomas/jev-runway) — inferred / community-sdk — ⭐0
 - `+` [Palmkonde/jev-experiment](https://github.com/Palmkonde/jev-experiment) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-25T18:40:13+08:00
+- 收录总数 **780**；本次更新新增 **5**
+- `+` [bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio) — inferred / agent-tooling — ⭐138
+- `+` [taoszhang/JevAgent](https://github.com/taoszhang/JevAgent) — inferred / agent-tooling — ⭐10
+- `+` [saberfazliahmadi/clinguard-laya-rag](https://github.com/saberfazliahmadi/clinguard-laya-rag) — unverified / evaluation — ⭐5
+- `+` [alitrack/jev-clone](https://github.com/alitrack/jev-clone) — inferred / evaluation — ⭐1
+- `+` [STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide) — observed / agent-tooling — ⭐0

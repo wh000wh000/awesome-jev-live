@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:32:52+08:00",
+ "generated_at": "2026-12-25T18:40:15+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -386,7 +386,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T08:12:38Z"
+   "pushed_at": "2026-12-25T10:14:45Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -546,7 +546,7 @@
     "videos": 0,
     "external": 40
    },
-   "pushed_at": "2026-12-24T08:57:22Z"
+   "pushed_at": "2026-12-25T09:07:38Z"
   },
   "gh:rhc98/awesome-jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T08:17:38Z"
+   "pushed_at": "2026-12-25T09:40:48Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -3123,7 +3123,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 2 (0.5 MB)",
-   "pushed_at": "2026-12-25T08:02:26Z"
+   "pushed_at": "2026-12-25T09:03:11Z"
   },
   "gh:mars-tw/jev-trading-command-center": {
    "bundled": true,
@@ -3716,7 +3716,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T14:39:31Z"
+   "pushed_at": "2026-12-25T09:29:49Z"
   },
   "gh:mertkayacs/jevoss": {
    "bundled": true,
@@ -3737,7 +3737,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T22:01:10Z"
+   "pushed_at": "2026-12-25T09:29:44Z"
   },
   "gh:CosmoIknosLab/EarthJev": {
    "bundled": true,
@@ -5583,7 +5583,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T06:54:20Z"
+   "pushed_at": "2026-12-25T09:04:19Z"
   },
   "gh:Avinash-jetwani/jevmem": {
    "bundled": true,
@@ -7160,7 +7160,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T08:55:16Z"
+   "pushed_at": "2026-12-25T10:20:57Z"
   },
   "gh:ronisaguey-ux/Laya-jev-mcp": {
    "bundled": false,
@@ -9770,7 +9770,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T08:21:34Z"
+   "pushed_at": "2026-12-25T09:43:50Z"
   },
   "gh:MrKyaw/CognitiveMirror-Jev-MCP": {
    "bundled": true,
@@ -10408,26 +10408,6 @@
    },
    "pushed_at": "2026-12-23T01:32:22Z"
   },
-  "gh:Nixz0824/rag-jev": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/nixz0824--rag-jev/9be1e2ed8e52dd1d.png",
-   "image_alt": "Nixz0824/rag-jev screenshot",
-   "image_source": "https://raw.githubusercontent.com/Nixz0824/rag-jev/main/docs/screenshots/ask.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 6,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-15T11:23:03Z"
-  },
   "gh:xartifact/x-herald": {
    "bundled": false,
    "license_ok": true,
@@ -11023,27 +11003,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-17T13:50:01Z"
-  },
-  "gh:ThinkFlowLab/system1-agents": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "Apache-2.0",
-   "image": "media/thinkflowlab--system1-agents/d76489077a0c2edf.png",
-   "image_alt": "ThinkFlowLab/system1-agents screenshot",
-   "image_source": "https://raw.githubusercontent.com/ThinkFlowLab/system1-agents/main/docs/assets/logos/system1-agents.png",
-   "video": {
-    "state": "animated",
-    "src": "media/thinkflowlab--system1-agents/c23bebe982e9aa4d.gif",
-    "poster": "",
-    "source_url": "https://raw.githubusercontent.com/ThinkFlowLab/system1-agents/main/docs/assets/stay-tuned.gif"
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 10,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-16T11:46:14Z"
   },
   "gh:HappyHackingSpace/jev": {
    "bundled": false,
@@ -12158,7 +12117,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T06:47:24Z"
+   "pushed_at": "2026-12-25T09:58:56Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -12178,7 +12137,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T05:47:34Z"
+   "pushed_at": "2026-12-25T09:57:40Z"
   },
   "gh:DrGekoz/JevDive": {
    "bundled": true,
@@ -12299,7 +12258,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T07:47:03Z"
+   "pushed_at": "2026-12-25T08:34:06Z"
   },
   "gh:aj4348-eng/mpsif-fi-jev": {
    "bundled": false,
@@ -12541,7 +12500,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T08:27:58Z"
+   "pushed_at": "2026-12-25T09:19:36Z"
   },
   "gh:AskTheWay/dsh-jev-interceptor": {
    "bundled": true,
@@ -12593,7 +12552,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-25T07:16:35Z"
+   "pushed_at": "2026-12-25T09:15:00Z"
   },
   "gh:ColaPrinceCHEN/EMERGE-Jev": {
    "bundled": false,
@@ -12856,26 +12815,6 @@
    },
    "pushed_at": "2026-12-24T16:10:06Z"
   },
-  "gh:jadeforrest/jev-utilities": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-23T23:08:17Z"
-  },
   "gh:erik-hedstrom/loadout": {
    "bundled": false,
    "license_ok": true,
@@ -12947,7 +12886,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-25T06:55:58Z"
+   "pushed_at": "2026-12-25T08:49:04Z"
   },
   "gh:neurogabo/jev-arena": {
    "bundled": false,
@@ -13008,27 +12947,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-24T17:27:08Z"
-  },
-  "gh:HikaruEgashira/jev-algorithms": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/hikaruegashira--jev-algorithms/936b88e970a15c84.gif",
-   "image_alt": "HikaruEgashira/jev-algorithms screenshot",
-   "image_source": "https://cdn.jsdelivr.net/npm/@hikae/jev-algorithms@0.1.0/docs/animations/select-top-k.gif",
-   "video": {
-    "state": "animated",
-    "src": "media/hikaruegashira--jev-algorithms/936b88e970a15c84.gif",
-    "poster": "",
-    "source_url": "https://cdn.jsdelivr.net/npm/@hikae/jev-algorithms@0.1.0/docs/animations/select-top-k.gif"
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 4,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-24T05:19:59Z"
   },
   "gh:nadirblazesoar/ecfrdq": {
    "bundled": false,
@@ -13496,26 +13414,6 @@
    },
    "pushed_at": "2026-12-24T19:25:10Z"
   },
-  "gh:iJaack/jev-calendar-rust": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-24T16:07:39Z"
-  },
   "gh:agencyenterprise/jev-recipes": {
    "bundled": true,
    "license_ok": true,
@@ -13836,7 +13734,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T06:12:17Z"
+   "pushed_at": "2026-12-25T10:11:19Z"
   },
   "gh:atharvb7/proofgate": {
    "bundled": false,
@@ -13936,7 +13834,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T08:21:59Z"
+   "pushed_at": "2026-12-25T09:30:36Z"
   },
   "gh:ZeroTang05/Situation-Puzzle": {
    "bundled": false,
@@ -13957,8 +13855,109 @@
     "external": 2
    },
    "pushed_at": "2026-12-25T06:35:24Z"
+  },
+  "gh:STAIxBWLB/agent-decide": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T10:35:10Z"
+  },
+  "gh:bigai-nlco/Doppio": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/bigai-nlco--doppio/66971b5967e9eef5.png",
+   "image_alt": "bigai-nlco/Doppio screenshot",
+   "image_source": "https://raw.githubusercontent.com/bigai-nlco/Doppio/main/docs/assets/icon.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 12,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T09:37:43Z"
+  },
+  "gh:taoszhang/JevAgent": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "media/taoszhang--jevagent/810db6fe7985d988.gif",
+   "image_alt": "taoszhang/JevAgent screenshot",
+   "image_source": "https://raw.githubusercontent.com/taoszhang/JevAgent/main/assets/gui_demo.gif",
+   "video": {
+    "state": "animated",
+    "src": "media/taoszhang--jevagent/810db6fe7985d988.gif",
+    "poster": "",
+    "source_url": "https://raw.githubusercontent.com/taoszhang/JevAgent/main/assets/gui_demo.gif"
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 4,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T08:49:44Z"
+  },
+  "gh:alitrack/jev-clone": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T07:36:02Z"
+  },
+  "gh:saberfazliahmadi/clinguard-laya-rag": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "NOASSERTION",
+   "image": "https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png",
+   "image_alt": "",
+   "image_source": "https://raw.githubusercontent.com/saberfazliahmadi/clinguard-laya-rag/main/images/clinguard-rag-cover.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme+hotlink(license)",
+   "candidates": {
+    "images": 4,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-25T09:08:54Z"
   }
  },
- "bundled_bytes": 170153252,
- "bundled_files": 256
+ "bundled_bytes": 169714196,
+ "bundled_files": 254
 }
