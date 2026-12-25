@@ -13314,3 +13314,32 @@
 ## 2026-12-25T10:09:24+08:00
 - 收录总数 **780**；本次更新新增 **1**
 - `+` [mraburke64/clef-spam-detection](https://github.com/mraburke64/clef-spam-detection) — observed / other — ⭐0
+
+## 2026-12-25T12:15:50+08:00
+- 收录总数 **803**；本次更新新增 **28**
+- `+` [Typesafe AI raises $870M at $7.5B](https://news.ycombinator.com/item?id=50023450) — observed / media-discussions — ⭐446
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Document Review with Unsiloed and TypeSafe Jev](https://news.ycombinator.com/item?id=50068443) — observed / media-discussions — ⭐48
+- `+` [Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)](https://news.ycombinator.com/item?id=50930430) — observed / media-discussions — ⭐7
+- `+` [FeiLiuEM/open-medical-jev](https://github.com/FeiLiuEM/open-medical-jev) — inferred / routing-guardrails — ⭐5
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [TypeSafe started the decision-model category;OpenAI and AWS did it in 3 weeks](https://news.ycombinator.com/item?id=50003920) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Show HN: jev-bisect – Find answers with Jev via bisection search](https://news.ycombinator.com/item?id=50010094) — observed / media-discussions — ⭐4
+- `+` [Decision Index 0.2.1 – 70 open reproductions of TypeSafe Jev's "Decision Model"](https://news.ycombinator.com/item?id=49934879) — observed / media-discussions — ⭐4
+- `+` [Decido is #2 on the leaderboard for catching AI hallucinations, ahead of GPT,Jev](https://news.ycombinator.com/item?id=50703592) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Jeyzma is TypeSafeAI minus $850M plus Go/TinyGo/llama.cpp in the browser](https://news.ycombinator.com/item?id=50031093) — observed / media-discussions — ⭐3
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [Can Jev catch UI bugs better than vision models or a pixel diff?](https://news.ycombinator.com/item?id=50971569) — observed / media-discussions — ⭐2
+- `+` [Jev-Enomics: Accuracy, Confidence, Cost](https://news.ycombinator.com/item?id=50898523) — observed / media-discussions — ⭐2
+- `+` [Whisper.horse – Wordle with Jev](https://news.ycombinator.com/item?id=50840407) — observed / media-discussions — ⭐2
+- `+` [Gemini Decision 1 vs. Jev on chatbot routing messages](https://news.ycombinator.com/item?id=50824758) — observed / media-discussions — ⭐2
+- `+` [Show HN: Biviu – AI list builder powered by Jev](https://news.ycombinator.com/item?id=50726093) — observed / media-discussions — ⭐2
+- `+` [Show HN: Whisper.horse, a Daily Puzzle with Jev](https://news.ycombinator.com/item?id=50715268) — observed / media-discussions — ⭐2
+- `+` [Counting "Go" on Hacker News, using a Jev-like decision model](https://news.ycombinator.com/item?id=50686453) — observed / media-discussions — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Show HN: We Beat TypeSafe Jev and Released Open-Source Decision Model](https://news.ycombinator.com/item?id=50027132) — observed / media-discussions — ⭐2
+- …另有 3 条新增
