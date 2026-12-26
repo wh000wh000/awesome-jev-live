@@ -13432,3 +13432,10 @@
 ## 2026-12-26T17:46:56+08:00
 - 收录总数 **790**；本次更新新增 **1**
 - `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
+
+## 2026-12-26T19:54:20+08:00
+- 收录总数 **792**；本次更新新增 **4**
+- `+` [atostivint/hermes-adaptive-effort](https://github.com/atostivint/hermes-adaptive-effort) — unverified / agent-tooling — ⭐7
+- `+` [jangtrinh/design-os-generative-ui](https://github.com/jangtrinh/design-os-generative-ui) — unverified / agent-tooling — ⭐5
+- `+` [tonicatOWO/jev-spark-win-teacher-node](https://github.com/tonicatOWO/jev-spark-win-teacher-node) — inferred / other — ⭐0
+- `+` [zhengzhi123/jev-chat-deepseek](https://github.com/zhengzhi123/jev-chat-deepseek) — inferred / other — ⭐0
