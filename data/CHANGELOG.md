@@ -13411,3 +13411,20 @@
 - `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / agent-tooling — ⭐0
 - `+` [grdnkln/JevArrOperator](https://github.com/grdnkln/JevArrOperator) — inferred / other — ⭐0
 - `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
+
+## 2026-12-26T15:39:26+08:00
+- 收录总数 **790**；本次更新新增 **14**
+- `+` [wonseokjung/connect-tycoon](https://github.com/wonseokjung/connect-tycoon) — inferred / apps-demos — ⭐14
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [xz-dev/pi-llm-as-jev](https://github.com/xz-dev/pi-llm-as-jev) — inferred / other — ⭐1
+- `+` [SuperInstance/jev-semantic](https://github.com/SuperInstance/jev-semantic) — inferred / other — ⭐1
+- `+` [yasumorishima/jev-baseball](https://github.com/yasumorishima/jev-baseball) — inferred / evaluation — ⭐0
+- `+` [duke7able/jev-gemini-comparision-with-adk](https://github.com/duke7able/jev-gemini-comparision-with-adk) — inferred / agent-tooling — ⭐0
+- `+` [alpeshrocks/open-jev-decision-llm](https://github.com/alpeshrocks/open-jev-decision-llm) — inferred / evaluation — ⭐0
+- `+` [gowtham980/jev-router](https://github.com/gowtham980/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [fully356/JevAssistant-iOS](https://github.com/fully356/JevAssistant-iOS) — inferred / apps-demos — ⭐0
+- `+` [yangliuav/AF-JEV](https://github.com/yangliuav/AF-JEV) — inferred / agent-tooling — ⭐0
+- `+` [xingzhen199186/dsh-jev-ultrafast](https://github.com/xingzhen199186/dsh-jev-ultrafast) — inferred / agent-tooling — ⭐0
+- `+` [CaniZacha/clef-spam-detection](https://github.com/CaniZacha/clef-spam-detection) — observed / other — ⭐0
+- `+` [weckmanagar/clef-spam-detection](https://github.com/weckmanagar/clef-spam-detection) — observed / other — ⭐0
+- `+` [skillrepos/oss1](https://github.com/skillrepos/oss1) — observed / other — ⭐0
