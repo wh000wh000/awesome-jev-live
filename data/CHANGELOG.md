@@ -13439,3 +13439,12 @@
 - `+` [jangtrinh/design-os-generative-ui](https://github.com/jangtrinh/design-os-generative-ui) — unverified / agent-tooling — ⭐5
 - `+` [tonicatOWO/jev-spark-win-teacher-node](https://github.com/tonicatOWO/jev-spark-win-teacher-node) — inferred / other — ⭐0
 - `+` [zhengzhi123/jev-chat-deepseek](https://github.com/zhengzhi123/jev-chat-deepseek) — inferred / other — ⭐0
+
+## 2026-12-26T22:02:20+08:00
+- 收录总数 **790**；本次更新新增 **6**
+- `+` [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) — inferred / research-models — ⭐7163
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [jangtrinh/design-os-system-one](https://github.com/jangtrinh/design-os-system-one) — unverified / agent-tooling — ⭐4
+- `+` [royalpinto007/jev-msw](https://github.com/royalpinto007/jev-msw) — inferred / research-models — ⭐2
+- `+` [fan56/dsh-jev-core](https://github.com/fan56/dsh-jev-core) — inferred / community-sdk — ⭐0
