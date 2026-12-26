@@ -13448,3 +13448,13 @@
 - `+` [jangtrinh/design-os-system-one](https://github.com/jangtrinh/design-os-system-one) — unverified / agent-tooling — ⭐4
 - `+` [royalpinto007/jev-msw](https://github.com/royalpinto007/jev-msw) — inferred / research-models — ⭐2
 - `+` [fan56/dsh-jev-core](https://github.com/fan56/dsh-jev-core) — inferred / community-sdk — ⭐0
+
+## 2026-12-27T00:09:00+08:00
+- 收录总数 **790**；本次更新新增 **7**
+- `+` [QCJLchina/Jev-chat-assistant](https://github.com/QCJLchina/Jev-chat-assistant) — inferred / other — ⭐8
+- `+` [souta-lab/minecraft-jev-agent](https://github.com/souta-lab/minecraft-jev-agent) — inferred / agent-tooling — ⭐3
+- `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
+- `+` [liuyang19900520/super-mario-jev-test](https://github.com/liuyang19900520/super-mario-jev-test) — inferred / apps-demos — ⭐0
+- `+` [maccagnit/pi-jev-compact](https://github.com/maccagnit/pi-jev-compact) — inferred / other — ⭐0
+- `+` [TokenRhythm/jev-router](https://github.com/TokenRhythm/jev-router) — inferred / community-sdk — ⭐0
+- `+` [happydesk213124/JevArchive2](https://github.com/happydesk213124/JevArchive2) — inferred / other — ⭐0
