@@ -13401,3 +13401,13 @@
 - `+` [jblack541-sketch/agent-guard-jev](https://github.com/jblack541-sketch/agent-guard-jev) — inferred / agent-tooling — ⭐0
 - `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
 - `+` [ezequielcutin/jev-color-canvas](https://github.com/ezequielcutin/jev-color-canvas) — inferred / other — ⭐0
+
+## 2026-12-26T08:20:35+08:00
+- 收录总数 **781**；本次更新新增 **7**
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [darup67/jev-client](https://github.com/darup67/jev-client) — inferred / community-sdk — ⭐1
+- `+` [alexsosn/tf-jev](https://github.com/alexsosn/tf-jev) — inferred / other — ⭐1
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / agent-tooling — ⭐0
+- `+` [grdnkln/JevArrOperator](https://github.com/grdnkln/JevArrOperator) — inferred / other — ⭐0
+- `+` [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) — inferred / other — ⭐0
