@@ -13428,3 +13428,7 @@
 - `+` [CaniZacha/clef-spam-detection](https://github.com/CaniZacha/clef-spam-detection) — observed / other — ⭐0
 - `+` [weckmanagar/clef-spam-detection](https://github.com/weckmanagar/clef-spam-detection) — observed / other — ⭐0
 - `+` [skillrepos/oss1](https://github.com/skillrepos/oss1) — observed / other — ⭐0
+
+## 2026-12-26T17:46:56+08:00
+- 收录总数 **790**；本次更新新增 **1**
+- `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
