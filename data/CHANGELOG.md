@@ -13479,3 +13479,12 @@
 ## 2026-12-27T04:23:46+08:00
 - 收录总数 **791**；本次更新新增 **1**
 - `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10
+
+## 2026-12-27T06:29:37+08:00
+- 收录总数 **791**；本次更新新增 **6**
+- `+` [rhighs/jev-code](https://github.com/rhighs/jev-code) — inferred / community-sdk — ⭐21
+- `+` [Rushab1/gr-jev](https://github.com/Rushab1/gr-jev) — inferred / evaluation — ⭐3
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [dryob/hermes-jev-context-engine](https://github.com/dryob/hermes-jev-context-engine) — inferred / agent-tooling — ⭐1
+- `+` [fivetaku/golla-jev](https://github.com/fivetaku/golla-jev) — inferred / agent-tooling — ⭐1
+- `+` [vilinski/jev](https://github.com/vilinski/jev) — inferred / community-sdk — ⭐0
