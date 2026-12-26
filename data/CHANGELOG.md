@@ -13475,3 +13475,7 @@
 - `+` [Arbues/tesis1-jev-confidence](https://github.com/Arbues/tesis1-jev-confidence) — inferred / other — ⭐1
 - `+` [besanson/gigo-jev-probe](https://github.com/besanson/gigo-jev-probe) — inferred / research-models — ⭐1
 - `+` [md-augustolinhares/jev-polyglot](https://github.com/md-augustolinhares/jev-polyglot) — observed / agent-tooling — ⭐0
+
+## 2026-12-27T04:23:46+08:00
+- 收录总数 **791**；本次更新新增 **1**
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10

@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-27T02:16:39+08:00",
- "total": 799,
- "new_this_tick": 14,
+ "generated_at": "2026-12-27T04:23:46+08:00",
+ "total": 791,
+ "new_this_tick": 1,
  "by_category": {
   "official-sdk": 6,
   "community-sdk": 139,
   "agent-tooling": 243,
   "routing-guardrails": 51,
-  "evaluation": 81,
+  "evaluation": 82,
   "research-models": 63,
   "apps-demos": 42,
-  "media-discussions": 83,
-  "other": 91
+  "media-discussions": 75,
+  "other": 90
  },
  "by_evidence": {
   "official": 17,
-  "observed": 228,
-  "inferred": 478,
+  "observed": 219,
+  "inferred": 479,
   "unverified": 76
  },
  "by_tier": {
   "official": 6,
-  "community": 793
+  "community": 785
  },
  "by_language": {
   "Python": 339,
@@ -51,6 +51,6 @@
  },
  "repos": 723,
  "models": 5,
- "discussions": 22,
- "total_stars": 195253
+ "discussions": 14,
+ "total_stars": 194846
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:16:42+08:00",
+ "generated_at": "2026-12-27T04:23:47+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-26T18:12:28Z"
+   "pushed_at": "2026-12-26T19:48:54Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -386,7 +386,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T18:00:00Z"
+   "pushed_at": "2026-12-26T20:13:28Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -768,7 +768,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-26T15:00:29Z"
+   "pushed_at": "2026-12-26T20:13:21Z"
   },
   "gh:OmniJev/OneJev": {
    "bundled": false,
@@ -1027,7 +1027,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T14:37:44Z"
+   "pushed_at": "2026-12-26T19:08:27Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T18:14:53Z"
+   "pushed_at": "2026-12-26T20:19:44Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -2487,7 +2487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T18:01:46Z"
+   "pushed_at": "2026-12-26T18:20:50Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -3716,7 +3716,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T17:23:46Z"
+   "pushed_at": "2026-12-26T18:35:13Z"
   },
   "gh:mertkayacs/jevoss": {
    "bundled": true,
@@ -3737,7 +3737,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T16:02:47Z"
+   "pushed_at": "2026-12-26T18:46:48Z"
   },
   "gh:CosmoIknosLab/EarthJev": {
    "bundled": true,
@@ -6804,7 +6804,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T18:12:21Z"
+   "pushed_at": "2026-12-26T18:14:16Z"
   },
   "gh:AlenKabdislam/eventum-jev-benchmark": {
    "bundled": false,
@@ -7281,7 +7281,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T17:57:18Z"
+   "pushed_at": "2026-12-26T19:37:39Z"
   },
   "gh:Axiumine/jev-claude-code": {
    "bundled": false,
@@ -7381,7 +7381,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T17:27:58Z"
+   "pushed_at": "2026-12-26T19:59:12Z"
   },
   "gh:iptton-ai/dsh-jev": {
    "bundled": false,
@@ -7588,26 +7588,6 @@
    },
    "source": "link-list (no own media)",
    "pushed_at": "2026-12-21T14:30:07Z"
-  },
-  "gh:FrancescoDesiderato/Devfest_SystemOneModel": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "NOASSERTION",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-07T15:37:40Z"
   },
   "gh:Pritipaudel/systemonemodel_julia_laya_finetuning": {
    "bundled": false,
@@ -10849,7 +10829,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T07:14:50Z"
+   "pushed_at": "2026-12-26T19:04:27Z"
   },
   "gh:chialab/system-one-italian-tests": {
    "bundled": false,
@@ -11063,7 +11043,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-26T16:29:08Z"
+   "pushed_at": "2026-12-26T20:19:18Z"
   },
   "gh:Avojvoda01/Decision-Model-Client": {
    "bundled": false,
@@ -11420,7 +11400,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T18:05:05Z"
+   "pushed_at": "2026-12-26T19:19:08Z"
   },
   "gh:JiaWeiXie/decision-enhanced-plugin": {
    "bundled": false,
@@ -11945,7 +11925,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T13:05:10Z"
+   "pushed_at": "2026-12-26T18:40:38Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -12066,7 +12046,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T14:01:22Z"
+   "pushed_at": "2026-12-26T19:54:13Z"
   },
   "gh:aj4348-eng/mpsif-fi-jev": {
    "bundled": false,
@@ -12320,7 +12300,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-26T14:25:22Z"
+   "pushed_at": "2026-12-26T19:23:04Z"
   },
   "gh:0xArx/jevegis": {
    "bundled": false,
@@ -13122,7 +13102,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T13:14:18Z"
+   "pushed_at": "2026-12-26T19:13:44Z"
   },
   "gh:elanthus/news-briefing": {
    "bundled": true,
@@ -14086,7 +14066,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T17:51:01Z"
+   "pushed_at": "2026-12-26T18:33:27Z"
   },
   "gh:md-augustolinhares/jev-polyglot": {
    "bundled": false,
@@ -14187,6 +14167,26 @@
     "external": 0
    },
    "pushed_at": "2026-12-26T16:07:28Z"
+  },
+  "gh:umstek/zero-shot-ie-bench": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-26T19:30:39Z"
   }
  },
  "bundled_bytes": 175913229,
