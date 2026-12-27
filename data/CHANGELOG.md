@@ -13524,3 +13524,8 @@
 - `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [AntimatterReactor/chess-harness-jev](https://github.com/AntimatterReactor/chess-harness-jev) — inferred / apps-demos — ⭐0
+
+## 2026-12-27T19:39:13+08:00
+- 收录总数 **791**；本次更新新增 **2**
+- `+` [AIGeeksGroup/JevBot](https://github.com/AIGeeksGroup/JevBot) — inferred / agent-tooling — ⭐6
+- `+` [PandeyRahul/llm-vs-jev-blog](https://github.com/PandeyRahul/llm-vs-jev-blog) — inferred / media-discussions — ⭐0
