@@ -13558,3 +13558,7 @@
 - `+` [jbpayton/jevless](https://github.com/jbpayton/jevless) — unverified / agent-tooling — ⭐3
 - `+` [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) — inferred / other — ⭐0
 - `+` [brnalprn/jev-deprem](https://github.com/brnalprn/jev-deprem) — inferred / other — ⭐0
+
+## 2026-12-28T06:14:27+08:00
+- 收录总数 **788**；本次更新新增 **1**
+- `+` [aosus/mirsad](https://github.com/aosus/mirsad) — observed / routing-guardrails — ⭐1
