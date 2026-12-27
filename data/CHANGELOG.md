@@ -13544,3 +13544,11 @@
 - `+` [trinhhaox/jev-sidecar](https://github.com/trinhhaox/jev-sidecar) — inferred / agent-tooling — ⭐0
 - `+` [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) — observed / agent-tooling — ⭐0
 - `+` [4vanna/JevRA-Infra-Public](https://github.com/4vanna/JevRA-Infra-Public) — inferred / community-sdk — ⭐0
+
+## 2026-12-28T01:59:53+08:00
+- 收录总数 **790**；本次更新新增 **5**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐13
+- `+` [7starsseeker/dsh-jev-guard](https://github.com/7starsseeker/dsh-jev-guard) — inferred / agent-tooling — ⭐3
+- `+` [maokomioko/jev-client](https://github.com/maokomioko/jev-client) — inferred / community-sdk — ⭐0
+- `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
+- `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0

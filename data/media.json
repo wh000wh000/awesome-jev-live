@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:53:09+08:00",
+ "generated_at": "2026-12-28T01:59:53+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -386,7 +386,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T12:54:50Z"
+   "pushed_at": "2026-12-27T17:52:35Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:29:17Z"
+   "pushed_at": "2026-12-27T17:52:02Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -3696,7 +3696,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T10:31:59Z"
+   "pushed_at": "2026-12-27T17:34:51Z"
   },
   "gh:mertkayacs/jevoss": {
    "bundled": true,
@@ -3717,7 +3717,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:35:16Z"
+   "pushed_at": "2026-12-27T16:06:16Z"
   },
   "gh:CosmoIknosLab/EarthJev": {
    "bundled": true,
@@ -6743,7 +6743,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:34:01Z"
+   "pushed_at": "2026-12-27T17:49:39Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -7241,7 +7241,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:40:36Z"
+   "pushed_at": "2026-12-27T17:25:36Z"
   },
   "gh:Axiumine/jev-claude-code": {
    "bundled": false,
@@ -7461,7 +7461,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T11:01:19Z"
+   "pushed_at": "2026-12-27T17:48:44Z"
   },
   "gh:watchmeship/jev-hook-grader": {
    "bundled": false,
@@ -11240,7 +11240,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T08:04:28Z"
+   "pushed_at": "2026-12-27T17:42:04Z"
   },
   "gh:JiaWeiXie/decision-enhanced-plugin": {
    "bundled": false,
@@ -11843,7 +11843,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T13:59:52Z"
+   "pushed_at": "2026-12-27T17:51:27Z"
   },
   "gh:minorun365/jev-cloud-quiz": {
    "bundled": true,
@@ -12238,7 +12238,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T00:28:46Z"
+   "pushed_at": "2026-12-27T17:51:49Z"
   },
   "gh:jesset/pi-verdict": {
    "bundled": true,
@@ -12827,7 +12827,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T02:38:03Z"
+   "pushed_at": "2026-12-27T16:47:17Z"
   },
   "gh:elanthus/news-briefing": {
    "bundled": true,
@@ -12968,26 +12968,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-25T13:49:24Z"
-  },
-  "gh:ai-freer/jev-feishu": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "NOASSERTION",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-25T17:08:50Z"
   },
   "gh:kitepon/jev-bookmarks": {
    "bundled": false,
@@ -13533,7 +13513,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:07:28Z"
+   "pushed_at": "2026-12-27T17:56:16Z"
   },
   "gh:rhighs/jev-code": {
    "bundled": true,
@@ -13635,26 +13615,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-26T21:14:13Z"
-  },
-  "gh:armandodollia/ha-jev-voice-pipeline": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "Apache-2.0",
-   "image": "media/armandodollia--ha-jev-voice-pipeline/bf06b73fb81bd9b0.png",
-   "image_alt": "armandodollia/ha-jev-voice-pipeline screenshot",
-   "image_source": "https://raw.githubusercontent.com/armandodollia/ha-jev-voice-pipeline/main/docs/assets/gvs5h-dec2026-cluster-benchmarks.png",
-   "video": {
-    "state": "external",
-    "src": "https://www.youtube.com/watch?v=bcGO7xre46o",
-    "poster": "media/armandodollia--ha-jev-voice-pipeline/bf06b73fb81bd9b0.png"
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 4,
-    "videos": 0,
-    "external": 1
-   },
-   "pushed_at": "2026-12-27T04:36:16Z"
   },
   "gh:joch/jevman": {
    "bundled": false,
@@ -14129,8 +14089,108 @@
     "external": 0
    },
    "pushed_at": "2026-12-27T14:57:40Z"
+  },
+  "gh:Vicente-MD/jev-resilience": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-27T17:45:54Z"
+  },
+  "gh:maokomioko/jev-client": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-27T17:09:34Z"
+  },
+  "gh:7starsseeker/dsh-jev-guard": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-27T16:44:32Z"
+  },
+  "gh:Emasoft/jev-auto-allow": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-27T17:43:13Z"
+  },
+  "gh:mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-27T15:38:27Z"
   }
  },
- "bundled_bytes": 178786912,
- "bundled_files": 264
+ "bundled_bytes": 178246100,
+ "bundled_files": 263
 }
