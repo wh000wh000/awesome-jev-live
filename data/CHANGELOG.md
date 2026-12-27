@@ -13488,3 +13488,9 @@
 - `+` [dryob/hermes-jev-context-engine](https://github.com/dryob/hermes-jev-context-engine) — inferred / agent-tooling — ⭐1
 - `+` [fivetaku/golla-jev](https://github.com/fivetaku/golla-jev) — inferred / agent-tooling — ⭐1
 - `+` [vilinski/jev](https://github.com/vilinski/jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-27T08:35:57+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [teo-nex/jev-codex-harness](https://github.com/teo-nex/jev-codex-harness) — inferred / agent-tooling — ⭐29
+- `+` [joch/jevman](https://github.com/joch/jevman) — inferred / apps-demos — ⭐8
+- `+` [artalis-io/jev-bush](https://github.com/artalis-io/jev-bush) — inferred / other — ⭐6
