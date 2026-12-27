@@ -13494,3 +13494,9 @@
 - `+` [teo-nex/jev-codex-harness](https://github.com/teo-nex/jev-codex-harness) — inferred / agent-tooling — ⭐29
 - `+` [joch/jevman](https://github.com/joch/jevman) — inferred / apps-demos — ⭐8
 - `+` [artalis-io/jev-bush](https://github.com/artalis-io/jev-bush) — inferred / other — ⭐6
+
+## 2026-12-27T10:42:58+08:00
+- 收录总数 **794**；本次更新新增 **3**
+- `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
+- `+` [m-esm/fast-jev-compaction](https://github.com/m-esm/fast-jev-compaction) — inferred / agent-tooling — ⭐1
+- `+` [quinnjr/scaramucci-jev](https://github.com/quinnjr/scaramucci-jev) — inferred / community-sdk — ⭐0
