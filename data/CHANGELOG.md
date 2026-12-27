@@ -13500,3 +13500,13 @@
 - `+` [AlperKartkaya/FlightBench](https://github.com/AlperKartkaya/FlightBench) — inferred / evaluation — ⭐4
 - `+` [m-esm/fast-jev-compaction](https://github.com/m-esm/fast-jev-compaction) — inferred / agent-tooling — ⭐1
 - `+` [quinnjr/scaramucci-jev](https://github.com/quinnjr/scaramucci-jev) — inferred / community-sdk — ⭐0
+
+## 2026-12-27T15:25:57+08:00
+- 收录总数 **792**；本次更新新增 **7**
+- `+` [Ordo-Engine/Ordo](https://github.com/Ordo-Engine/Ordo) — inferred / agent-tooling — ⭐45
+- `+` [polku-learning/jev-browser](https://github.com/polku-learning/jev-browser) — inferred / community-sdk — ⭐13
+- `+` [bojieli/context-shield](https://github.com/bojieli/context-shield) — unverified / community-sdk — ⭐3
+- `+` [maker-KK/todo-jev](https://github.com/maker-KK/todo-jev) — inferred / routing-guardrails — ⭐3
+- `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
+- `+` [tboydar/jevai-typesafe-info-zh-tw](https://github.com/tboydar/jevai-typesafe-info-zh-tw) — observed / other — ⭐0
+- `+` [jcbritton23/jev-mentalbench-study](https://github.com/jcbritton23/jev-mentalbench-study) — inferred / research-models — ⭐0
