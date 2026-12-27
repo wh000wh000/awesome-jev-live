@@ -13529,3 +13529,10 @@
 - 收录总数 **791**；本次更新新增 **2**
 - `+` [AIGeeksGroup/JevBot](https://github.com/AIGeeksGroup/JevBot) — inferred / agent-tooling — ⭐6
 - `+` [PandeyRahul/llm-vs-jev-blog](https://github.com/PandeyRahul/llm-vs-jev-blog) — inferred / media-discussions — ⭐0
+
+## 2026-12-27T21:45:48+08:00
+- 收录总数 **791**；本次更新新增 **4**
+- `+` [jiwidi/jiwo](https://github.com/jiwidi/jiwo) — unverified / evaluation — ⭐336
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
