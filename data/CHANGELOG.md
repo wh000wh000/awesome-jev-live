@@ -13552,3 +13552,9 @@
 - `+` [maokomioko/jev-client](https://github.com/maokomioko/jev-client) — inferred / community-sdk — ⭐0
 - `+` [Emasoft/jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) — inferred / agent-tooling — ⭐0
 - `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+
+## 2026-12-28T04:07:15+08:00
+- 收录总数 **792**；本次更新新增 **3**
+- `+` [jbpayton/jevless](https://github.com/jbpayton/jevless) — unverified / agent-tooling — ⭐3
+- `+` [jadeforrest/jev-utilities](https://github.com/jadeforrest/jev-utilities) — inferred / other — ⭐0
+- `+` [brnalprn/jev-deprem](https://github.com/brnalprn/jev-deprem) — inferred / other — ⭐0
