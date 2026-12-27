@@ -13536,3 +13536,11 @@
 - `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
 - `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
 - `+` [boredom1234/der-jev](https://github.com/boredom1234/der-jev) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-27T23:53:07+08:00
+- 收录总数 **788**；本次更新新增 **5**
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [xxynet/kira-ai-plugin-jev](https://github.com/xxynet/kira-ai-plugin-jev) — inferred / agent-tooling — ⭐1
+- `+` [trinhhaox/jev-sidecar](https://github.com/trinhhaox/jev-sidecar) — inferred / agent-tooling — ⭐0
+- `+` [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) — observed / agent-tooling — ⭐0
+- `+` [4vanna/JevRA-Infra-Public](https://github.com/4vanna/JevRA-Infra-Public) — inferred / community-sdk — ⭐0
