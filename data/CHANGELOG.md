@@ -13510,3 +13510,17 @@
 - `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
 - `+` [tboydar/jevai-typesafe-info-zh-tw](https://github.com/tboydar/jevai-typesafe-info-zh-tw) — observed / other — ⭐0
 - `+` [jcbritton23/jev-mentalbench-study](https://github.com/jcbritton23/jev-mentalbench-study) — inferred / research-models — ⭐0
+
+## 2026-12-27T17:33:11+08:00
+- 收录总数 **801**；本次更新新增 **11**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [romiluz13/jevmory](https://github.com/romiluz13/jevmory) — unverified / community-sdk — ⭐13
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [lirantal/discoprint](https://github.com/lirantal/discoprint) — unverified / community-sdk — ⭐4
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [AntimatterReactor/chess-harness-jev](https://github.com/AntimatterReactor/chess-harness-jev) — inferred / apps-demos — ⭐0
