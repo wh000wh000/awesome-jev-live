@@ -13614,3 +13614,10 @@
 - `+` [shakeel143/jev-multilingual](https://github.com/shakeel143/jev-multilingual) — inferred / routing-guardrails — ⭐0
 - `+` [sahilsk91/jev-project](https://github.com/sahilsk91/jev-project) — inferred / routing-guardrails — ⭐0
 - `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+
+## 2026-12-28T21:05:47+08:00
+- 收录总数 **797**；本次更新新增 **4**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐315
+- `+` [0xArx/jevegis](https://github.com/0xArx/jevegis) — unverified / routing-guardrails — ⭐4
+- `+` [nima1313/jev-captcha](https://github.com/nima1313/jev-captcha) — inferred / other — ⭐1
+- `+` [G0-0000/rerank-to-jev](https://github.com/G0-0000/rerank-to-jev) — inferred / other — ⭐0
