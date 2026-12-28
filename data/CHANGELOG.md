@@ -13649,3 +13649,13 @@
 - `+` [anusornc/jev-decision-engine](https://github.com/anusornc/jev-decision-engine) — inferred / agent-tooling — ⭐0
 - `+` [maccagnit/pi-jev-compact](https://github.com/maccagnit/pi-jev-compact) — inferred / other — ⭐0
 - `+` [StealthTensor/jev-vs-slm](https://github.com/StealthTensor/jev-vs-slm) — inferred / evaluation — ⭐0
+
+## 2026-12-29T03:25:59+08:00
+- 收录总数 **795**；本次更新新增 **7**
+- `+` [TypeSafeAI/jev-harness](https://github.com/TypeSafeAI/jev-harness) — official / official-sdk — ⭐48
+- `+` [Temikus/lgtm](https://github.com/Temikus/lgtm) — unverified / other — ⭐6
+- `+` [shashikantdev3/twosystems](https://github.com/shashikantdev3/twosystems) — inferred / agent-tooling — ⭐4
+- `+` [Tatuck/jev-boe-demo](https://github.com/Tatuck/jev-boe-demo) — inferred / apps-demos — ⭐2
+- `+` [raycollabs/laiaric](https://github.com/raycollabs/laiaric) — observed / agent-tooling — ⭐1
+- `+` [WesleySmits/spark-jev-email-triage](https://github.com/WesleySmits/spark-jev-email-triage) — inferred / community-sdk — ⭐0
+- `+` [cyberspace-cs/jev-agent-routing](https://github.com/cyberspace-cs/jev-agent-routing) — inferred / agent-tooling — ⭐0
