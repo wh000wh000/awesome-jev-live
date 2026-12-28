@@ -13638,3 +13638,14 @@
 - `+` [soderlind/copilot-vs-jev](https://github.com/soderlind/copilot-vs-jev) — inferred / community-sdk — ⭐0
 - `+` [engkimo/scikit-jev](https://github.com/engkimo/scikit-jev) — inferred / other — ⭐0
 - `+` [slighter12/pi-jev-steward](https://github.com/slighter12/pi-jev-steward) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-29T01:19:11+08:00
+- 收录总数 **799**；本次更新新增 **8**
+- `+` [SimpleJev/JevAny](https://github.com/SimpleJev/JevAny) — inferred / evaluation — ⭐172
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+- `+` [felipearian/playbook-sales-copilot](https://github.com/felipearian/playbook-sales-copilot) — unverified / agent-tooling — ⭐10
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [Yomiamy/jev-mobile-mcp](https://github.com/Yomiamy/jev-mobile-mcp) — inferred / agent-tooling — ⭐1
+- `+` [anusornc/jev-decision-engine](https://github.com/anusornc/jev-decision-engine) — inferred / agent-tooling — ⭐0
+- `+` [maccagnit/pi-jev-compact](https://github.com/maccagnit/pi-jev-compact) — inferred / other — ⭐0
+- `+` [StealthTensor/jev-vs-slm](https://github.com/StealthTensor/jev-vs-slm) — inferred / evaluation — ⭐0
