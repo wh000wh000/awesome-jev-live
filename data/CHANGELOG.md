@@ -13562,3 +13562,12 @@
 ## 2026-12-28T06:14:27+08:00
 - 收录总数 **788**；本次更新新增 **1**
 - `+` [aosus/mirsad](https://github.com/aosus/mirsad) — observed / routing-guardrails — ⭐1
+
+## 2026-12-28T08:21:44+08:00
+- 收录总数 **789**；本次更新新增 **6**
+- `+` [managedcode/LlmTestServer](https://github.com/managedcode/LlmTestServer) — inferred / community-sdk — ⭐17
+- `+` [hrabanazviking/RuneForgeAI-SnowFall](https://github.com/hrabanazviking/RuneForgeAI-SnowFall) — inferred / routing-guardrails — ⭐3
+- `+` [abhisheksharma001/jev-skill](https://github.com/abhisheksharma001/jev-skill) — inferred / community-sdk — ⭐2
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [naturalintell/instinctbench](https://github.com/naturalintell/instinctbench) — observed / evaluation — ⭐1
+- `+` [ndowler/jev-hr-router](https://github.com/ndowler/jev-hr-router) — inferred / routing-guardrails — ⭐0
