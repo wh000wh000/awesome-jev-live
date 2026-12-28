@@ -13603,3 +13603,14 @@
 - `+` [DysektAI/pi-jev](https://github.com/DysektAI/pi-jev) — inferred / agent-tooling — ⭐0
 - `+` [gajaguar/typesafe-cli](https://github.com/gajaguar/typesafe-cli) — observed / community-sdk — ⭐0
 - `+` [rustybladerunner/jev-skills](https://github.com/rustybladerunner/jev-skills) — inferred / community-sdk — ⭐0
+
+## 2026-12-28T18:57:48+08:00
+- 收录总数 **798**；本次更新新增 **8**
+- `+` [QCJLchina/Jev-chat-assistant](https://github.com/QCJLchina/Jev-chat-assistant) — inferred / other — ⭐8
+- `+` [Dino-Kupinic/blackrose](https://github.com/Dino-Kupinic/blackrose) — inferred / routing-guardrails — ⭐6
+- `+` [Did anyone test Jev vs. Google Decisions v2 yet?](https://news.ycombinator.com/item?id=51085171) — observed / media-discussions — ⭐2
+- `+` [thetombrider/badger-jev-guard](https://github.com/thetombrider/badger-jev-guard) — inferred / agent-tooling — ⭐0
+- `+` [RaulLazaro/dsh-jev-plugin](https://github.com/RaulLazaro/dsh-jev-plugin) — inferred / agent-tooling — ⭐0
+- `+` [shakeel143/jev-multilingual](https://github.com/shakeel143/jev-multilingual) — inferred / routing-guardrails — ⭐0
+- `+` [sahilsk91/jev-project](https://github.com/sahilsk91/jev-project) — inferred / routing-guardrails — ⭐0
+- `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0

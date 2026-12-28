@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:50:31+08:00",
+ "generated_at": "2026-12-28T18:57:50+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -386,7 +386,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T07:31:41Z"
+   "pushed_at": "2026-12-28T10:50:56Z"
   },
   "gh:openlayer-ai/jevals": {
    "bundled": false,
@@ -526,7 +526,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-28T00:56:21Z"
+   "pushed_at": "2026-12-28T08:54:27Z"
   },
   "gh:Jessie-QingYu/jev-in-the-wild": {
    "bundled": false,
@@ -546,7 +546,7 @@
     "videos": 0,
     "external": 40
    },
-   "pushed_at": "2026-12-27T08:57:19Z"
+   "pushed_at": "2026-12-28T09:55:02Z"
   },
   "gh:rhc98/awesome-jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T08:46:23Z"
+   "pushed_at": "2026-12-28T10:31:38Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -2487,7 +2487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T06:22:37Z"
+   "pushed_at": "2026-12-28T09:20:50Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -3232,17 +3232,17 @@
    "image_source": "https://raw.githubusercontent.com/Valen-Team/Valen/main/assets/figures/evaluation-20261006/jevbench.png",
    "video": {
     "state": "animated",
-    "src": "media/valen-team--valen/910c43e309d2f9ac.gif",
+    "src": "media/valen-team--valen/fb22a85c66a553ac.gif",
     "poster": "",
-    "source_url": "https://raw.githubusercontent.com/Valen-Team/Valen/main/assets/demos/valen-decision-1.0-games.gif"
+    "source_url": "https://raw.githubusercontent.com/Valen-Team/Valen/main/assets/branding/hero-en.gif"
    },
    "source": "readme",
    "candidates": {
-    "images": 15,
+    "images": 12,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T06:50:56Z"
+   "pushed_at": "2026-12-28T09:33:50Z"
   },
   "gh:jkudish/jev-browser": {
    "bundled": true,
@@ -11366,28 +11366,6 @@
    },
    "pushed_at": "2026-12-21T18:05:15Z"
   },
-  "gh:Tatuck/jev-boe-demo": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "https://raw.githubusercontent.com/Tatuck/jev-boe-demo/main/docs/demo-pipeline.gif",
-   "image_alt": "",
-   "image_source": "https://raw.githubusercontent.com/Tatuck/jev-boe-demo/main/docs/demo-pipeline.gif",
-   "video": {
-    "state": "animated",
-    "src": "https://raw.githubusercontent.com/Tatuck/jev-boe-demo/main/docs/demo-web.gif",
-    "poster": "",
-    "source_url": "https://raw.githubusercontent.com/Tatuck/jev-boe-demo/main/docs/demo-web.gif",
-    "hotlink": true
-   },
-   "source": "readme+hotlink(license)",
-   "candidates": {
-    "images": 2,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-26T14:14:03Z"
-  },
   "gh:kshivashankarin/system-one-model-jev": {
    "bundled": false,
    "license_ok": false,
@@ -11508,7 +11486,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T08:21:43Z"
+   "pushed_at": "2026-12-28T10:34:07Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -11689,7 +11667,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-23T16:55:29Z"
+   "pushed_at": "2026-12-28T10:23:04Z"
   },
   "gh:vilinski/jev-benchmarks": {
    "bundled": false,
@@ -11863,7 +11841,7 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-28T07:34:03Z"
+   "pushed_at": "2026-12-28T09:18:10Z"
   },
   "gh:jmschnei/n4c-decision-broker": {
    "bundled": false,
@@ -12552,7 +12530,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T02:57:03Z"
+   "pushed_at": "2026-12-28T10:38:27Z"
   },
   "gh:inclusionAI/cyber-jev-bench": {
    "bundled": false,
@@ -12612,7 +12590,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T08:07:07Z"
+   "pushed_at": "2026-12-28T10:00:07Z"
   },
   "gh:alitrack/jev-clone": {
    "bundled": false,
@@ -13380,7 +13358,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T12:25:20Z"
+   "pushed_at": "2026-12-28T09:45:57Z"
   },
   "gh:liukaiyang11/JEV_fengliu": {
    "bundled": false,
@@ -13840,7 +13818,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T21:37:56Z"
+   "pushed_at": "2026-12-28T09:00:34Z"
   },
   "gh:ndowler/jev-hr-router": {
    "bundled": false,
@@ -14226,8 +14204,148 @@
     "external": 0
    },
    "pushed_at": "2026-12-28T06:18:09Z"
+  },
+  "gh:RaulLazaro/dsh-jev-plugin": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T09:54:14Z"
+  },
+  "gh:thetombrider/badger-jev-guard": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T10:17:05Z"
+  },
+  "gh:Dino-Kupinic/blackrose": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T08:03:24Z"
+  },
+  "gh:sahilsk91/jev-project": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T10:46:29Z"
+  },
+  "gh:shakeel143/jev-multilingual": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T09:29:27Z"
+  },
+  "gh:QCJLchina/Jev-chat-assistant": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T07:50:39Z"
+  },
+  "gh:mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-28T09:18:23Z"
   }
  },
- "bundled_bytes": 180933772,
+ "bundled_bytes": 180614369,
  "bundled_files": 261
 }
