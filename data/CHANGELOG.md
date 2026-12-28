@@ -13571,3 +13571,8 @@
 - `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
 - `+` [naturalintell/instinctbench](https://github.com/naturalintell/instinctbench) — observed / evaluation — ⭐1
 - `+` [ndowler/jev-hr-router](https://github.com/ndowler/jev-hr-router) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-28T10:28:32+08:00
+- 收录总数 **791**；本次更新新增 **2**
+- `+` [ctaxnagomi/dgui-hypermem](https://github.com/ctaxnagomi/dgui-hypermem) — inferred / agent-tooling — ⭐3
+- `+` [flagsheikhemporium/mrjian](https://github.com/flagsheikhemporium/mrjian) — observed / other — ⭐0
