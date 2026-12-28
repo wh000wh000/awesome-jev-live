@@ -13659,3 +13659,11 @@
 - `+` [raycollabs/laiaric](https://github.com/raycollabs/laiaric) — observed / agent-tooling — ⭐1
 - `+` [WesleySmits/spark-jev-email-triage](https://github.com/WesleySmits/spark-jev-email-triage) — inferred / community-sdk — ⭐0
 - `+` [cyberspace-cs/jev-agent-routing](https://github.com/cyberspace-cs/jev-agent-routing) — inferred / agent-tooling — ⭐0
+
+## 2026-12-29T05:33:18+08:00
+- 收录总数 **793**；本次更新新增 **5**
+- `+` [OmniAI-Lab-CUHKSZ/REAL_JEV](https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV) — inferred / evaluation — ⭐339
+- `+` [zero2infinity-dev/Jev_Playground](https://github.com/zero2infinity-dev/Jev_Playground) — observed / research-models — ⭐0
+- `+` [ginxy/markov-jev](https://github.com/ginxy/markov-jev) — inferred / other — ⭐0
+- `+` [nadavsbz/jev-xauusd](https://github.com/nadavsbz/jev-xauusd) — inferred / routing-guardrails — ⭐0
+- `+` [tanmay958/jev-video-bisect](https://github.com/tanmay958/jev-video-bisect) — inferred / apps-demos — ⭐0
