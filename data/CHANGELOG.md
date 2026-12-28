@@ -13576,3 +13576,13 @@
 - 收录总数 **791**；本次更新新增 **2**
 - `+` [ctaxnagomi/dgui-hypermem](https://github.com/ctaxnagomi/dgui-hypermem) — inferred / agent-tooling — ⭐3
 - `+` [flagsheikhemporium/mrjian](https://github.com/flagsheikhemporium/mrjian) — observed / other — ⭐0
+
+## 2026-12-28T12:35:41+08:00
+- 收录总数 **794**；本次更新新增 **7**
+- `+` [AkashPriyadarshii/jev-scout](https://github.com/AkashPriyadarshii/jev-scout) — observed / community-sdk — ⭐6
+- `+` [atharvb7/proofgate](https://github.com/atharvb7/proofgate) — unverified / agent-tooling — ⭐3
+- `+` [AkashPriyadarshii/jev-stars](https://github.com/AkashPriyadarshii/jev-stars) — inferred / community-sdk — ⭐1
+- `+` [chez-shanpu/typesafeai-go](https://github.com/chez-shanpu/typesafeai-go) — observed / community-sdk — ⭐1
+- `+` [camilothomas/jev-runway](https://github.com/camilothomas/jev-runway) — inferred / community-sdk — ⭐0
+- `+` [jordykoppen/jev-compaction](https://github.com/jordykoppen/jev-compaction) — inferred / agent-tooling — ⭐0
+- `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
