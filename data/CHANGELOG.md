@@ -13667,3 +13667,11 @@
 - `+` [ginxy/markov-jev](https://github.com/ginxy/markov-jev) — inferred / other — ⭐0
 - `+` [nadavsbz/jev-xauusd](https://github.com/nadavsbz/jev-xauusd) — inferred / routing-guardrails — ⭐0
 - `+` [tanmay958/jev-video-bisect](https://github.com/tanmay958/jev-video-bisect) — inferred / apps-demos — ⭐0
+
+## 2026-12-29T07:39:38+08:00
+- 收录总数 **796**；本次更新新增 **5**
+- `+` [altryne/jevify](https://github.com/altryne/jevify) — inferred / agent-tooling — ⭐54
+- `+` [cyberofficial/dsh-plugin-jev](https://github.com/cyberofficial/dsh-plugin-jev) — inferred / agent-tooling — ⭐14
+- `+` [TraxSharp/Trax](https://github.com/TraxSharp/Trax) — inferred / community-sdk — ⭐9
+- `+` [coo-quack/vigilant-heron](https://github.com/coo-quack/vigilant-heron) — unverified / other — ⭐3
+- `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
