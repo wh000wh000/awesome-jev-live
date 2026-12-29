@@ -13706,3 +13706,16 @@
 - `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
 - `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
 - `+` [eqeqeqr/JevMCPBridge](https://github.com/eqeqeqr/JevMCPBridge) — inferred / agent-tooling — ⭐0
+
+## 2026-12-29T16:09:57+08:00
+- 收录总数 **806**；本次更新新增 **10**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [qingsongcui/dsh-jev-suite](https://github.com/qingsongcui/dsh-jev-suite) — inferred / agent-tooling — ⭐0
+- `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
