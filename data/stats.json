@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-29T09:46:32+08:00",
- "total": 810,
- "new_this_tick": 16,
+ "generated_at": "2026-12-29T11:53:13+08:00",
+ "total": 800,
+ "new_this_tick": 3,
  "by_category": {
   "official-sdk": 7,
   "community-sdk": 150,
-  "agent-tooling": 247,
+  "agent-tooling": 248,
   "routing-guardrails": 57,
   "evaluation": 83,
-  "research-models": 62,
+  "research-models": 61,
   "apps-demos": 38,
-  "media-discussions": 83,
-  "other": 83
+  "media-discussions": 74,
+  "other": 82
  },
  "by_evidence": {
   "official": 18,
-  "observed": 224,
+  "observed": 215,
   "inferred": 488,
-  "unverified": 80
+  "unverified": 79
  },
  "by_tier": {
   "official": 7,
-  "community": 803
+  "community": 793
  },
  "by_language": {
-  "Python": 342,
+  "Python": 340,
   "TypeScript": 137,
-  "JavaScript": 79,
+  "JavaScript": 80,
   "Rust": 35,
-  "HTML": 29,
+  "HTML": 28,
   "Jupyter": 17,
   "Go": 14,
   "C#": 7,
@@ -49,8 +49,8 @@
   "Cuda": 1,
   "Astro": 1
  },
- "repos": 734,
+ "repos": 733,
  "models": 5,
- "discussions": 22,
- "total_stars": 195720
+ "discussions": 13,
+ "total_stars": 195297
 }

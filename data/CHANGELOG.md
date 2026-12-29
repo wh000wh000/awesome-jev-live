@@ -13694,3 +13694,9 @@
 - `+` [Jev-Engineering/jev-codex-approval](https://github.com/Jev-Engineering/jev-codex-approval) — inferred / community-sdk — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
 - `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-29T11:53:13+08:00
+- 收录总数 **800**；本次更新新增 **3**
+- `+` [light-cheng/Light-Decision-MCP](https://github.com/light-cheng/Light-Decision-MCP) — observed / agent-tooling — ⭐1
+- `+` [Jev-Engineering/jev-integration-evaluator](https://github.com/Jev-Engineering/jev-integration-evaluator) — inferred / community-sdk — ⭐1
+- `+` [eqeqeqr/JevMCPBridge-](https://github.com/eqeqeqr/JevMCPBridge-) — inferred / agent-tooling — ⭐0
