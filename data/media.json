@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:39:30+08:00",
+ "generated_at": "2026-12-30T02:49:34+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -1027,7 +1027,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T16:26:29Z"
+   "pushed_at": "2026-12-29T18:44:28Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T06:49:35Z"
+   "pushed_at": "2026-12-29T17:16:45Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T16:23:10Z"
+   "pushed_at": "2026-12-29T17:44:48Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -2487,7 +2487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T16:05:43Z"
+   "pushed_at": "2026-12-29T18:20:51Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -6723,7 +6723,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T10:13:26Z"
+   "pushed_at": "2026-12-29T18:43:04Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -6744,7 +6744,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T15:37:43Z"
+   "pushed_at": "2026-12-29T18:35:16Z"
   },
   "gh:AlenKabdislam/eventum-jev-benchmark": {
    "bundled": false,
@@ -10335,7 +10335,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T15:53:19Z"
+   "pushed_at": "2026-12-29T18:35:15Z"
   },
   "gh:unownone/jevsume": {
    "bundled": false,
@@ -11087,7 +11087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T15:57:17Z"
+   "pushed_at": "2026-12-29T17:19:06Z"
   },
   "gh:SuperInstance/cot-quilt": {
    "bundled": false,
@@ -12608,7 +12608,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T16:32:45Z"
+   "pushed_at": "2026-12-29T17:14:04Z"
   },
   "gh:maker-KK/todo-jev": {
    "bundled": false,
@@ -13662,7 +13662,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T05:55:20Z"
+   "pushed_at": "2026-12-29T17:57:47Z"
   },
   "gh:altryne/jevify": {
    "bundled": false,
@@ -14217,26 +14217,6 @@
    },
    "pushed_at": "2026-12-29T10:44:54Z"
   },
-  "gh:EventumAI/jevoodle": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-17T02:25:25Z"
-  },
   "gh:Bibinquyetdd/clef-spam-detection": {
    "bundled": false,
    "license_ok": false,
@@ -14295,7 +14275,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T12:58:41Z"
+   "pushed_at": "2026-12-29T18:43:11Z"
   },
   "gh:jiwidi/jiwo": {
    "bundled": false,
@@ -14428,7 +14408,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T15:32:36Z"
+   "pushed_at": "2026-12-29T17:58:33Z"
   },
   "gh:iJaack/jev-calendar-rust": {
    "bundled": false,
@@ -14490,6 +14470,58 @@
     "external": 0
    },
    "pushed_at": "2026-12-29T16:35:03Z"
+  },
+  "gh:cmtonkinson/jev-oneline": {
+   "bundled": false,
+   "license_ok": false,
+   "image": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "no-readme",
+   "pushed_at": "2026-12-29T18:35:51Z"
+  },
+  "gh:Vajraaaang/jev-context-compactor": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 4,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T18:39:58Z"
+  },
+  "gh:Nchodiaz/jev-quant-lab": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T17:30:57Z"
   }
  },
  "bundled_bytes": 171438712,

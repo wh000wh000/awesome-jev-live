@@ -13765,3 +13765,9 @@
 - `+` [lucasfrag/fact-checking-system-one](https://github.com/lucasfrag/fact-checking-system-one) — observed / evaluation — ⭐1
 - `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
 - `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
+
+## 2026-12-30T02:49:33+08:00
+- 收录总数 **805**；本次更新新增 **3**
+- `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / agent-tooling — ⭐0
+- `+` [cmtonkinson/jev-oneline](https://github.com/cmtonkinson/jev-oneline) — inferred / agent-tooling — ⭐0
+- `+` [Nchodiaz/jev-quant-lab](https://github.com/Nchodiaz/jev-quant-lab) — inferred / research-models — ⭐0
