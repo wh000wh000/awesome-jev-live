@@ -13700,3 +13700,9 @@
 - `+` [light-cheng/Light-Decision-MCP](https://github.com/light-cheng/Light-Decision-MCP) — observed / agent-tooling — ⭐1
 - `+` [Jev-Engineering/jev-integration-evaluator](https://github.com/Jev-Engineering/jev-integration-evaluator) — inferred / community-sdk — ⭐1
 - `+` [eqeqeqr/JevMCPBridge-](https://github.com/eqeqeqr/JevMCPBridge-) — inferred / agent-tooling — ⭐0
+
+## 2026-12-29T14:03:00+08:00
+- 收录总数 **800**；本次更新新增 **3**
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [eqeqeqr/JevMCPBridge](https://github.com/eqeqeqr/JevMCPBridge) — inferred / agent-tooling — ⭐0

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:53:14+08:00",
+ "generated_at": "2026-12-29T14:03:05+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -177,7 +177,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-28T05:31:52Z"
+   "pushed_at": "2026-12-29T05:37:18Z"
   },
   "x:tspy/2100864234523685146": {
    "bundled": true,
@@ -640,7 +640,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-26T17:02:32Z"
+   "pushed_at": "2026-12-29T04:56:47Z"
   },
   "gh:charetterat/awesome-jev-essentials": {
    "bundled": false,
@@ -946,7 +946,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T22:18:50Z"
+   "pushed_at": "2026-12-29T05:41:30Z"
   },
   "gh:Muradmustafayev-03/jev-recovery-router": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T23:47:23Z"
+   "pushed_at": "2026-12-29T05:55:37Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T03:46:11Z"
+   "pushed_at": "2026-12-29T05:56:53Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -2487,7 +2487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T21:20:37Z"
+   "pushed_at": "2026-12-29T04:10:35Z"
   },
   "gh:brainstormity/Jev-X-Sentiment-Analysis": {
    "bundled": true,
@@ -4723,7 +4723,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-25T01:18:03Z"
+   "pushed_at": "2026-12-29T05:00:17Z"
   },
   "gh:qbeka/jev-job-search": {
    "bundled": true,
@@ -6623,7 +6623,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T02:17:45Z"
+   "pushed_at": "2026-12-29T04:37:44Z"
   },
   "gh:KantaHayashiAI/jev-does-not-play-dice": {
    "bundled": false,
@@ -7080,7 +7080,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T21:29:51Z"
+   "pushed_at": "2026-12-29T04:53:40Z"
   },
   "gh:ronisaguey-ux/Laya-jev-mcp": {
    "bundled": false,
@@ -10649,7 +10649,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T03:45:12Z"
+   "pushed_at": "2026-12-29T05:56:27Z"
   },
   "gh:ak--47/ak-jev": {
    "bundled": false,
@@ -11938,7 +11938,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T00:42:54Z"
+   "pushed_at": "2026-12-29T04:34:26Z"
   },
   "gh:ajaman190/lumen": {
    "bundled": false,
@@ -12710,7 +12710,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T15:42:29Z"
+   "pushed_at": "2026-12-29T05:19:35Z"
   },
   "gh:liuyang19900520/super-mario-jev-test": {
    "bundled": true,
@@ -12872,7 +12872,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T01:46:48Z"
+   "pushed_at": "2026-12-29T05:54:10Z"
   },
   "gh:Ordo-Engine/Ordo": {
    "bundled": true,
@@ -12915,26 +12915,6 @@
    },
    "pushed_at": "2026-12-27T03:59:07Z"
   },
-  "gh:jcbritton23/jev-mentalbench-study": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-27T11:51:15Z"
-  },
   "gh:lirantal/discoprint": {
    "bundled": true,
    "license_ok": true,
@@ -12973,7 +12953,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T03:39:00Z"
+   "pushed_at": "2026-12-29T05:04:13Z"
   },
   "gh:xxynet/kira-ai-plugin-jev": {
    "bundled": false,
@@ -13782,26 +13762,6 @@
    },
    "pushed_at": "2026-12-28T17:07:31Z"
   },
-  "gh:backmeupplz/jev_antispam_bot": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-28T14:21:34Z"
-  },
   "gh:SimpleJev/JevAny": {
    "bundled": true,
    "license_ok": true,
@@ -14047,7 +14007,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T02:26:07Z"
+   "pushed_at": "2026-12-29T04:25:40Z"
   },
   "gh:OmniAI-Lab-CUHKSZ/REAL_JEV": {
    "bundled": false,
@@ -14147,7 +14107,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T02:42:35Z"
+   "pushed_at": "2026-12-29T05:55:20Z"
   },
   "gh:altryne/jevify": {
    "bundled": false,
@@ -14227,7 +14187,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T22:06:13Z"
+   "pushed_at": "2026-12-29T05:02:23Z"
   },
   "gh:Jev-Engineering/jev-context-fabric": {
    "bundled": false,
@@ -14409,7 +14369,27 @@
    },
    "pushed_at": "2026-12-29T02:53:13Z"
   },
-  "gh:eqeqeqr/JevMCPBridge-": {
+  "gh:allenporter/home-assistant-laya": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T03:01:07Z"
+  },
+  "gh:eqeqeqr/JevMCPBridge": {
    "bundled": false,
    "license_ok": false,
    "image": "",
@@ -14419,9 +14399,29 @@
     "poster": ""
    },
    "source": "no-readme",
-   "pushed_at": "2026-12-29T03:47:30Z"
+   "pushed_at": "2026-12-29T03:52:39Z"
+  },
+  "gh:armandodollia/ha-jev-voice-pipeline": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "media/armandodollia--ha-jev-voice-pipeline/bf06b73fb81bd9b0.png",
+   "image_alt": "armandodollia/ha-jev-voice-pipeline screenshot",
+   "image_source": "https://raw.githubusercontent.com/armandodollia/ha-jev-voice-pipeline/main/docs/assets/gvs5h-dec2026-cluster-benchmarks.png",
+   "video": {
+    "state": "external",
+    "src": "https://www.youtube.com/watch?v=bcGO7xre46o",
+    "poster": "media/armandodollia--ha-jev-voice-pipeline/bf06b73fb81bd9b0.png"
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 4,
+    "videos": 0,
+    "external": 1
+   },
+   "pushed_at": "2026-12-29T04:34:50Z"
   }
  },
- "bundled_bytes": 181782175,
- "bundled_files": 267
+ "bundled_bytes": 182322987,
+ "bundled_files": 268
 }
