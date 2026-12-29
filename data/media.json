@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:55:55+08:00",
+ "generated_at": "2026-12-30T07:03:44+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T20:10:53Z"
+   "pushed_at": "2026-12-29T22:04:10Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -768,7 +768,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T12:49:43Z"
+   "pushed_at": "2026-12-29T22:17:34Z"
   },
   "gh:OmniJev/OneJev": {
    "bundled": false,
@@ -880,7 +880,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T19:55:14Z"
+   "pushed_at": "2026-12-29T22:36:57Z"
   },
   "gh:ZeroX-01/jev-atlas": {
    "bundled": false,
@@ -1047,7 +1047,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-28T21:45:06Z"
+   "pushed_at": "2026-12-29T22:48:36Z"
   },
   "gh:chenrui333/jev-docs": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T17:16:45Z"
+   "pushed_at": "2026-12-29T22:35:04Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T20:47:54Z"
+   "pushed_at": "2026-12-29T21:49:03Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -6689,7 +6689,7 @@
    "bundled": true,
    "license_ok": true,
    "license": "MIT",
-   "image": "media/ms1963--mercury-agent-featuring-jev/979a83e3ec9b4a41.png",
+   "image": "media/ms1963--mercury-agent-featuring-jev/d3d9f63a85c590a7.png",
    "image_alt": "ms1963/Mercury-Agent-featuring-Jev screenshot",
    "image_source": "https://raw.githubusercontent.com/ms1963/Mercury-Agent-featuring-Jev/main/docs/screenshots/budgets.png",
    "video": {
@@ -6703,7 +6703,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T19:14:25Z"
+   "pushed_at": "2026-12-29T22:56:35Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -6724,7 +6724,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T19:37:09Z"
+   "pushed_at": "2026-12-29T22:56:44Z"
   },
   "gh:AlenKabdislam/eventum-jev-benchmark": {
    "bundled": false,
@@ -10315,7 +10315,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T20:38:22Z"
+   "pushed_at": "2026-12-29T22:56:49Z"
   },
   "gh:unownone/jevsume": {
    "bundled": false,
@@ -10476,7 +10476,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T11:03:51Z"
+   "pushed_at": "2026-12-29T21:07:28Z"
   },
   "gh:internet-projects/glide-mlx": {
    "bundled": false,
@@ -10609,7 +10609,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T16:29:30Z"
+   "pushed_at": "2026-12-29T22:48:11Z"
   },
   "gh:ak--47/ak-jev": {
    "bundled": false,
@@ -10815,26 +10815,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-21T18:43:25Z"
-  },
-  "gh:ismaelsoilet/jev-harness": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 1,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-20T16:36:00Z"
   },
   "gh:YuyaForest/JEV-Prompt-Injection-Guardian": {
    "bundled": false,
@@ -13842,7 +13822,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T14:19:01Z"
+   "pushed_at": "2026-12-29T22:56:12Z"
   },
   "gh:eqeqeqr/JevMCPBridge": {
    "bundled": false,
@@ -14543,7 +14523,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T19:20:36Z"
+   "pushed_at": "2026-12-29T22:40:58Z"
   },
   "gh:jcarlosrodicio/subq-vs-jev": {
    "bundled": false,
@@ -14564,8 +14544,108 @@
     "external": 0
    },
    "pushed_at": "2026-12-29T19:02:23Z"
+  },
+  "gh:sh4i-yurei/jev-decision-layer": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T22:52:50Z"
+  },
+  "gh:matteo8p/system-one-tool-search": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T22:47:32Z"
+  },
+  "gh:lymagics/jev-gate": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 2,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T19:58:41Z"
+  },
+  "gh:Jennifer249/jev-metrics-d": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "NOASSERTION",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T21:01:42Z"
+  },
+  "gh:Jennifer249/jev-metrics-go": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-29T20:57:04Z"
   }
  },
- "bundled_bytes": 175603172,
+ "bundled_bytes": 175580503,
  "bundled_files": 268
 }

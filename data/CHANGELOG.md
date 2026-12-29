@@ -13780,3 +13780,11 @@
 - `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
 - `+` [arterialist/jev-robot](https://github.com/arterialist/jev-robot) — inferred / routing-guardrails — ⭐0
 - `+` [RadixILS-Dev/typesafe-sdk-go](https://github.com/RadixILS-Dev/typesafe-sdk-go) — observed / community-sdk — ⭐0
+
+## 2026-12-30T07:03:42+08:00
+- 收录总数 **811**；本次更新新增 **5**
+- `+` [sh4i-yurei/jev-decision-layer](https://github.com/sh4i-yurei/jev-decision-layer) — inferred / community-sdk — ⭐0
+- `+` [lymagics/jev-gate](https://github.com/lymagics/jev-gate) — inferred / routing-guardrails — ⭐0
+- `+` [Jennifer249/jev-metrics-d](https://github.com/Jennifer249/jev-metrics-d) — inferred / evaluation — ⭐0
+- `+` [Jennifer249/jev-metrics-go](https://github.com/Jennifer249/jev-metrics-go) — inferred / evaluation — ⭐0
+- `+` [matteo8p/system-one-tool-search](https://github.com/matteo8p/system-one-tool-search) — observed / agent-tooling — ⭐0
