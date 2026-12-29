@@ -13758,3 +13758,10 @@
 - `+` [SanHsien/jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis) — inferred / apps-demos — ⭐1
 - `+` [StealthTensor/beat-jev](https://github.com/StealthTensor/beat-jev) — inferred / apps-demos — ⭐0
 - `+` [happydesk213124/JevArchive2](https://github.com/happydesk213124/JevArchive2) — inferred / other — ⭐0
+
+## 2026-12-30T00:39:28+08:00
+- 收录总数 **805**；本次更新新增 **4**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐13
+- `+` [lucasfrag/fact-checking-system-one](https://github.com/lucasfrag/fact-checking-system-one) — observed / evaluation — ⭐1
+- `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
+- `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
