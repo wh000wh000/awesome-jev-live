@@ -13675,3 +13675,22 @@
 - `+` [TraxSharp/Trax](https://github.com/TraxSharp/Trax) — inferred / community-sdk — ⭐9
 - `+` [coo-quack/vigilant-heron](https://github.com/coo-quack/vigilant-heron) — unverified / other — ⭐3
 - `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
+
+## 2026-12-29T09:46:32+08:00
+- 收录总数 **810**；本次更新新增 **16**
+- `+` [We’re releasing Jev 1.14.0 along with experimental features for dreamers](https://news.ycombinator.com/item?id=50095353) — observed / media-discussions — ⭐335
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jev-Engineering/jev-311-heatmap](https://github.com/Jev-Engineering/jev-311-heatmap) — inferred / research-models — ⭐3
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
+- `+` [Jev-Engineering/jev-prune-kit](https://github.com/Jev-Engineering/jev-prune-kit) — inferred / community-sdk — ⭐1
+- `+` [Jev-Engineering/jev-context-fabric](https://github.com/Jev-Engineering/jev-context-fabric) — inferred / community-sdk — ⭐1
+- `+` [technomad641/play-with-jev](https://github.com/technomad641/play-with-jev) — inferred / evaluation — ⭐0
+- `+` [Jev-Engineering/jev-codex-approval](https://github.com/Jev-Engineering/jev-codex-approval) — inferred / community-sdk — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+- `+` [DesignIntelStudio/jev-model-watch](https://github.com/DesignIntelStudio/jev-model-watch) — inferred / routing-guardrails — ⭐0
