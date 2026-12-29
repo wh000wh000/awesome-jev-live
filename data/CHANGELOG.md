@@ -13728,3 +13728,17 @@
 - `+` [dengzhe-hou/EEGJev](https://github.com/dengzhe-hou/EEGJev) — inferred / evaluation — ⭐4
 - `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
 - `+` [luw2007/pi-jev-suggest](https://github.com/luw2007/pi-jev-suggest) — inferred / other — ⭐0
+
+## 2026-12-29T20:25:37+08:00
+- 收录总数 **798**；本次更新新增 **11**
+- `+` [romiluz13/jevmory](https://github.com/romiluz13/jevmory) — unverified / community-sdk — ⭐13
+- `+` [7starsseeker/dsh-fact-check](https://github.com/7starsseeker/dsh-fact-check) — inferred / agent-tooling — ⭐6
+- `+` [G0-0000/pi-subagent-jev](https://github.com/G0-0000/pi-subagent-jev) — inferred / agent-tooling — ⭐1
+- `+` [danfry1/jev-triage](https://github.com/danfry1/jev-triage) — inferred / routing-guardrails — ⭐1
+- `+` [Holovkat/jev-mark](https://github.com/Holovkat/jev-mark) — inferred / evaluation — ⭐0
+- `+` [gjy1992/dsh-jev](https://github.com/gjy1992/dsh-jev) — inferred / agent-tooling — ⭐0
+- `+` [JWE24-code/dsh-jev-loop](https://github.com/JWE24-code/dsh-jev-loop) — inferred / agent-tooling — ⭐0
+- `+` [kkdev92/jev-dotnet](https://github.com/kkdev92/jev-dotnet) — inferred / community-sdk — ⭐0
+- `+` [EventumAI/jevoodle](https://github.com/EventumAI/jevoodle) — observed / apps-demos — ⭐0
+- `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+- `+` [Bibinquyetdd/clef-spam-detection](https://github.com/Bibinquyetdd/clef-spam-detection) — observed / other — ⭐0
