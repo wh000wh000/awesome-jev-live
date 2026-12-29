@@ -13771,3 +13771,12 @@
 - `+` [Vajraaaang/jev-context-compactor](https://github.com/Vajraaaang/jev-context-compactor) — inferred / agent-tooling — ⭐0
 - `+` [cmtonkinson/jev-oneline](https://github.com/cmtonkinson/jev-oneline) — inferred / agent-tooling — ⭐0
 - `+` [Nchodiaz/jev-quant-lab](https://github.com/Nchodiaz/jev-quant-lab) — inferred / research-models — ⭐0
+
+## 2026-12-30T04:55:52+08:00
+- 收录总数 **807**；本次更新新增 **6**
+- `+` [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) — inferred / agent-tooling — ⭐32
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
+- `+` [jcarlosrodicio/subq-vs-jev](https://github.com/jcarlosrodicio/subq-vs-jev) — inferred / research-models — ⭐1
+- `+` [Herrscherd/herrscher-jev-compactor](https://github.com/Herrscherd/herrscher-jev-compactor) — inferred / agent-tooling — ⭐0
+- `+` [arterialist/jev-robot](https://github.com/arterialist/jev-robot) — inferred / routing-guardrails — ⭐0
+- `+` [RadixILS-Dev/typesafe-sdk-go](https://github.com/RadixILS-Dev/typesafe-sdk-go) — observed / community-sdk — ⭐0
