@@ -13719,3 +13719,12 @@
 - `+` [JEV: Type Safe AI](https://news.ycombinator.com/item?id=50106296) — observed / media-discussions — ⭐2
 - `+` [qingsongcui/dsh-jev-suite](https://github.com/qingsongcui/dsh-jev-suite) — inferred / agent-tooling — ⭐0
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+
+## 2026-12-29T18:18:23+08:00
+- 收录总数 **797**；本次更新新增 **6**
+- `+` [BeatAPI/awesome-jev](https://github.com/BeatAPI/awesome-jev) — inferred / community-sdk — ⭐74
+- `+` [umstek/zero-shot-ie-bench](https://github.com/umstek/zero-shot-ie-bench) — inferred / evaluation — ⭐10
+- `+` [mmornati/system-one-router](https://github.com/mmornati/system-one-router) — unverified / community-sdk — ⭐6
+- `+` [dengzhe-hou/EEGJev](https://github.com/dengzhe-hou/EEGJev) — inferred / evaluation — ⭐4
+- `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
+- `+` [luw2007/pi-jev-suggest](https://github.com/luw2007/pi-jev-suggest) — inferred / other — ⭐0
