@@ -13861,3 +13861,17 @@
 - `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
 - `+` [Jev-Engineering/jev-codex-approval](https://github.com/Jev-Engineering/jev-codex-approval) — inferred / community-sdk — ⭐0
 - …另有 26 条新增
+
+## 2026-12-31T00:24:48+08:00
+- 收录总数 **807**；本次更新新增 **11**
+- `+` [BeatAPI/awesome-jev](https://github.com/BeatAPI/awesome-jev) — inferred / community-sdk — ⭐74
+- `+` [LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem) — observed / agent-tooling — ⭐2
+- `+` [Jev-Engineering/jev-prune-kit](https://github.com/Jev-Engineering/jev-prune-kit) — inferred / community-sdk — ⭐1
+- `+` [jevplay-games/jev-tic-tac-toe](https://github.com/jevplay-games/jev-tic-tac-toe) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-minesweeper](https://github.com/jevplay-games/jev-minesweeper) — inferred / research-models — ⭐0
+- `+` [jevplay-games/jev-2048-arcade](https://github.com/jevplay-games/jev-2048-arcade) — inferred / community-sdk — ⭐0
+- `+` [W2GenAI-Lab/RestoreJev](https://github.com/W2GenAI-Lab/RestoreJev) — inferred / agent-tooling — ⭐0
+- `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+- `+` [nadavsbz/jev-xauusd](https://github.com/nadavsbz/jev-xauusd) — inferred / routing-guardrails — ⭐0
+- `+` [Jev-Engineering/jev-contact-tournament](https://github.com/Jev-Engineering/jev-contact-tournament) — inferred / community-sdk — ⭐0
+- `+` [jmschnei/n4c-decision-broker](https://github.com/jmschnei/n4c-decision-broker) — observed / other — ⭐0
