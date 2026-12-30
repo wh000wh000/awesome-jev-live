@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:10:35+08:00",
+ "generated_at": "2026-12-30T11:20:36+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T22:04:10Z"
+   "pushed_at": "2026-12-30T02:18:17Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -1027,7 +1027,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T19:13:59Z"
+   "pushed_at": "2026-12-30T01:36:18Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1047,7 +1047,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T22:48:36Z"
+   "pushed_at": "2026-12-30T01:39:20Z"
   },
   "gh:chenrui333/jev-docs": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T00:12:23Z"
+   "pushed_at": "2026-12-30T02:58:57Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1167,7 +1167,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-14T15:09:50Z"
+   "pushed_at": "2026-12-30T02:44:03Z"
   },
   "gh:slavabars/decision-cascade": {
    "bundled": true,
@@ -1208,7 +1208,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T20:14:24Z"
+   "pushed_at": "2026-12-30T01:44:37Z"
   },
   "gh:agarwalastitwa027-svg/mini-jev-multimodal": {
    "bundled": false,
@@ -1527,7 +1527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T00:45:53Z"
+   "pushed_at": "2026-12-30T03:02:11Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -4723,7 +4723,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T00:42:45Z"
+   "pushed_at": "2026-12-30T02:13:25Z"
   },
   "gh:Sarim-MBZUAI/awesome-jev-security": {
    "bundled": false,
@@ -7020,7 +7020,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-28T02:43:11Z"
+   "pushed_at": "2026-12-30T02:45:25Z"
   },
   "gh:ACs-del/jev-mcp-starter": {
    "bundled": false,
@@ -7060,7 +7060,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T04:53:40Z"
+   "pushed_at": "2026-12-30T02:57:15Z"
   },
   "gh:ronisaguey-ux/Laya-jev-mcp": {
    "bundled": false,
@@ -9944,26 +9944,6 @@
    },
    "pushed_at": "2026-10-20T08:32:03Z"
   },
-  "gh:itc-steve/pi-herdr-jev": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 2,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-26T18:02:47Z"
-  },
   "gh:Mfrostbutter/jev-n8n-patterns": {
    "bundled": false,
    "license_ok": true,
@@ -10609,7 +10589,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-30T00:38:53Z"
+   "pushed_at": "2026-12-30T03:11:20Z"
   },
   "gh:ak--47/ak-jev": {
    "bundled": false,
@@ -11109,7 +11089,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T07:48:51Z"
+   "pushed_at": "2026-12-30T02:59:09Z"
   },
   "gh:Hyper-AI-Lab/openclaw-jev": {
    "bundled": true,
@@ -12547,7 +12527,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T00:55:56Z"
+   "pushed_at": "2026-12-30T02:03:34Z"
   },
   "gh:Ordo-Engine/Ordo": {
    "bundled": true,
@@ -12791,12 +12771,12 @@
    "pushed_at": "2026-12-29T20:12:19Z"
   },
   "gh:naturalintell/instinctbench": {
-   "bundled": false,
+   "bundled": true,
    "license_ok": true,
    "license": "Apache-2.0",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
+   "image": "media/naturalintell--instinctbench/be3c1433587543b8.png",
+   "image_alt": "naturalintell/instinctbench screenshot",
+   "image_source": "https://raw.githubusercontent.com/naturalintell/instinctbench/main/site/natural-intelligence.png",
    "video": {
     "state": "none",
     "src": "",
@@ -12804,11 +12784,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 0,
+    "images": 6,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T03:30:26Z"
+   "pushed_at": "2026-12-30T02:41:44Z"
   },
   "gh:ctaxnagomi/dgui-hypermem": {
    "bundled": false,
@@ -13522,26 +13502,6 @@
    },
    "pushed_at": "2026-12-28T19:43:42Z"
   },
-  "gh:tanmay958/jev-video-bisect": {
-   "bundled": false,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-28T20:08:19Z"
-  },
   "gh:ginxy/markov-jev": {
    "bundled": false,
    "license_ok": false,
@@ -13800,7 +13760,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T22:56:12Z"
+   "pushed_at": "2026-12-30T03:03:34Z"
   },
   "gh:eqeqeqr/JevMCPBridge": {
    "bundled": false,
@@ -14175,19 +14135,6 @@
    },
    "pushed_at": "2026-10-10T18:44:55Z"
   },
-  "gh:dongtsi/awesome-trustworthy-jev": {
-   "bundled": false,
-   "license_ok": false,
-   "image": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "link-list (no own media)",
-   "pushed_at": "2026-12-29T13:17:04Z"
-  },
   "gh:StealthTensor/beat-jev": {
    "bundled": true,
    "license_ok": true,
@@ -14481,7 +14428,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T00:44:29Z"
+   "pushed_at": "2026-12-30T02:34:43Z"
   },
   "gh:jcarlosrodicio/subq-vs-jev": {
    "bundled": false,
@@ -14621,9 +14568,29 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-29T22:33:42Z"
+   "pushed_at": "2026-12-30T01:30:52Z"
+  },
+  "gh:synrdev/nemu-llm-monid-jev": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/synrdev--nemu-llm-monid-jev/0c32cfa0d931a391.webp",
+   "image_alt": "synrdev/nemu-llm-monid-jev screenshot",
+   "image_source": "https://raw.githubusercontent.com/synrdev/nemu-llm-monid-jev/main/docs/assets/banner.webp",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 2,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-30T03:12:43Z"
   }
  },
- "bundled_bytes": 173638043,
- "bundled_files": 266
+ "bundled_bytes": 173670298,
+ "bundled_files": 268
 }

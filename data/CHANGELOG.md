@@ -13792,3 +13792,7 @@
 ## 2026-12-30T09:10:34+08:00
 - 收录总数 **810**；本次更新新增 **1**
 - `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
+
+## 2026-12-30T11:20:29+08:00
+- 收录总数 **808**；本次更新新增 **1**
+- `+` [synrdev/nemu-llm-monid-jev](https://github.com/synrdev/nemu-llm-monid-jev) — inferred / agent-tooling — ⭐0
