@@ -13806,3 +13806,13 @@
 - `+` [xiaoxiaoyu589-dev/SillyTavern-NGB-Jev](https://github.com/xiaoxiaoyu589-dev/SillyTavern-NGB-Jev) — inferred / other — ⭐0
 - `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
 - `+` [StoneHub/jev-tab-organizer](https://github.com/StoneHub/jev-tab-organizer) — inferred / other — ⭐0
+
+## 2026-12-30T15:34:00+08:00
+- 收录总数 **803**；本次更新新增 **7**
+- `+` [xz-dev/pi-jev-todo-audit](https://github.com/xz-dev/pi-jev-todo-audit) — inferred / agent-tooling — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [MinjaeKIM753/jev-llmcall](https://github.com/MinjaeKIM753/jev-llmcall) — inferred / routing-guardrails — ⭐1
+- `+` [xz-dev/pi-llm-as-jev](https://github.com/xz-dev/pi-llm-as-jev) — inferred / other — ⭐1
+- `+` [Fosterwerks-hq2/fosterwerks-jev-bench](https://github.com/Fosterwerks-hq2/fosterwerks-jev-bench) — inferred / agent-tooling — ⭐0
+- `+` [garrettsiegel/codex-jev-advisor](https://github.com/garrettsiegel/codex-jev-advisor) — inferred / agent-tooling — ⭐0
+- `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
