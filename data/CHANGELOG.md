@@ -13788,3 +13788,7 @@
 - `+` [Jennifer249/jev-metrics-d](https://github.com/Jennifer249/jev-metrics-d) — inferred / evaluation — ⭐0
 - `+` [Jennifer249/jev-metrics-go](https://github.com/Jennifer249/jev-metrics-go) — inferred / evaluation — ⭐0
 - `+` [matteo8p/system-one-tool-search](https://github.com/matteo8p/system-one-tool-search) — observed / agent-tooling — ⭐0
+
+## 2026-12-30T09:10:34+08:00
+- 收录总数 **810**；本次更新新增 **1**
+- `+` [backmeupplz/jev_antispam_bot](https://github.com/backmeupplz/jev_antispam_bot) — inferred / routing-guardrails — ⭐22
