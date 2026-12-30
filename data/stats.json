@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-30T17:42:01+08:00",
- "total": 803,
- "new_this_tick": 6,
+ "generated_at": "2026-12-30T20:05:09+08:00",
+ "total": 764,
+ "new_this_tick": 4,
  "by_category": {
   "official-sdk": 7,
-  "community-sdk": 150,
-  "agent-tooling": 248,
-  "routing-guardrails": 55,
-  "evaluation": 88,
-  "research-models": 60,
-  "apps-demos": 37,
-  "media-discussions": 76,
-  "other": 82
+  "community-sdk": 148,
+  "agent-tooling": 243,
+  "routing-guardrails": 47,
+  "evaluation": 83,
+  "research-models": 40,
+  "apps-demos": 39,
+  "media-discussions": 74,
+  "other": 83
  },
  "by_evidence": {
   "official": 18,
-  "observed": 212,
-  "inferred": 493,
-  "unverified": 80
+  "observed": 206,
+  "inferred": 461,
+  "unverified": 79
  },
  "by_tier": {
   "official": 7,
-  "community": 796
+  "community": 757
  },
  "by_language": {
-  "Python": 337,
-  "TypeScript": 138,
-  "JavaScript": 82,
+  "Python": 316,
+  "TypeScript": 131,
+  "JavaScript": 83,
   "Rust": 34,
-  "HTML": 30,
-  "Jupyter": 16,
-  "Go": 16,
+  "HTML": 28,
+  "Go": 15,
+  "Jupyter": 13,
   "C#": 8,
   "Shell": 5,
   "PHP": 5,
@@ -40,18 +40,18 @@
   "TeX": 4,
   "PowerShell": 3,
   "XS": 2,
-  "CSS": 2,
   "C++": 2,
   "Pascal": 1,
   "Ruby": 1,
   "Haskell": 1,
   "Kotlin": 1,
+  "CSS": 1,
   "Cuda": 1,
   "D": 1,
   "Astro": 1
  },
- "repos": 734,
+ "repos": 697,
  "models": 5,
- "discussions": 15,
- "total_stars": 195716
+ "discussions": 13,
+ "total_stars": 195585
 }

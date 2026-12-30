@@ -13825,3 +13825,10 @@
 - `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
 - `+` [synrdev/nemu-llm-monid-jev](https://github.com/synrdev/nemu-llm-monid-jev) — inferred / agent-tooling — ⭐0
 - `+` [AndresRubio/jev-test](https://github.com/AndresRubio/jev-test) — inferred / community-sdk — ⭐0
+
+## 2026-12-30T20:05:09+08:00
+- 收录总数 **764**；本次更新新增 **4**
+- `+` [ai-ecoverse/jev-omni.js](https://github.com/ai-ecoverse/jev-omni.js) — inferred / apps-demos — ⭐3
+- `+` [Towzai/dsh-memory-jev](https://github.com/Towzai/dsh-memory-jev) — inferred / agent-tooling — ⭐0
+- `+` [Tanishqgoyal409/jev-csv](https://github.com/Tanishqgoyal409/jev-csv) — inferred / other — ⭐0
+- `+` [saber23324/DeJev-4B](https://github.com/saber23324/DeJev-4B) — inferred / apps-demos — ⭐0
