@@ -13816,3 +13816,12 @@
 - `+` [Fosterwerks-hq2/fosterwerks-jev-bench](https://github.com/Fosterwerks-hq2/fosterwerks-jev-bench) — inferred / agent-tooling — ⭐0
 - `+` [garrettsiegel/codex-jev-advisor](https://github.com/garrettsiegel/codex-jev-advisor) — inferred / agent-tooling — ⭐0
 - `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
+
+## 2026-12-30T17:42:01+08:00
+- 收录总数 **803**；本次更新新增 **6**
+- `+` [marcreichel/laya-php](https://github.com/marcreichel/laya-php) — inferred / community-sdk — ⭐118
+- `+` [jesset/pi-verdict](https://github.com/jesset/pi-verdict) — inferred / agent-tooling — ⭐18
+- `+` [vibefilter/filament](https://github.com/vibefilter/filament) — inferred / community-sdk — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [synrdev/nemu-llm-monid-jev](https://github.com/synrdev/nemu-llm-monid-jev) — inferred / agent-tooling — ⭐0
+- `+` [AndresRubio/jev-test](https://github.com/AndresRubio/jev-test) — inferred / community-sdk — ⭐0
