@@ -13832,3 +13832,32 @@
 - `+` [Towzai/dsh-memory-jev](https://github.com/Towzai/dsh-memory-jev) — inferred / agent-tooling — ⭐0
 - `+` [Tanishqgoyal409/jev-csv](https://github.com/Tanishqgoyal409/jev-csv) — inferred / other — ⭐0
 - `+` [saber23324/DeJev-4B](https://github.com/saber23324/DeJev-4B) — inferred / apps-demos — ⭐0
+
+## 2026-12-30T22:16:06+08:00
+- 收录总数 **807**；本次更新新增 **51**
+- `+` [MiaoWuNYA/rikkahub-sillytavern-android](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) — unverified / community-sdk — ⭐318
+- `+` [hunkim/solar-mini4-jev](https://github.com/hunkim/solar-mini4-jev) — inferred / research-models — ⭐44
+- `+` [atoma-run/atoma](https://github.com/atoma-run/atoma) — inferred / agent-tooling — ⭐21
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [ljwwwiop/JEV-mini](https://github.com/ljwwwiop/JEV-mini) — inferred / research-models — ⭐7
+- `+` [caijinchun/nanojev-arena](https://github.com/caijinchun/nanojev-arena) — observed / agent-tooling — ⭐7
+- `+` [smixs/jevchik](https://github.com/smixs/jevchik) — unverified / research-models — ⭐6
+- `+` [deep-diver/mini-jev](https://github.com/deep-diver/mini-jev) — inferred / research-models — ⭐5
+- `+` [act-bro/minicpm5-2b-jev](https://github.com/act-bro/minicpm5-2b-jev) — inferred / research-models — ⭐3
+- `+` [Han-1413141/dsh-jev-thinkout](https://github.com/Han-1413141/dsh-jev-thinkout) — inferred / agent-tooling — ⭐3
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [vicfei/minimind-jev](https://github.com/vicfei/minimind-jev) — inferred / research-models — ⭐2
+- `+` [NerdishShah/playwright-cli-jev-bakeoff](https://github.com/NerdishShah/playwright-cli-jev-bakeoff) — inferred / community-sdk — ⭐2
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [Howardyh/gemini-codex-jev](https://github.com/Howardyh/gemini-codex-jev) — inferred / community-sdk — ⭐1
+- `+` [Jev-Engineering/jev-context-fabric](https://github.com/Jev-Engineering/jev-context-fabric) — inferred / community-sdk — ⭐1
+- `+` [Frank-Funney/mini-jev](https://github.com/Frank-Funney/mini-jev) — inferred / research-models — ⭐1
+- `+` [welcomeenjoy75-hue/mini-jev](https://github.com/welcomeenjoy75-hue/mini-jev) — inferred / research-models — ⭐1
+- `+` [alperenerol/jev-1.13-mini-benchmark](https://github.com/alperenerol/jev-1.13-mini-benchmark) — observed / routing-guardrails — ⭐1
+- `+` [SENZO-NCEKANA/jev-triage-benchmark](https://github.com/SENZO-NCEKANA/jev-triage-benchmark) — inferred / routing-guardrails — ⭐1
+- `+` [DarkisuSu/Jev-Claude-Router](https://github.com/DarkisuSu/Jev-Claude-Router) — inferred / agent-tooling — ⭐1
+- `+` [jevplay-games/jev-sudoku-analytics](https://github.com/jevplay-games/jev-sudoku-analytics) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-dots-and-boxes](https://github.com/jevplay-games/jev-dots-and-boxes) — inferred / research-models — ⭐0
+- `+` [jevplay-games/jev-checkers-analytics](https://github.com/jevplay-games/jev-checkers-analytics) — inferred / apps-demos — ⭐0
+- `+` [Jev-Engineering/jev-codex-approval](https://github.com/Jev-Engineering/jev-codex-approval) — inferred / community-sdk — ⭐0
+- …另有 26 条新增
