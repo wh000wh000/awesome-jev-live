@@ -13888,3 +13888,12 @@
 - 收录总数 **807**；本次更新新增 **2**
 - `+` [choyiny/decidebench](https://github.com/choyiny/decidebench) — unverified / evaluation — ⭐3
 - `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
+
+## 2026-12-31T06:50:58+08:00
+- 收录总数 **800**；本次更新新增 **6**
+- `+` [strands-agents/strands-decider](https://github.com/strands-agents/strands-decider) — observed / agent-tooling — ⭐1407
+- `+` [armandodollia/ha-jev-voice-pipeline](https://github.com/armandodollia/ha-jev-voice-pipeline) — inferred / apps-demos — ⭐2
+- `+` [twilso24/jev_router](https://github.com/twilso24/jev_router) — inferred / agent-tooling — ⭐1
+- `+` [cyanheads/jev-harness](https://github.com/cyanheads/jev-harness) — inferred / community-sdk — ⭐0
+- `+` [garrettsiegel/codex-jev-advisor](https://github.com/garrettsiegel/codex-jev-advisor) — inferred / agent-tooling — ⭐0
+- `+` [HarleyBartles/sheg](https://github.com/HarleyBartles/sheg) — observed / apps-demos — ⭐0
