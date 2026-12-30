@@ -13875,3 +13875,11 @@
 - `+` [nadavsbz/jev-xauusd](https://github.com/nadavsbz/jev-xauusd) — inferred / routing-guardrails — ⭐0
 - `+` [Jev-Engineering/jev-contact-tournament](https://github.com/Jev-Engineering/jev-contact-tournament) — inferred / community-sdk — ⭐0
 - `+` [jmschnei/n4c-decision-broker](https://github.com/jmschnei/n4c-decision-broker) — observed / other — ⭐0
+
+## 2026-12-31T02:34:31+08:00
+- 收录总数 **807**；本次更新新增 **5**
+- `+` [robertn702/reasoning-router](https://github.com/robertn702/reasoning-router) — inferred / community-sdk — ⭐6
+- `+` [imrishit98/jev.aitools.fyi](https://github.com/imrishit98/jev.aitools.fyi) — inferred / media-discussions — ⭐2
+- `+` [sah1l/jev-battleship](https://github.com/sah1l/jev-battleship) — inferred / community-sdk — ⭐1
+- `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
+- `+` [krgauthi/hermes-opencode-jev](https://github.com/krgauthi/hermes-opencode-jev) — inferred / agent-tooling — ⭐0
