@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:34:31+08:00",
+ "generated_at": "2026-12-31T04:43:45+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-30T11:25:17Z"
+   "pushed_at": "2026-12-30T20:20:39Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -860,7 +860,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T18:12:51Z"
+   "pushed_at": "2026-12-30T19:06:48Z"
   },
   "gh:ZeroX-01/jev-atlas": {
    "bundled": false,
@@ -926,7 +926,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T11:10:42Z"
+   "pushed_at": "2026-12-30T20:20:53Z"
   },
   "gh:Muradmustafayev-03/jev-recovery-router": {
    "bundled": false,
@@ -1007,7 +1007,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T16:35:54Z"
+   "pushed_at": "2026-12-30T20:06:41Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1395,7 +1395,7 @@
     "videos": 1,
     "external": 0
    },
-   "pushed_at": "2026-12-30T17:52:18Z"
+   "pushed_at": "2026-12-30T20:17:20Z"
   },
   "gh:typesafe-ai/system-one-adapter-python": {
    "bundled": false,
@@ -1507,7 +1507,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T18:33:00Z"
+   "pushed_at": "2026-12-30T20:36:07Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -5715,7 +5715,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T18:06:48Z"
+   "pushed_at": "2026-12-30T19:23:20Z"
   },
   "gh:slashdaemon/jev-expert": {
    "bundled": false,
@@ -5932,11 +5932,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 7,
+    "images": 9,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T13:53:21Z"
+   "pushed_at": "2026-12-30T20:39:10Z"
   },
   "gh:sqwishai/ippon": {
    "bundled": true,
@@ -6394,7 +6394,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T18:24:51Z"
+   "pushed_at": "2026-12-30T19:42:28Z"
   },
   "gh:Axiumine/jev-claude-code": {
    "bundled": false,
@@ -12315,26 +12315,6 @@
    },
    "pushed_at": "2026-12-28T22:46:07Z"
   },
-  "gh:TraxSharp/Trax": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/traxsharp--trax/e38935cf01287253.png",
-   "image_alt": "TraxSharp/Trax screenshot",
-   "image_source": "https://raw.githubusercontent.com/TraxSharp/Trax/main/Trax.Samples/samples/Recovery/screenshot.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 7,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-29T23:53:13Z"
-  },
   "gh:altryne/jevify": {
    "bundled": false,
    "license_ok": true,
@@ -12875,7 +12855,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T04:59:29Z"
+   "pushed_at": "2026-12-30T20:26:06Z"
   },
   "gh:lymagics/jev-gate": {
    "bundled": false,
@@ -13097,26 +13077,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-30T17:08:37Z"
-  },
-  "gh:fanweiya/gomoku-jev": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/fanweiya--gomoku-jev/5d0d425a09283945.png",
-   "image_alt": "fanweiya/gomoku-jev screenshot",
-   "image_source": "https://raw.githubusercontent.com/fanweiya/gomoku-jev/main/docs/screenshots/mobile.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 5,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-30T07:43:08Z"
   },
   "gh:marcreichel/laya-php": {
    "bundled": true,
@@ -14555,7 +14515,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T17:33:49Z"
+   "pushed_at": "2026-12-30T18:46:18Z"
   },
   "gh:imrishit98/jev.aitools.fyi": {
    "bundled": true,
@@ -14576,8 +14536,48 @@
     "external": 0
    },
    "pushed_at": "2026-12-30T17:01:42Z"
+  },
+  "gh:choyiny/decidebench": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/choyiny--decidebench/ee9e89e508de5bd0.png",
+   "image_alt": "choyiny/decidebench screenshot",
+   "image_source": "https://raw.githubusercontent.com/choyiny/decidebench/main/docs/img/cost-vs-accuracy.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 3,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-30T18:39:13Z"
+  },
+  "gh:aj4348-eng/mpsif-fi-jev": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2026-12-30T19:55:06Z"
   }
  },
- "bundled_bytes": 182635489,
- "bundled_files": 287
+ "bundled_bytes": 182344445,
+ "bundled_files": 286
 }

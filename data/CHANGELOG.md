@@ -13883,3 +13883,8 @@
 - `+` [sah1l/jev-battleship](https://github.com/sah1l/jev-battleship) — inferred / community-sdk — ⭐1
 - `+` [WiggidyW/diverge-jev-unofficial](https://github.com/WiggidyW/diverge-jev-unofficial) — inferred / agent-tooling — ⭐0
 - `+` [krgauthi/hermes-opencode-jev](https://github.com/krgauthi/hermes-opencode-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-31T04:43:42+08:00
+- 收录总数 **807**；本次更新新增 **2**
+- `+` [choyiny/decidebench](https://github.com/choyiny/decidebench) — unverified / evaluation — ⭐3
+- `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
