@@ -13796,3 +13796,13 @@
 ## 2026-12-30T11:20:29+08:00
 - 收录总数 **808**；本次更新新增 **1**
 - `+` [synrdev/nemu-llm-monid-jev](https://github.com/synrdev/nemu-llm-monid-jev) — inferred / agent-tooling — ⭐0
+
+## 2026-12-30T13:27:12+08:00
+- 收录总数 **805**；本次更新新增 **7**
+- `+` [michaelpersonal/jev-trade-cc](https://github.com/michaelpersonal/jev-trade-cc) — observed / apps-demos — ⭐9
+- `+` [Amine-LG/jev-creature-forge](https://github.com/Amine-LG/jev-creature-forge) — inferred / other — ⭐4
+- `+` [duyet/aidr](https://github.com/duyet/aidr) — inferred / routing-guardrails — ⭐3
+- `+` [sureshmanem/typesafe_jev_poc](https://github.com/sureshmanem/typesafe_jev_poc) — observed / agent-tooling — ⭐0
+- `+` [xiaoxiaoyu589-dev/SillyTavern-NGB-Jev](https://github.com/xiaoxiaoyu589-dev/SillyTavern-NGB-Jev) — inferred / other — ⭐0
+- `+` [snapsynapse/screening-candidates-jev-cookbook](https://github.com/snapsynapse/screening-candidates-jev-cookbook) — inferred / apps-demos — ⭐0
+- `+` [StoneHub/jev-tab-organizer](https://github.com/StoneHub/jev-tab-organizer) — inferred / other — ⭐0
