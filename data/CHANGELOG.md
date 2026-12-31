@@ -13913,3 +13913,9 @@
 - `+` [yangliuav/AF-JEV](https://github.com/yangliuav/AF-JEV) — inferred / agent-tooling — ⭐0
 - `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
 - `+` [antononcube/Raku-WWW-TypeSafeAI](https://github.com/antononcube/Raku-WWW-TypeSafeAI) — observed / other — ⭐0
+
+## 2026-12-31T13:12:53+08:00
+- 收录总数 **801**；本次更新新增 **3**
+- `+` [OceanRama/SlayTheSpire2-JEV](https://github.com/OceanRama/SlayTheSpire2-JEV) — inferred / agent-tooling — ⭐0
+- `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
