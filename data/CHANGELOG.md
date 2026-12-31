@@ -13937,3 +13937,9 @@
 - `+` [itsadrianxv/jev-quant](https://github.com/itsadrianxv/jev-quant) — inferred / apps-demos — ⭐2
 - `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
 - `+` [wwwyo/jev-playground](https://github.com/wwwyo/jev-playground) — inferred / apps-demos — ⭐0
+
+## 2026-12-31T21:37:06+08:00
+- 收录总数 **802**；本次更新新增 **3**
+- `+` [primorLee/JEV-WAM](https://github.com/primorLee/JEV-WAM) — inferred / apps-demos — ⭐124
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [social-jev/social-jev](https://github.com/social-jev/social-jev) — inferred / research-models — ⭐2
