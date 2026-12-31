@@ -13963,3 +13963,7 @@
 - `+` [darup67/jev-client](https://github.com/darup67/jev-client) — inferred / community-sdk — ⭐1
 - `+` [liyifan2004/obsidian-jev-inbox-router](https://github.com/liyifan2004/obsidian-jev-inbox-router) — inferred / agent-tooling — ⭐0
 - `+` [quakeandy5-pixel/langgraph-bybit-testnet-jev](https://github.com/quakeandy5-pixel/langgraph-bybit-testnet-jev) — inferred / community-sdk — ⭐0
+
+## 2027-01-01T03:54:07+08:00
+- 收录总数 **800**；本次更新新增 **1**
+- `+` [quietlight/nu_plugin_jev](https://github.com/quietlight/nu_plugin_jev) — inferred / agent-tooling — ⭐0
