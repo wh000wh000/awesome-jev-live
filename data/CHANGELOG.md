@@ -13925,3 +13925,15 @@
 - `+` [OVRLab/jev-guided-decoding](https://github.com/OVRLab/jev-guided-decoding) — inferred / other — ⭐0
 - `+` [OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification) — inferred / research-models — ⭐0
 - `+` [NarasimhaSaladi/open-jev](https://github.com/NarasimhaSaladi/open-jev) — inferred / other — ⭐0
+
+## 2026-12-31T19:31:26+08:00
+- 收录总数 **803**；本次更新新增 **9**
+- `+` [Nanako0129/stingray](https://github.com/Nanako0129/stingray) — unverified / agent-tooling — ⭐13
+- `+` [ironbee-ai/ironbee-gamer](https://github.com/ironbee-ai/ironbee-gamer) — unverified / agent-tooling — ⭐10
+- `+` [QCJLchina/Jev-chat-assistant](https://github.com/QCJLchina/Jev-chat-assistant) — inferred / other — ⭐8
+- `+` [coderexpert123/jev-browser-wingman](https://github.com/coderexpert123/jev-browser-wingman) — inferred / agent-tooling — ⭐7
+- `+` [xartifact/x-herald](https://github.com/xartifact/x-herald) — unverified / routing-guardrails — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [itsadrianxv/jev-quant](https://github.com/itsadrianxv/jev-quant) — inferred / apps-demos — ⭐2
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [wwwyo/jev-playground](https://github.com/wwwyo/jev-playground) — inferred / apps-demos — ⭐0
