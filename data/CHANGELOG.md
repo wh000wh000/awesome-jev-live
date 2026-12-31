@@ -13897,3 +13897,10 @@
 - `+` [cyanheads/jev-harness](https://github.com/cyanheads/jev-harness) — inferred / community-sdk — ⭐0
 - `+` [garrettsiegel/codex-jev-advisor](https://github.com/garrettsiegel/codex-jev-advisor) — inferred / agent-tooling — ⭐0
 - `+` [HarleyBartles/sheg](https://github.com/HarleyBartles/sheg) — observed / apps-demos — ⭐0
+
+## 2026-12-31T08:58:52+08:00
+- 收录总数 **801**；本次更新新增 **4**
+- `+` [SaFo-Lab/FlipJev](https://github.com/SaFo-Lab/FlipJev) — inferred / research-models — ⭐6
+- `+` [KanuToCL/noiseJev](https://github.com/KanuToCL/noiseJev) — inferred / other — ⭐1
+- `+` [hdaguerre/connection-scorer](https://github.com/hdaguerre/connection-scorer) — observed / agent-tooling — ⭐0
+- `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
