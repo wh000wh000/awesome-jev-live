@@ -13904,3 +13904,12 @@
 - `+` [KanuToCL/noiseJev](https://github.com/KanuToCL/noiseJev) — inferred / other — ⭐1
 - `+` [hdaguerre/connection-scorer](https://github.com/hdaguerre/connection-scorer) — observed / agent-tooling — ⭐0
 - `+` [kangshifu1/jev-skills-market](https://github.com/kangshifu1/jev-skills-market) — inferred / agent-tooling — ⭐0
+
+## 2026-12-31T11:05:49+08:00
+- 收录总数 **802**；本次更新新增 **6**
+- `+` [iJaack/jev-calendar-rust](https://github.com/iJaack/jev-calendar-rust) — inferred / routing-guardrails — ⭐0
+- `+` [atx-xxb/jev-mech-arena](https://github.com/atx-xxb/jev-mech-arena) — inferred / apps-demos — ⭐0
+- `+` [xingzhen199186/dsh-jev-ultrafast](https://github.com/xingzhen199186/dsh-jev-ultrafast) — inferred / agent-tooling — ⭐0
+- `+` [yangliuav/AF-JEV](https://github.com/yangliuav/AF-JEV) — inferred / agent-tooling — ⭐0
+- `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
+- `+` [antononcube/Raku-WWW-TypeSafeAI](https://github.com/antononcube/Raku-WWW-TypeSafeAI) — observed / other — ⭐0
