@@ -13967,3 +13967,8 @@
 ## 2027-01-01T03:54:07+08:00
 - 收录总数 **800**；本次更新新增 **1**
 - `+` [quietlight/nu_plugin_jev](https://github.com/quietlight/nu_plugin_jev) — inferred / agent-tooling — ⭐0
+
+## 2027-01-01T05:59:44+08:00
+- 收录总数 **798**；本次更新新增 **2**
+- `+` [jevplay-games/jev-connect-four](https://github.com/jevplay-games/jev-connect-four) — inferred / apps-demos — ⭐0
+- `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
