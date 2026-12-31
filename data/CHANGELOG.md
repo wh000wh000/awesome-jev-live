@@ -13919,3 +13919,9 @@
 - `+` [OceanRama/SlayTheSpire2-JEV](https://github.com/OceanRama/SlayTheSpire2-JEV) — inferred / agent-tooling — ⭐0
 - `+` [tibor-src/jev-site](https://github.com/tibor-src/jev-site) — inferred / other — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2026-12-31T17:25:05+08:00
+- 收录总数 **800**；本次更新新增 **3**
+- `+` [OVRLab/jev-guided-decoding](https://github.com/OVRLab/jev-guided-decoding) — inferred / other — ⭐0
+- `+` [OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification) — inferred / research-models — ⭐0
+- `+` [NarasimhaSaladi/open-jev](https://github.com/NarasimhaSaladi/open-jev) — inferred / other — ⭐0
