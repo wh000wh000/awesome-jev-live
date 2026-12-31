@@ -13956,3 +13956,10 @@
 - `+` [alphaonedev/jev-engineering-kit](https://github.com/alphaonedev/jev-engineering-kit) — inferred / agent-tooling — ⭐0
 - `+` [happydesk213124/JevArchive2](https://github.com/happydesk213124/JevArchive2) — inferred / other — ⭐0
 - `+` [mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev](https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev) — inferred / other — ⭐0
+
+## 2027-01-01T01:48:37+08:00
+- 收录总数 **802**；本次更新新增 **4**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐14
+- `+` [darup67/jev-client](https://github.com/darup67/jev-client) — inferred / community-sdk — ⭐1
+- `+` [liyifan2004/obsidian-jev-inbox-router](https://github.com/liyifan2004/obsidian-jev-inbox-router) — inferred / agent-tooling — ⭐0
+- `+` [quakeandy5-pixel/langgraph-bybit-testnet-jev](https://github.com/quakeandy5-pixel/langgraph-bybit-testnet-jev) — inferred / community-sdk — ⭐0
