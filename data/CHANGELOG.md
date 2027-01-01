@@ -14031,3 +14031,13 @@
 - `+` [pedroknigge/mcp_jev](https://github.com/pedroknigge/mcp_jev) — inferred / agent-tooling — ⭐0
 - `+` [KANGSIK-SEO/jev](https://github.com/KANGSIK-SEO/jev) — inferred / other — ⭐0
 - `+` [Ong-pogs/ai-vs-ai-prediction-markets](https://github.com/Ong-pogs/ai-vs-ai-prediction-markets) — observed / agent-tooling — ⭐0
+
+## 2027-01-02T02:10:58+08:00
+- 收录总数 **792**；本次更新新增 **7**
+- `+` [bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio) — inferred / agent-tooling — ⭐143
+- `+` [manjunathshiva/opendecider](https://github.com/manjunathshiva/opendecider) — inferred / evaluation — ⭐49
+- `+` [patrol-jev/patrol-jev](https://github.com/patrol-jev/patrol-jev) — inferred / agent-tooling — ⭐32
+- `+` [jacks3tr/Jev-Desktop](https://github.com/jacks3tr/Jev-Desktop) — inferred / community-sdk — ⭐14
+- `+` [thwolter/mailtriage](https://github.com/thwolter/mailtriage) — observed / community-sdk — ⭐0
+- `+` [danekkalivoda/jev-skill](https://github.com/danekkalivoda/jev-skill) — inferred / agent-tooling — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
