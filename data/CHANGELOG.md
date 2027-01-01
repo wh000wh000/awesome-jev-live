@@ -14041,3 +14041,21 @@
 - `+` [thwolter/mailtriage](https://github.com/thwolter/mailtriage) — observed / community-sdk — ⭐0
 - `+` [danekkalivoda/jev-skill](https://github.com/danekkalivoda/jev-skill) — inferred / agent-tooling — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+
+## 2027-01-02T04:16:38+08:00
+- 收录总数 **804**；本次更新新增 **15**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)](https://news.ycombinator.com/item?id=50930430) — observed / media-discussions — ⭐7
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Did anyone test Jev vs. Google Decisions v2 yet?](https://news.ycombinator.com/item?id=51085171) — observed / media-discussions — ⭐2
+- `+` [Can Jev catch UI bugs better than vision models or a pixel diff?](https://news.ycombinator.com/item?id=50971569) — observed / media-discussions — ⭐2
+- `+` [Jev-Enomics: Accuracy, Confidence, Cost](https://news.ycombinator.com/item?id=50898523) — observed / media-discussions — ⭐2
+- `+` [Whisper.horse – Wordle with Jev](https://news.ycombinator.com/item?id=50840407) — observed / media-discussions — ⭐2
+- `+` [Gemini Decision 1 vs. Jev on chatbot routing messages](https://news.ycombinator.com/item?id=50824758) — observed / media-discussions — ⭐2
+- `+` [Show HN: Biviu – AI list builder powered by Jev](https://news.ycombinator.com/item?id=50726093) — observed / media-discussions — ⭐2
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [ColaPrinceCHEN/EMERGE-Jev](https://github.com/ColaPrinceCHEN/EMERGE-Jev) — inferred / apps-demos — ⭐0
