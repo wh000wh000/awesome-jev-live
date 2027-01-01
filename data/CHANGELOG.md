@@ -14000,3 +14000,8 @@
 - `+` [liukaiyang11/JEV_fengliu](https://github.com/liukaiyang11/JEV_fengliu) — inferred / agent-tooling — ⭐1
 - `+` [fanweiya/gomoku-jev](https://github.com/fanweiya/gomoku-jev) — inferred / other — ⭐0
 - `+` [SuperInstance/jev-garden](https://github.com/SuperInstance/jev-garden) — inferred / research-models — ⭐0
+
+## 2027-01-01T15:43:32+08:00
+- 收录总数 **796**；本次更新新增 **2**
+- `+` [shaharia-lab/jev-cli](https://github.com/shaharia-lab/jev-cli) — inferred / community-sdk — ⭐49
+- `+` [coxinhacrocante/LEBCA](https://github.com/coxinhacrocante/LEBCA) — observed / agent-tooling — ⭐0
