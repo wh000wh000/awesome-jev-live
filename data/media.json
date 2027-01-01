@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:48:40+08:00",
+ "generated_at": "2027-01-01T19:54:06+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -32,7 +32,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T11:30:05Z"
+   "pushed_at": "2027-01-01T11:43:47Z"
   },
   "gh:saibimajdi/typesafeai-dotnet-sdk": {
    "bundled": false,
@@ -333,7 +333,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T11:04:50Z"
+   "pushed_at": "2027-01-01T11:12:42Z"
   },
   "gh:whyashthakker/awesome-jev-use-cases": {
    "bundled": false,
@@ -526,7 +526,7 @@
     "videos": 0,
     "external": 40
    },
-   "pushed_at": "2026-12-31T09:32:33Z"
+   "pushed_at": "2027-01-01T09:53:16Z"
   },
   "gh:rhc98/awesome-jev": {
    "bundled": false,
@@ -633,7 +633,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T11:07:34Z"
+   "pushed_at": "2027-01-01T11:14:14Z"
   },
   "gh:ollaya-dev/ollaya": {
    "bundled": false,
@@ -794,7 +794,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T11:33:05Z"
+   "pushed_at": "2027-01-01T11:49:24Z"
   },
   "gh:RadRebelSam/awesome-jev": {
    "bundled": false,
@@ -987,7 +987,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T06:37:21Z"
+   "pushed_at": "2027-01-01T11:05:20Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1487,7 +1487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T09:19:34Z"
+   "pushed_at": "2027-01-01T11:38:05Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -1675,7 +1675,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T08:05:48Z"
+   "pushed_at": "2027-01-01T09:58:28Z"
   },
   "gh:keeltrace/hermes-nerve": {
    "bundled": false,
@@ -3162,7 +3162,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T09:34:34Z"
+   "pushed_at": "2027-01-01T10:31:16Z"
   },
   "gh:jkudish/jev-browser": {
    "bundled": true,
@@ -4285,11 +4285,11 @@
    },
    "source": "readme",
    "candidates": {
-    "images": 12,
+    "images": 13,
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-24T12:49:59Z"
+   "pushed_at": "2027-01-01T11:30:04Z"
   },
   "gh:Sac-Y/Jev-cu": {
    "bundled": false,
@@ -4817,7 +4817,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T08:55:20Z"
+   "pushed_at": "2027-01-01T11:39:31Z"
   },
   "gh:Carol-lyh/Jeveration": {
    "bundled": true,
@@ -6293,7 +6293,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T09:41:56Z"
+   "pushed_at": "2027-01-01T11:45:16Z"
   },
   "gh:QwenAudio/Qwen-Audio-Jev": {
    "bundled": true,
@@ -7437,7 +7437,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T06:23:05Z"
+   "pushed_at": "2027-01-01T10:45:45Z"
   },
   "gh:lgy1027/jevshield": {
    "bundled": false,
@@ -11675,7 +11675,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T03:50:39Z"
+   "pushed_at": "2027-01-01T11:50:05Z"
   },
   "gh:technomad641/play-with-jev": {
    "bundled": false,
@@ -12035,7 +12035,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T09:33:47Z"
+   "pushed_at": "2027-01-01T11:23:14Z"
   },
   "gh:michaelpersonal/jev-trade-cc": {
    "bundled": true,
@@ -12117,26 +12117,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-30T05:11:08Z"
-  },
-  "gh:MinjaeKIM753/jev-llmcall": {
-   "bundled": true,
-   "license_ok": true,
-   "license": "MIT",
-   "image": "media/minjaekim753--jev-llmcall/fdb5eb9dc220acdb.png",
-   "image_alt": "MinjaeKIM753/jev-llmcall screenshot",
-   "image_source": "https://raw.githubusercontent.com/MinjaeKIM753/jev-llmcall/main/header.png",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 2,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-30T17:08:37Z"
   },
   "gh:marcreichel/laya-php": {
    "bundled": true,
@@ -13187,7 +13167,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T07:54:53Z"
+   "pushed_at": "2027-01-01T11:26:02Z"
   },
   "gh:jevplay-games/jev-minesweeper": {
    "bundled": true,
@@ -13591,7 +13571,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T08:38:19Z"
+   "pushed_at": "2027-01-01T10:32:30Z"
   },
   "gh:xartifact/x-herald": {
    "bundled": false,
@@ -13693,26 +13673,6 @@
    },
    "pushed_at": "2026-12-31T17:57:31Z"
   },
-  "gh:happydesk213124/JevArchive2": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "unknown",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-31T15:15:17Z"
-  },
   "gh:mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev": {
    "bundled": false,
    "license_ok": false,
@@ -13811,7 +13771,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T04:16:55Z"
+   "pushed_at": "2027-01-01T11:02:52Z"
   },
   "gh:quietlight/nu_plugin_jev": {
    "bundled": false,
@@ -13851,7 +13811,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T09:41:41Z"
+   "pushed_at": "2027-01-01T11:39:54Z"
   },
   "gh:jevplay-games/jev-connect-four": {
    "bundled": true,
@@ -14105,7 +14065,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T07:54:46Z"
+   "pushed_at": "2027-01-01T10:39:23Z"
   },
   "gh:DueGin/jev-upstream-bench": {
    "bundled": false,
@@ -14158,8 +14118,28 @@
    },
    "source": "no-readme",
    "pushed_at": "2027-01-01T07:34:27Z"
+  },
+  "gh:Valen-Team/JevalKit": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "Apache-2.0",
+   "image": "media/valen-team--jevalkit/6e7b7eca2ac1cc89.jpg",
+   "image_alt": "Valen-Team/JevalKit screenshot",
+   "image_source": "https://github.com/yph22.png?size=128",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 6,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T10:22:19Z"
   }
  },
- "bundled_bytes": 181178314,
+ "bundled_bytes": 181097817,
  "bundled_files": 280
 }
