@@ -13972,3 +13972,12 @@
 - 收录总数 **798**；本次更新新增 **2**
 - `+` [jevplay-games/jev-connect-four](https://github.com/jevplay-games/jev-connect-four) — inferred / apps-demos — ⭐0
 - `+` [Sandesh-S-Dalvi/playwright-jev-testing-refactored](https://github.com/Sandesh-S-Dalvi/playwright-jev-testing-refactored) — inferred / agent-tooling — ⭐0
+
+## 2027-01-01T08:06:01+08:00
+- 收录总数 **793**；本次更新新增 **6**
+- `+` [pambrose/jev4k](https://github.com/pambrose/jev4k) — inferred / community-sdk — ⭐12
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [jevplay-games/jev-mastermind](https://github.com/jevplay-games/jev-mastermind) — inferred / apps-demos — ⭐0
+- `+` [jevplay-games/jev-guess-who](https://github.com/jevplay-games/jev-guess-who) — inferred / apps-demos — ⭐0
+- `+` [aj470/LiveJev](https://github.com/aj470/LiveJev) — inferred / other — ⭐0
