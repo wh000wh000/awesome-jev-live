@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:16:39+08:00",
+ "generated_at": "2027-01-02T06:22:12+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -138,7 +138,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2027-01-01T20:06:00Z"
+   "pushed_at": "2027-01-01T21:59:15Z"
   },
   "gh:yibie/awesome-jev": {
    "bundled": false,
@@ -1047,7 +1047,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T19:49:45Z"
+   "pushed_at": "2027-01-01T22:05:57Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1087,7 +1087,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-02T06:33:28Z"
+   "pushed_at": "2027-01-01T20:49:58Z"
   },
   "gh:simota/tenbin": {
    "bundled": false,
@@ -1487,7 +1487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T20:03:02Z"
+   "pushed_at": "2027-01-01T21:44:28Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -3043,7 +3043,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 2 (0.5 MB)",
-   "pushed_at": "2027-01-01T15:29:26Z"
+   "pushed_at": "2027-01-01T22:12:39Z"
   },
   "gh:mars-tw/jev-trading-command-center": {
    "bundled": true,
@@ -5364,7 +5364,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-27T00:30:02Z"
+   "pushed_at": "2027-01-01T21:29:38Z"
   },
   "gh:kolawong/fast-compaction-dsh": {
    "bundled": false,
@@ -5776,7 +5776,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T17:27:06Z"
+   "pushed_at": "2027-01-01T20:35:14Z"
   },
   "gh:KantaHayashiAI/jev-does-not-play-dice": {
    "bundled": false,
@@ -5897,7 +5897,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T19:23:02Z"
+   "pushed_at": "2027-01-01T21:13:18Z"
   },
   "gh:sunyasheng/JevGPT": {
    "bundled": true,
@@ -6293,7 +6293,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T17:43:47Z"
+   "pushed_at": "2027-01-01T21:39:21Z"
   },
   "gh:QwenAudio/Qwen-Audio-Jev": {
    "bundled": true,
@@ -9509,7 +9509,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T22:08:28Z"
+   "pushed_at": "2027-01-01T21:07:26Z"
   },
   "gh:internet-projects/glide-mlx": {
    "bundled": false,
@@ -10437,7 +10437,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 1 (0.2 MB)",
-   "pushed_at": "2026-12-24T12:18:02Z"
+   "pushed_at": "2027-01-01T22:02:42Z"
   },
   "gh:ajanm007/jevrag": {
    "bundled": false,
@@ -11105,7 +11105,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T21:02:35Z"
+   "pushed_at": "2027-01-01T20:26:53Z"
   },
   "gh:naturalintell/instinctbench": {
    "bundled": true,
@@ -11953,7 +11953,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T18:51:35Z"
+   "pushed_at": "2027-01-01T21:44:14Z"
   },
   "gh:michaelpersonal/jev-trade-cc": {
    "bundled": true,
@@ -13227,7 +13227,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T19:32:36Z"
+   "pushed_at": "2027-01-01T20:31:28Z"
   },
   "gh:cyanheads/jev-harness": {
    "bundled": false,
@@ -13247,7 +13247,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-30T22:22:40Z"
+   "pushed_at": "2027-01-01T22:16:34Z"
   },
   "gh:strands-agents/strands-decider": {
    "bundled": true,
@@ -13529,7 +13529,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T19:42:22Z"
+   "pushed_at": "2027-01-01T22:06:56Z"
   },
   "gh:alphaonedev/jev-engineering-kit": {
    "bundled": false,
@@ -13669,7 +13669,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T20:10:44Z"
+   "pushed_at": "2027-01-01T22:10:02Z"
   },
   "gh:jevplay-games/jev-connect-four": {
    "bundled": true,
@@ -13850,7 +13850,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T19:11:32Z"
+   "pushed_at": "2027-01-01T20:14:37Z"
   },
   "gh:shaharia-lab/jev-cli": {
    "bundled": true,
@@ -14257,6 +14257,26 @@
     "external": 0
    },
    "pushed_at": "2027-01-01T18:11:41Z"
+  },
+  "gh:Vicente-MD/jev-resilience": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T21:46:59Z"
   }
  },
  "bundled_bytes": 181456684,

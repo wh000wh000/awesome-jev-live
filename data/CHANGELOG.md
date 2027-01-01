@@ -14059,3 +14059,7 @@
 - `+` [Show HN: Biviu – AI list builder powered by Jev](https://news.ycombinator.com/item?id=50726093) — observed / media-discussions — ⭐2
 - `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
 - `+` [ColaPrinceCHEN/EMERGE-Jev](https://github.com/ColaPrinceCHEN/EMERGE-Jev) — inferred / apps-demos — ⭐0
+
+## 2027-01-02T06:22:11+08:00
+- 收录总数 **791**；本次更新新增 **1**
+- `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐14
