@@ -14015,3 +14015,11 @@
 ## 2027-01-01T19:54:05+08:00
 - 收录总数 **785**；本次更新新增 **1**
 - `+` [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit) — inferred / evaluation — ⭐16
+
+## 2027-01-01T21:59:34+08:00
+- 收录总数 **787**；本次更新新增 **5**
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
+- `+` [codelight-ai/code-jev](https://github.com/codelight-ai/code-jev) — inferred / research-models — ⭐0
