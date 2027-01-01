@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:59:35+08:00",
+ "generated_at": "2027-01-02T00:05:09+08:00",
  "entries": {
   "gh:typesafe-ai/skills": {
    "bundled": false,
@@ -220,7 +220,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T13:49:34Z"
+   "pushed_at": "2027-01-01T14:25:18Z"
   },
   "gh:wfzyx/von": {
    "bundled": true,
@@ -439,7 +439,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T23:40:07Z"
+   "pushed_at": "2027-01-01T15:03:14Z"
   },
   "gh:BipinRajC/Jev-api-experiments": {
    "bundled": false,
@@ -539,7 +539,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T14:05:51Z"
+   "pushed_at": "2027-01-01T14:32:22Z"
   },
   "gh:BFLabsAI/bf-jev-deep-research": {
    "bundled": false,
@@ -781,7 +781,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T14:16:34Z"
+   "pushed_at": "2027-01-01T14:49:45Z"
   },
   "gh:OmniJev/awesome-jev-papers": {
    "bundled": false,
@@ -987,7 +987,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T13:50:37Z"
+   "pushed_at": "2027-01-01T14:43:40Z"
   },
   "gh:docxology/daf-jev": {
    "bundled": false,
@@ -1047,7 +1047,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T02:23:12Z"
+   "pushed_at": "2027-01-01T14:02:30Z"
   },
   "gh:unofficial-equivocation2029/Open-Jev": {
    "bundled": false,
@@ -1487,7 +1487,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T13:49:14Z"
+   "pushed_at": "2027-01-01T15:34:54Z"
   },
   "gh:shamazharikh/qwen-rlcd": {
    "bundled": false,
@@ -1675,7 +1675,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T12:05:34Z"
+   "pushed_at": "2027-01-01T15:31:17Z"
   },
   "gh:keeltrace/hermes-nerve": {
    "bundled": false,
@@ -2081,7 +2081,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-01T15:37:40Z"
+   "pushed_at": "2027-01-01T15:24:13Z"
   },
   "gh:ChenneyZhuang/laya-browser-agent": {
    "bundled": false,
@@ -3043,7 +3043,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 2 (0.5 MB)",
-   "pushed_at": "2026-12-25T21:49:25Z"
+   "pushed_at": "2027-01-01T15:29:26Z"
   },
   "gh:mars-tw/jev-trading-command-center": {
    "bundled": true,
@@ -4229,7 +4229,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T15:00:33Z"
+   "pushed_at": "2027-01-01T14:30:24Z"
   },
   "gh:shcherbak-ai/contextgem": {
    "bundled": false,
@@ -5655,7 +5655,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T12:48:20Z"
+   "pushed_at": "2027-01-01T14:52:56Z"
   },
   "gh:slashdaemon/jev-expert": {
    "bundled": false,
@@ -5776,7 +5776,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T04:53:13Z"
+   "pushed_at": "2027-01-01T15:19:51Z"
   },
   "gh:KantaHayashiAI/jev-does-not-play-dice": {
    "bundled": false,
@@ -6293,7 +6293,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T12:45:20Z"
+   "pushed_at": "2027-01-01T15:48:00Z"
   },
   "gh:QwenAudio/Qwen-Audio-Jev": {
    "bundled": true,
@@ -6314,7 +6314,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T04:13:28Z"
+   "pushed_at": "2027-01-01T15:48:03Z"
   },
   "gh:Axiumine/jev-claude-code": {
    "bundled": false,
@@ -6547,7 +6547,7 @@
     "poster": ""
    },
    "source": "link-list (no own media)",
-   "pushed_at": "2026-12-31T14:39:46Z"
+   "pushed_at": "2027-01-01T15:02:30Z"
   },
   "gh:jtnkminimal/awesome-jev": {
    "bundled": false,
@@ -9388,7 +9388,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T23:38:25Z"
+   "pushed_at": "2027-01-01T15:42:32Z"
   },
   "gh:arihantbansal/jev-dna": {
    "bundled": true,
@@ -9687,7 +9687,7 @@
     "external": 0
    },
    "image_reencoded": "gif pass 1 (0.4 MB)",
-   "pushed_at": "2027-01-01T04:20:22Z"
+   "pushed_at": "2027-01-01T14:48:01Z"
   },
   "gh:rssr25/sys1bench": {
    "bundled": true,
@@ -9748,26 +9748,6 @@
     "external": 0
    },
    "pushed_at": "2026-12-30T05:41:00Z"
-  },
-  "gh:JiaWeiXie/decision-enhanced-plugin": {
-   "bundled": false,
-   "license_ok": false,
-   "license": "NOASSERTION",
-   "image": "",
-   "image_alt": "",
-   "image_source": "",
-   "video": {
-    "state": "none",
-    "src": "",
-    "poster": ""
-   },
-   "source": "readme",
-   "candidates": {
-    "images": 0,
-    "videos": 0,
-    "external": 0
-   },
-   "pushed_at": "2026-12-21T04:22:19Z"
   },
   "gh:gkrtjd99/Jev_Orchestration": {
    "bundled": false,
@@ -11573,7 +11553,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2026-12-31T15:20:15Z"
+   "pushed_at": "2027-01-01T15:51:32Z"
   },
   "gh:Temikus/lgtm": {
    "bundled": false,
@@ -12013,7 +11993,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T13:11:01Z"
+   "pushed_at": "2027-01-01T15:55:24Z"
   },
   "gh:michaelpersonal/jev-trade-cc": {
    "bundled": true,
@@ -13749,7 +13729,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T13:42:09Z"
+   "pushed_at": "2027-01-01T15:42:21Z"
   },
   "gh:jevplay-games/jev-connect-four": {
    "bundled": true,
@@ -14003,7 +13983,7 @@
     "videos": 0,
     "external": 0
    },
-   "pushed_at": "2027-01-01T13:42:13Z"
+   "pushed_at": "2027-01-01T15:52:25Z"
   },
   "gh:DueGin/jev-upstream-bench": {
    "bundled": false,
@@ -14129,8 +14109,100 @@
     "external": 0
    },
    "pushed_at": "2027-01-01T12:18:04Z"
+  },
+  "gh:carlosedm10/agi-jev-containment": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T13:45:48Z"
+  },
+  "gh:Ong-pogs/ai-vs-ai-prediction-markets": {
+   "bundled": true,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "media/ong-pogs--ai-vs-ai-prediction-markets/f0eb25e92adb048a.png",
+   "image_alt": "Ong-pogs/ai-vs-ai-prediction-markets screenshot",
+   "image_source": "https://raw.githubusercontent.com/Ong-pogs/ai-vs-ai-prediction-markets/master/docs/dashboard.png",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 1,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T15:03:19Z"
+  },
+  "gh:hoshinoQAQ/jev-ego": {
+   "bundled": false,
+   "license_ok": false,
+   "image": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "no-readme",
+   "pushed_at": "2027-01-01T15:51:31Z"
+  },
+  "gh:pedroknigge/mcp_jev": {
+   "bundled": false,
+   "license_ok": true,
+   "license": "MIT",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T15:02:30Z"
+  },
+  "gh:KANGSIK-SEO/jev": {
+   "bundled": false,
+   "license_ok": false,
+   "license": "unknown",
+   "image": "",
+   "image_alt": "",
+   "image_source": "",
+   "video": {
+    "state": "none",
+    "src": "",
+    "poster": ""
+   },
+   "source": "readme",
+   "candidates": {
+    "images": 0,
+    "videos": 0,
+    "external": 0
+   },
+   "pushed_at": "2027-01-01T13:51:49Z"
   }
  },
- "bundled_bytes": 181097817,
- "bundled_files": 280
+ "bundled_bytes": 181403788,
+ "bundled_files": 281
 }

@@ -14023,3 +14023,11 @@
 - `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
 - `+` [neurogabo/jev-arena](https://github.com/neurogabo/jev-arena) — inferred / apps-demos — ⭐0
 - `+` [codelight-ai/code-jev](https://github.com/codelight-ai/code-jev) — inferred / research-models — ⭐0
+
+## 2027-01-02T00:05:08+08:00
+- 收录总数 **788**；本次更新新增 **5**
+- `+` [carlosedm10/agi-jev-containment](https://github.com/carlosedm10/agi-jev-containment) — inferred / community-sdk — ⭐5
+- `+` [hoshinoQAQ/jev-ego](https://github.com/hoshinoQAQ/jev-ego) — inferred / agent-tooling — ⭐0
+- `+` [pedroknigge/mcp_jev](https://github.com/pedroknigge/mcp_jev) — inferred / agent-tooling — ⭐0
+- `+` [KANGSIK-SEO/jev](https://github.com/KANGSIK-SEO/jev) — inferred / other — ⭐0
+- `+` [Ong-pogs/ai-vs-ai-prediction-markets](https://github.com/Ong-pogs/ai-vs-ai-prediction-markets) — observed / agent-tooling — ⭐0
