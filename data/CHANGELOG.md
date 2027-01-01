@@ -14005,3 +14005,9 @@
 - 收录总数 **796**；本次更新新增 **2**
 - `+` [shaharia-lab/jev-cli](https://github.com/shaharia-lab/jev-cli) — inferred / community-sdk — ⭐49
 - `+` [coxinhacrocante/LEBCA](https://github.com/coxinhacrocante/LEBCA) — observed / agent-tooling — ⭐0
+
+## 2027-01-01T17:48:39+08:00
+- 收录总数 **786**；本次更新新增 **3**
+- `+` [chenxianfu1378817/jev-shortcuts-config](https://github.com/chenxianfu1378817/jev-shortcuts-config) — inferred / other — ⭐1
+- `+` [DueGin/jev-upstream-bench](https://github.com/DueGin/jev-upstream-bench) — inferred / community-sdk — ⭐0
+- `+` [jshaam7/system-one-models-research](https://github.com/jshaam7/system-one-models-research) — observed / evaluation — ⭐0
