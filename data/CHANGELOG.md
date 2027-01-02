@@ -14176,3 +14176,10 @@
 - `+` [drmaas/jev-router](https://github.com/drmaas/jev-router) — inferred / agent-tooling — ⭐0
 - `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
 - `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
+
+## 2027-01-03T03:20:22+08:00
+- 收录总数 **818**；本次更新新增 **4**
+- `+` [Ordo-Engine/Ordo](https://github.com/Ordo-Engine/Ordo) — inferred / agent-tooling — ⭐45
+- `+` [boxxxie/jev_dsl](https://github.com/boxxxie/jev_dsl) — inferred / other — ⭐0
+- `+` [OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification](https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification) — inferred / research-models — ⭐0
+- `+` [OVRLab/jev-guided-decoding](https://github.com/OVRLab/jev-guided-decoding) — inferred / other — ⭐0
