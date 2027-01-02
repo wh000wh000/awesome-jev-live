@@ -14068,3 +14068,21 @@
 - 收录总数 **792**；本次更新新增 **2**
 - `+` [xzx34/JevOut](https://github.com/xzx34/JevOut) — inferred / agent-tooling — ⭐5
 - `+` [ruslanlap/jev-gate](https://github.com/ruslanlap/jev-gate) — inferred / community-sdk — ⭐1
+
+## 2027-01-02T10:33:25+08:00
+- 收录总数 **801**；本次更新新增 **15**
+- `+` [justinhe16/trade-jev](https://github.com/justinhe16/trade-jev) — inferred / apps-demos — ⭐14
+- `+` [jexp/watfile](https://github.com/jexp/watfile) — inferred / community-sdk — ⭐3
+- `+` [CeciliaW888/jev-town](https://github.com/CeciliaW888/jev-town) — inferred / other — ⭐1
+- `+` [bitranox/btx-skill-jev-judge](https://github.com/bitranox/btx-skill-jev-judge) — inferred / community-sdk — ⭐1
+- `+` [gbesse/jev-codebook](https://github.com/gbesse/jev-codebook) — inferred / evaluation — ⭐1
+- `+` [gbesse/flink-jev](https://github.com/gbesse/flink-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/jev-unreal-statetree](https://github.com/gbesse/jev-unreal-statetree) — inferred / apps-demos — ⭐0
+- `+` [gbesse/redpanda-connect-jev](https://github.com/gbesse/redpanda-connect-jev) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-trace](https://github.com/gbesse/jev-trace) — inferred / other — ⭐0
+- `+` [gbesse/jev-avant-boamp](https://github.com/gbesse/jev-avant-boamp) — inferred / other — ⭐0
+- `+` [gbesse/jev-naf25-review](https://github.com/gbesse/jev-naf25-review) — inferred / other — ⭐0
+- `+` [gbesse/jev-dsn-norme-impact](https://github.com/gbesse/jev-dsn-norme-impact) — inferred / other — ⭐0
+- `+` [gbesse/jev-screen](https://github.com/gbesse/jev-screen) — inferred / apps-demos — ⭐0
+- `+` [gbesse/jev-carbone-factor-fit](https://github.com/gbesse/jev-carbone-factor-fit) — inferred / other — ⭐0
+- `+` [gbesse/jev-extract](https://github.com/gbesse/jev-extract) — inferred / research-models — ⭐0
