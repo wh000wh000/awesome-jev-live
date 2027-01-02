@@ -14159,3 +14159,12 @@
 - `+` [G0-0000/subagent-jev](https://github.com/G0-0000/subagent-jev) — inferred / agent-tooling — ⭐1
 - `+` [G0-0000/pi-subagent-jev](https://github.com/G0-0000/pi-subagent-jev) — inferred / agent-tooling — ⭐1
 - `+` [IlanKatzman/jev-playground](https://github.com/IlanKatzman/jev-playground) — inferred / apps-demos — ⭐0
+
+## 2027-01-02T23:08:46+08:00
+- 收录总数 **818**；本次更新新增 **6**
+- `+` [dongtsi/awesome-trustworthy-jev](https://github.com/dongtsi/awesome-trustworthy-jev) — inferred / research-models — ⭐7
+- `+` [HikaruEgashira/jev-algorithms](https://github.com/HikaruEgashira/jev-algorithms) — inferred / evaluation — ⭐0
+- `+` [gudangai2/jev-browser](https://github.com/gudangai2/jev-browser) — inferred / apps-demos — ⭐0
+- `+` [gudangai1/OpenJev](https://github.com/gudangai1/OpenJev) — inferred / other — ⭐0
+- `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
+- `+` [AustinDKB/jev-lint](https://github.com/AustinDKB/jev-lint) — inferred / other — ⭐0
