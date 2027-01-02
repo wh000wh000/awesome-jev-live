@@ -14115,3 +14115,20 @@
 - `+` [gbesse/jev-air-episode-context](https://github.com/gbesse/jev-air-episode-context) — inferred / other — ⭐0
 - `+` [gbesse/harbor-jev-exceptions](https://github.com/gbesse/harbor-jev-exceptions) — inferred / other — ⭐0
 - …另有 4 条新增
+
+## 2027-01-02T14:45:29+08:00
+- 收录总数 **816**；本次更新新增 **14**
+- `+` [gbesse/unity-jev-behavior](https://github.com/gbesse/unity-jev-behavior) — inferred / routing-guardrails — ⭐1
+- `+` [gbesse/jev-recall](https://github.com/gbesse/jev-recall) — inferred / routing-guardrails — ⭐1
+- `+` [gbesse/mariadb-jev](https://github.com/gbesse/mariadb-jev) — inferred / community-sdk — ⭐0
+- `+` [gbesse/saleor-jev-catalog-review](https://github.com/gbesse/saleor-jev-catalog-review) — inferred / agent-tooling — ⭐0
+- `+` [gbesse/node-red-contrib-jev-decisions](https://github.com/gbesse/node-red-contrib-jev-decisions) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/zulip-jev-router](https://github.com/gbesse/zulip-jev-router) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/otel-jev-log-signals](https://github.com/gbesse/otel-jev-log-signals) — inferred / other — ⭐0
+- `+` [gbesse/jev-tar](https://github.com/gbesse/jev-tar) — inferred / other — ⭐0
+- `+` [gbesse/jev-rne-material-change](https://github.com/gbesse/jev-rne-material-change) — inferred / research-models — ⭐0
+- `+` [gbesse/jev-rerank-server](https://github.com/gbesse/jev-rerank-server) — inferred / other — ⭐0
+- `+` [gbesse/jev-regwatch](https://github.com/gbesse/jev-regwatch) — inferred / other — ⭐0
+- `+` [gbesse/jev-france-services-router](https://github.com/gbesse/jev-france-services-router) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-fingerprint](https://github.com/gbesse/jev-fingerprint) — inferred / other — ⭐0
+- `+` [gbesse/jev-fibre-readiness](https://github.com/gbesse/jev-fibre-readiness) — inferred / other — ⭐0
