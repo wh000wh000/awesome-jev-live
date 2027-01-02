@@ -14132,3 +14132,18 @@
 - `+` [gbesse/jev-france-services-router](https://github.com/gbesse/jev-france-services-router) — inferred / routing-guardrails — ⭐0
 - `+` [gbesse/jev-fingerprint](https://github.com/gbesse/jev-fingerprint) — inferred / other — ⭐0
 - `+` [gbesse/jev-fibre-readiness](https://github.com/gbesse/jev-fibre-readiness) — inferred / other — ⭐0
+
+## 2027-01-02T16:51:34+08:00
+- 收录总数 **823**；本次更新新增 **12**
+- `+` [BeatAPI/awesome-jev](https://github.com/BeatAPI/awesome-jev) — inferred / community-sdk — ⭐74
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) — unverified / agent-tooling — ⭐43
+- `+` [frontierlabai/JevHub](https://github.com/frontierlabai/JevHub) — inferred / agent-tooling — ⭐9
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
+- `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
