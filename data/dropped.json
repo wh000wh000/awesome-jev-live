@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T10:33:25+08:00",
- "count": 3547,
+ "updated_at": "2027-01-02T12:39:05+08:00",
+ "count": 3548,
  "policy": {
   "min_stars": 5,
   "min_description_chars": 40
@@ -248,7 +248,7 @@
    "description_chars": 21,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-22T04:01:28+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T18:43:20+08:00",
@@ -749,7 +749,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-16T09:02:25+08:00",
@@ -842,7 +842,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-28T21:05:21+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-08T02:27:03+08:00",
@@ -1229,7 +1229,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-03T08:36:04+08:00",
@@ -1664,7 +1664,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-26T04:26:50+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-06T02:35:03+08:00",
@@ -2794,6 +2794,17 @@
    "last_seen_dropped": "2026-11-08T11:17:31+08:00"
   },
   {
+   "at": "2027-01-02T12:39:05+08:00",
+   "id": "gh:Ciellllllllll/JEV_MINECRAFT",
+   "name": "Ciellllllllll/JEV_MINECRAFT",
+   "url": "https://github.com/Ciellllllllll/JEV_MINECRAFT",
+   "stars": 0,
+   "evidence": "inferred",
+   "description_chars": 0,
+   "reason": "no traction, no independent evidence, no description",
+   "first_dropped": "2027-01-02T12:39:05+08:00"
+  },
+  {
    "at": "2026-11-03T23:16:56+08:00",
    "id": "gh:Cissou34730/Jev",
    "name": "Cissou34730/Jev",
@@ -2977,7 +2988,7 @@
    "description_chars": 23,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-11-16T22:53:01+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T15:56:14+08:00",
@@ -3057,7 +3068,7 @@
    "description_chars": 38,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-30T00:39:28+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-24T08:30:22+08:00",
@@ -3221,7 +3232,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-23T11:40:29+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-05T03:24:05+08:00",
@@ -3396,7 +3407,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-11-03T12:42:31+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-23T11:40:29+08:00",
@@ -6250,7 +6261,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T14:25:40+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-15T17:54:22+08:00",
@@ -6791,7 +6802,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-13T06:19:32+08:00",
@@ -7499,7 +7510,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-12-10T04:41:22+08:00",
@@ -7733,7 +7744,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-11-06T02:35:03+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-21T15:08:55+08:00",
@@ -8687,7 +8698,7 @@
    "description_chars": 39,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-11-28T11:21:15+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-28T23:45:53+08:00",
@@ -9271,7 +9282,7 @@
    "description_chars": 34,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2027-01-02T04:16:38+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-01T17:22:29+08:00",
@@ -9437,7 +9448,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-31T16:54:31+08:00",
@@ -9876,7 +9887,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-16T02:35:22+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-22T02:09:21+08:00",
@@ -9946,7 +9957,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-22T20:43:50+08:00",
@@ -10110,7 +10121,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-01T21:12:04+08:00",
@@ -10766,7 +10777,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-12-18T04:39:08+08:00",
@@ -10996,7 +11007,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-20T16:09:58+08:00",
@@ -11976,7 +11987,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-29T16:09:57+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T00:38:15+08:00",
@@ -12170,7 +12181,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-12T03:08:46+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-21T15:37:07+08:00",
@@ -12708,7 +12719,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-26T07:20:23+08:00",
@@ -13059,7 +13070,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-04T01:06:48+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-22T18:12:24+08:00",
@@ -13667,7 +13678,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-30T22:37:23+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-01T16:38:39+08:00",
@@ -13679,7 +13690,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-20T17:38:41+08:00",
@@ -13844,7 +13855,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-09T00:39:24+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-30T20:13:41+08:00",
@@ -14842,7 +14853,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-02T08:48:03+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T05:12:20+08:00",
@@ -15355,7 +15366,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-22T15:40:25+08:00",
@@ -15625,7 +15636,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-21T21:01:36+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-04T14:52:13+08:00",
@@ -16153,7 +16164,7 @@
    "description_chars": 8,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-26T18:46:46+08:00",
@@ -17144,7 +17155,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-22T04:01:28+08:00",
@@ -18365,7 +18376,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-11-29T16:45:52+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-03T21:25:05+08:00",
@@ -19446,7 +19457,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-12-08T12:21:53+08:00",
@@ -19863,7 +19874,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-12T17:33:42+08:00",
@@ -20408,7 +20419,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-19T12:48:37+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-07T07:39:00+08:00",
@@ -20817,7 +20828,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-19T20:06:43+08:00",
@@ -21109,7 +21120,7 @@
    "description_chars": 36,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-28T01:58:45+08:00",
-   "last_seen_dropped": "2026-12-16T23:35:48+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-01T16:38:39+08:00",
@@ -21601,7 +21612,7 @@
    "description_chars": 2,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-21T21:01:36+08:00",
@@ -21998,7 +22009,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-23T09:17:40+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-29T20:51:38+08:00",
@@ -22128,7 +22139,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-06T16:31:34+08:00",
@@ -22394,7 +22405,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-25T17:05:04+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-19T18:42:57+08:00",
@@ -22760,7 +22771,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-12T15:45:41+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-21T15:37:07+08:00",
@@ -23436,7 +23447,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-23T04:43:33+08:00",
@@ -25549,7 +25560,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-18T00:25:08+08:00",
@@ -25620,7 +25631,7 @@
    "description_chars": 28,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-20T23:32:35+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-28T01:58:45+08:00",
@@ -26891,7 +26902,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-12T13:01:56+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-22T15:40:25+08:00",
@@ -28645,7 +28656,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-26T02:39:08+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T15:56:14+08:00",
@@ -31464,7 +31475,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-20T05:25:34+08:00",
@@ -32047,7 +32058,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-29T09:07:33+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-02T17:53:12+08:00",
@@ -32175,7 +32186,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-23T09:14:44+08:00",
@@ -32199,7 +32210,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-09T18:10:22+08:00",
@@ -32432,7 +32443,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2027-01-02T00:05:08+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-31T12:32:56+08:00",
@@ -32750,7 +32761,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-30T17:49:46+08:00",
@@ -32762,7 +32773,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-30T17:49:46+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-21T21:01:36+08:00",
@@ -33386,7 +33397,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-27T03:28:01+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-24T11:16:51+08:00",
@@ -33816,7 +33827,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-19T12:48:37+08:00",
-   "last_seen_dropped": "2026-12-28T21:05:47+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T09:39:36+08:00",
@@ -34075,7 +34086,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-21T08:58:14+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-17T05:19:03+08:00",
@@ -34250,7 +34261,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-01T16:38:39+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-20T09:39:36+08:00",
@@ -34813,7 +34824,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-19T12:48:37+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-11-30T17:09:42+08:00",
@@ -36493,7 +36504,7 @@
    "description_chars": 23,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-22T10:46:47+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-27T11:09:45+08:00",
@@ -37821,7 +37832,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-18T14:49:04+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-17T23:20:10+08:00",
@@ -38620,7 +38631,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-19T13:18:58+08:00",
-   "last_seen_dropped": "2026-12-17T14:21:44+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-28T21:05:21+08:00",
@@ -38655,7 +38666,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-02T12:25:05+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-12-13T12:45:50+08:00",
@@ -39860,7 +39871,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-24T06:31:34+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-12T19:42:05+08:00",
@@ -40115,7 +40126,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-09-28T21:05:21+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-31T23:24:43+08:00",
@@ -40267,7 +40278,7 @@
    "description_chars": 29,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-12-05T12:16:49+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-09-22T10:46:47+08:00",
@@ -40338,7 +40349,7 @@
    "description_chars": 0,
    "reason": "no traction, no independent evidence, no description",
    "first_dropped": "2026-10-19T18:42:57+08:00",
-   "last_seen_dropped": "2027-01-02T10:33:25+08:00"
+   "last_seen_dropped": "2027-01-02T12:39:05+08:00"
   },
   {
    "at": "2026-10-12T13:01:56+08:00",

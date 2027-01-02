@@ -14086,3 +14086,32 @@
 - `+` [gbesse/jev-screen](https://github.com/gbesse/jev-screen) — inferred / apps-demos — ⭐0
 - `+` [gbesse/jev-carbone-factor-fit](https://github.com/gbesse/jev-carbone-factor-fit) — inferred / other — ⭐0
 - `+` [gbesse/jev-extract](https://github.com/gbesse/jev-extract) — inferred / research-models — ⭐0
+
+## 2027-01-02T12:39:05+08:00
+- 收录总数 **818**；本次更新新增 **29**
+- `+` [Show HN: Jev Cards, Can you beat a vision model at a picture quiz?](https://news.ycombinator.com/item?id=50167617) — observed / media-discussions — ⭐72
+- `+` [Show HN: Fastbrowse, Browser agent that picks clicks with a System One model](https://news.ycombinator.com/item?id=50311029) — observed / media-discussions — ⭐5
+- `+` [Show HN: Nouli – A multi-turn decision graph harness for System One models](https://news.ycombinator.com/item?id=50288442) — observed / media-discussions — ⭐4
+- `+` [Jack and Jill Cut Candidate Screening Costs by 88% with Jev](https://news.ycombinator.com/item?id=50450433) — observed / media-discussions — ⭐3
+- `+` [Ask HN: Everyone was Jev-maxxing. Why not CDMs now?](https://news.ycombinator.com/item?id=50242523) — observed / media-discussions — ⭐3
+- `+` [Ask HN: System One models for autonomous agents](https://news.ycombinator.com/item?id=50142037) — observed / media-discussions — ⭐3
+- `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
+- `+` [gbesse/formbricks-jev](https://github.com/gbesse/formbricks-jev) — inferred / community-sdk — ⭐0
+- `+` [lensmith-ai/jev-credit-proxy-audit](https://github.com/lensmith-ai/jev-credit-proxy-audit) — observed / other — ⭐0
+- `+` [gbesse/davinci-jev-review](https://github.com/gbesse/davinci-jev-review) — inferred / agent-tooling — ⭐0
+- `+` [gbesse/dagster-jev](https://github.com/gbesse/dagster-jev) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/debezium-jev-cdc](https://github.com/gbesse/debezium-jev-cdc) — inferred / other — ⭐0
+- `+` [gbesse/jev-datagouv-schema-drift](https://github.com/gbesse/jev-datagouv-schema-drift) — inferred / other — ⭐0
+- `+` [gbesse/jev-crypto-lab](https://github.com/gbesse/jev-crypto-lab) — inferred / research-models — ⭐0
+- `+` [gbesse/jev-cada-desk](https://github.com/gbesse/jev-cada-desk) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-bopi-watch](https://github.com/gbesse/jev-bopi-watch) — inferred / apps-demos — ⭐0
+- `+` [gbesse/jev-aides-territoires-fit](https://github.com/gbesse/jev-aides-territoires-fit) — inferred / other — ⭐0
+- `+` [gbesse/foundry-jev-encounter-director](https://github.com/gbesse/foundry-jev-encounter-director) — inferred / other — ⭐0
+- `+` [gbesse/forgejo-jev-issues](https://github.com/gbesse/forgejo-jev-issues) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-dlq-triage](https://github.com/gbesse/jev-dlq-triage) — inferred / routing-guardrails — ⭐0
+- `+` [gbesse/jev-proxy](https://github.com/gbesse/jev-proxy) — inferred / agent-tooling — ⭐0
+- `+` [gbesse/jev-label](https://github.com/gbesse/jev-label) — inferred / evaluation — ⭐0
+- `+` [gbesse/jev-duelarena](https://github.com/gbesse/jev-duelarena) — inferred / evaluation — ⭐0
+- `+` [gbesse/jev-air-episode-context](https://github.com/gbesse/jev-air-episode-context) — inferred / other — ⭐0
+- `+` [gbesse/harbor-jev-exceptions](https://github.com/gbesse/harbor-jev-exceptions) — inferred / other — ⭐0
+- …另有 4 条新增
