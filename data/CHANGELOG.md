@@ -14063,3 +14063,8 @@
 ## 2027-01-02T06:22:11+08:00
 - 收录总数 **791**；本次更新新增 **1**
 - `+` [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) — inferred / community-sdk — ⭐14
+
+## 2027-01-02T08:27:53+08:00
+- 收录总数 **792**；本次更新新增 **2**
+- `+` [xzx34/JevOut](https://github.com/xzx34/JevOut) — inferred / agent-tooling — ⭐5
+- `+` [ruslanlap/jev-gate](https://github.com/ruslanlap/jev-gate) — inferred / community-sdk — ⭐1

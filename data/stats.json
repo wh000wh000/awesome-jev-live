@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T06:22:11+08:00",
- "total": 791,
- "new_this_tick": 1,
+ "generated_at": "2027-01-02T08:27:53+08:00",
+ "total": 792,
+ "new_this_tick": 2,
  "by_category": {
   "official-sdk": 6,
-  "community-sdk": 149,
+  "community-sdk": 150,
   "agent-tooling": 241,
   "routing-guardrails": 49,
   "evaluation": 87,
@@ -16,15 +16,15 @@
  "by_evidence": {
   "official": 17,
   "observed": 208,
-  "inferred": 485,
+  "inferred": 486,
   "unverified": 81
  },
  "by_tier": {
   "official": 6,
-  "community": 785
+  "community": 786
  },
  "by_language": {
-  "Python": 336,
+  "Python": 337,
   "TypeScript": 132,
   "JavaScript": 82,
   "HTML": 32,
@@ -52,8 +52,8 @@
   "Astro": 1,
   "Raku": 1
  },
- "repos": 725,
+ "repos": 726,
  "models": 4,
  "discussions": 13,
- "total_stars": 196102
+ "total_stars": 196116
 }
