@@ -14147,3 +14147,9 @@
 - `+` [Cutting LLM Token Costs with Currents News API and TypeSafe Jev Pre-Filtering](https://news.ycombinator.com/item?id=50450911) — observed / media-discussions — ⭐2
 - `+` [chengyixu/jev-clean](https://github.com/chengyixu/jev-clean) — inferred / research-models — ⭐0
 - `+` [aj4348-eng/mpsif-fi-jev](https://github.com/aj4348-eng/mpsif-fi-jev) — inferred / other — ⭐0
+
+## 2027-01-02T18:57:16+08:00
+- 收录总数 **819**；本次更新新增 **3**
+- `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
+- `+` [JawadSher/JEV](https://github.com/JawadSher/JEV) — inferred / other — ⭐0
+- `+` [saber23324/DeJev-4B](https://github.com/saber23324/DeJev-4B) — inferred / apps-demos — ⭐0
