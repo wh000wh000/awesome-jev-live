@@ -14153,3 +14153,9 @@
 - `+` [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) — inferred / agent-tooling — ⭐13
 - `+` [JawadSher/JEV](https://github.com/JawadSher/JEV) — inferred / other — ⭐0
 - `+` [saber23324/DeJev-4B](https://github.com/saber23324/DeJev-4B) — inferred / apps-demos — ⭐0
+
+## 2027-01-02T21:03:25+08:00
+- 收录总数 **815**；本次更新新增 **3**
+- `+` [G0-0000/subagent-jev](https://github.com/G0-0000/subagent-jev) — inferred / agent-tooling — ⭐1
+- `+` [G0-0000/pi-subagent-jev](https://github.com/G0-0000/pi-subagent-jev) — inferred / agent-tooling — ⭐1
+- `+` [IlanKatzman/jev-playground](https://github.com/IlanKatzman/jev-playground) — inferred / apps-demos — ⭐0
