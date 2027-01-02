@@ -14168,3 +14168,11 @@
 - `+` [gudangai1/OpenJev](https://github.com/gudangai1/OpenJev) — inferred / other — ⭐0
 - `+` [AhaSlides-Product/aha-jev-tests](https://github.com/AhaSlides-Product/aha-jev-tests) — inferred / other — ⭐0
 - `+` [AustinDKB/jev-lint](https://github.com/AustinDKB/jev-lint) — inferred / other — ⭐0
+
+## 2027-01-03T01:14:43+08:00
+- 收录总数 **818**；本次更新新增 **5**
+- `+` [hybridgroup/jeyzma](https://github.com/hybridgroup/jeyzma) — observed / apps-demos — ⭐17
+- `+` [vkehfdl1/jev-reranker](https://github.com/vkehfdl1/jev-reranker) — inferred / evaluation — ⭐2
+- `+` [drmaas/jev-router](https://github.com/drmaas/jev-router) — inferred / agent-tooling — ⭐0
+- `+` [coredweller/MonsterJevActionalizer](https://github.com/coredweller/MonsterJevActionalizer) — inferred / other — ⭐0
+- `+` [zxlishixian/jev-doc-selection](https://github.com/zxlishixian/jev-doc-selection) — inferred / other — ⭐0
